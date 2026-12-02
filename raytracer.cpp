@@ -134,10 +134,10 @@ void RayTracer::render_tile(int x0, int y0, int w, int h, std::vector<Color>& ou
     Vec3 ray_dir3 = (camera_dir + right * px1 + cam_up * py0).normalize();
 
     // Calculate points where rays reach max distance
-    Vec3 max_point0 = ray_dir0 * max_ray_distance / ray_dir0.z + camera_pos;
-    Vec3 max_point1 = ray_dir1 * max_ray_distance / ray_dir1.z + camera_pos;
-    Vec3 max_point2 = ray_dir2 * max_ray_distance / ray_dir2.z + camera_pos;
-    Vec3 max_point3 = ray_dir3 * max_ray_distance / ray_dir3.z + camera_pos;
+    Vec3 max_point0 = ray_dir0 * max_ray_distance  + camera_pos;
+    Vec3 max_point1 = ray_dir1 * max_ray_distance + camera_pos;
+    Vec3 max_point2 = ray_dir2 * max_ray_distance + camera_pos;
+    Vec3 max_point3 = ray_dir3 * max_ray_distance + camera_pos;
 
 
     double bb_x_min = std::min(
@@ -157,7 +157,14 @@ void RayTracer::render_tile(int x0, int y0, int w, int h, std::vector<Color>& ou
         std::max(max_point1.y, std::max(max_point2.y, max_point3.y))
     );
 
-    double bb_z_max = camera_pos.z + max_ray_distance;
+    double bb_z_min = std::min(
+        std::min(camera_pos.z, max_point0.z),
+        std::min(max_point1.z, std::min(max_point2.z, max_point3.z))
+    );
+    double bb_z_max = std::max(
+        std::max(camera_pos.z, max_point0.z),
+        std::max(max_point1.z, std::max(max_point2.z, max_point3.z))
+    );
 
     // Check which snowflakes are in bounding box
 
@@ -167,7 +174,9 @@ void RayTracer::render_tile(int x0, int y0, int w, int h, std::vector<Color>& ou
         if (flake_pos.x >= bb_x_min - snowflake_radius &&
             flake_pos.x <= bb_x_max + snowflake_radius &&
             flake_pos.y >= bb_y_min - snowflake_radius &&
-            flake_pos.y <= bb_y_max + snowflake_radius) {
+            flake_pos.y <= bb_y_max + snowflake_radius &&
+            flake_pos.z >= bb_z_min - snowflake_radius &&
+            flake_pos.z <= bb_z_max + snowflake_radius) {
             snowflakes_in_bbox.push_back(flake_pos);
         }
     }
@@ -176,7 +185,7 @@ void RayTracer::render_tile(int x0, int y0, int w, int h, std::vector<Color>& ou
     << "x_min: " << bb_x_min << " x_max: " << bb_x_max << " y_min " << bb_y_min << " y_max " << bb_y_max << "\n";
     
 
-//change this to tile borders for x - (not sure about y but seems ok)
+//change this to tile borders for x - (not sure about y but seems ok)Franzi -- I think it does it for both alreay(Faruk)
     for (int y = y0; y < y0 + h; ++y) {
         for (int x = x0; x < x0 + w; ++x) {
             double ndc_x = (x + 0.5) / width;
