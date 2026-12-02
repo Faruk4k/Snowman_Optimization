@@ -78,7 +78,8 @@ void RayTracer::setup() {
         // Clamping bounds: covering a wide, deep area
         if (x_rand < -25.0) x_rand = -25.0;
         else if (x_rand > 25.0) x_rand = 25.0;
-
+        
+        // IMPORTANT!!!!! FARUK SOLVE snowflakes might be further away than max_distance
         if (z_rand < -25.0) z_rand = -25.0;
         else if (z_rand > 25.0) z_rand = 25.0;
 
