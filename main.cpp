@@ -182,10 +182,11 @@ int main(int argc, char* argv[]) {
     double sum_local_compute_time;
     MPI_Reduce(&local_compute_time, &sum_local_compute_time, 1, MPI_DOUBLE, MPI_SUM, 0, MPI_COMM_WORLD);
 
-    Statistics local_stats = raytracer.get_statistics();
-    Statistics global_stats;
+    Statistics stats = raytracer.get_statistics();
+    int local_stats[3] = {stats.flakeChecks, stats.hits, stats.snowflakeGenerations};
+    int global_stats[3] = {0, 0, 0};
 
-    MPI_Reduce(local_stats, global_stats, 3, MPI_INT, MPI_SUM, 0, MPI_COMM_WORLD);
+    MPI_Reduce(&local_stats, &global_stats, 3, MPI_INT, MPI_SUM, 0, MPI_COMM_WORLD);
 
     if (rank == 0) {
         // Image saving
@@ -209,9 +210,9 @@ int main(int argc, char* argv[]) {
         std::cout << "Rank 0 / Master Local Computation Time: " << local_compute_time << " seconds\n";
 
         std::cout << "\n--- Snowflake Metrics ---\n";
-        std::cout << "Flake Checks: " << global_stats.flakeChecks << "\n";
-        std::cout << "Hits: " << global_stats.hits << "\n";
-        std::cout << "Snowflake Generations: " << global_stats.snowflakeGenerations << " (should be equal to number of tiles)\n";
+        std::cout << "Flake Checks: " << global_stats[0] << "\n";
+        std::cout << "Hits: " << global_stats[1] << "\n";
+        std::cout << "Snowflake Generations: " << global_stats[2] << " (should be equal to number of workers)\n";
     }
 
     MPI_Finalize();
