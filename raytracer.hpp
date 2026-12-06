@@ -10,6 +10,12 @@
 #include "utils.hpp"
 #include "scene.hpp"
 
+struct Statistics {
+    int flakeChecks = 0;
+    int hits = 0;
+    int snowflakeGenerations = 0;
+};
+
 class RayTracer {
 public:
     RayTracer(int width, int height);
@@ -18,9 +24,14 @@ public:
     void render_tile(int x0, int y0, int w, int h, std::vector<Color>& out_pixels);
     void save_image(const std::string& filename, const std::vector<Color>& pixels);
 
+    Statistics get_statistics() const {
+        return stats;
+    }
+
 private:
     int width, height;
     Scene* scene;
+    Statistics stats;
 
     // Populated once by setup(), reused by every render_tile() call.
     std::vector<Vec3> snowflakes;
