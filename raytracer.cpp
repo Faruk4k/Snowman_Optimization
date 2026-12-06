@@ -182,8 +182,9 @@ void RayTracer::render_tile(int x0, int y0, int w, int h, std::vector<Color>& ou
         }
     }
 
-    std::cout << "Snowflakes in box: " << snowflakes_in_bbox.size() << "\n"
-    << "x_min: " << bb_x_min << " x_max: " << bb_x_max << " y_min " << bb_y_min << " y_max " << bb_y_max << "\n";
+    // produces a lot of output, add back again if needed
+    // std::cout << "Snowflakes in box: " << snowflakes_in_bbox.size() << "\n"
+    // << "x_min: " << bb_x_min << " x_max: " << bb_x_max << " y_min " << bb_y_min << " y_max " << bb_y_max << "\n";
     
 
 //change this to tile borders for x - (not sure about y but seems ok)Franzi -- I think it does it for both alreay(Faruk)

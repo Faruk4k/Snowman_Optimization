@@ -212,7 +212,7 @@ int main(int argc, char* argv[]) {
         std::cout << "\n--- Snowflake Metrics ---\n";
         std::cout << "Flake Checks: " << global_stats[0] << "\n";
         std::cout << "Hits: " << global_stats[1] << "\n";
-        std::cout << "Snowflake Generations: " << global_stats[2] << " (should be equal to number of tiles)\n";
+        std::cout << "Snowflake Generations: " << global_stats[2] << " (should be equal to number of workers)\n";
     }
 
     MPI_Finalize();
