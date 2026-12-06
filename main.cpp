@@ -210,9 +210,9 @@ int main(int argc, char* argv[]) {
         std::cout << "Rank 0 / Master Local Computation Time: " << local_compute_time << " seconds\n";
 
         std::cout << "\n--- Snowflake Metrics ---\n";
-        std::cout << "Flake Checks: " << global_stats.flakeChecks << "\n";
-        std::cout << "Hits: " << global_stats.hits << "\n";
-        std::cout << "Snowflake Generations: " << global_stats.snowflakeGenerations << " (should be equal to number of tiles)\n";
+        std::cout << "Flake Checks: " << global_stats[0] << "\n";
+        std::cout << "Hits: " << global_stats[1] << "\n";
+        std::cout << "Snowflake Generations: " << global_stats[2] << " (should be equal to number of tiles)\n";
     }
 
     MPI_Finalize();
