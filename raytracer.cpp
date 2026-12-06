@@ -63,6 +63,7 @@ bool RayTracer::intersect_plane(const Vec3& ray_orig, const Vec3& ray_dir, const
 }
 
 void RayTracer::setup() {
+    stats.snowflakeGenerations++;
     std::mt19937 rng(12345); // same snowflake field for every tile
     const int snowflake_count = 75000;
     snowflakes.resize(snowflake_count);
@@ -308,6 +309,7 @@ void RayTracer::render_tile(int x0, int y0, int w, int h, std::vector<Color>& ou
             // Overlay snowflakes as tiny white dots
 
             for (const auto& flake_pos : snowflakes_in_bbox) {
+                stats.flakeChecks++;
                 Vec3 to_flake = flake_pos - ray_orig;
                 double proj = to_flake.dot(ray_dir);
 
@@ -322,6 +324,7 @@ void RayTracer::render_tile(int x0, int y0, int w, int h, std::vector<Color>& ou
                                  (closest_point_on_ray.z - flake_pos.z)*(closest_point_on_ray.z - flake_pos.z);
                 
                 if (dist_sq < snowflake_radius * snowflake_radius) {
+                    stats.hits++;
                     pixel_color = Color(255, 255, 255); // Pure white snowflake dot
                     break;
                 }

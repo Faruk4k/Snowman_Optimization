@@ -182,6 +182,11 @@ int main(int argc, char* argv[]) {
     double sum_local_compute_time;
     MPI_Reduce(&local_compute_time, &sum_local_compute_time, 1, MPI_DOUBLE, MPI_SUM, 0, MPI_COMM_WORLD);
 
+    stats local_stats = raytracer.get_statistics();
+    stats global_stats;
+
+    MPI_Reduce(local_stats, global_stats, 3, MPI_INT, MPI_SUM, 0, MPI_COMM_WORLD);
+
     if (rank == 0) {
         // Image saving
         // Convert full buffer to vector<Color>
@@ -202,6 +207,11 @@ int main(int argc, char* argv[]) {
         std::cout << "Min Local Computation Time (across all ranks): " << min_local_compute_time << " seconds\n";
         std::cout << "Avg Local Computation Time (across all ranks): " << avg_local_compute_time << " seconds\n";
         std::cout << "Rank 0 / Master Local Computation Time: " << local_compute_time << " seconds\n";
+
+        std::cout << "\n--- Snowflake Metrics ---\n";
+        std::cout << "Flake Checks: " << global_stats.flakeChecks << "\n";
+        std::cout << "Hits: " << global_stats.hits << "\n";
+        std::cout << "Snowflake Generations: " << global_stats.snowflakeGenerations << " (should be equal to number of tiles)\n";
     }
 
     MPI_Finalize();
