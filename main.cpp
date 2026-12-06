@@ -182,8 +182,8 @@ int main(int argc, char* argv[]) {
     double sum_local_compute_time;
     MPI_Reduce(&local_compute_time, &sum_local_compute_time, 1, MPI_DOUBLE, MPI_SUM, 0, MPI_COMM_WORLD);
 
-    stats local_stats = raytracer.get_statistics();
-    stats global_stats;
+    Statistics local_stats = raytracer.get_statistics();
+    Statistics global_stats;
 
     MPI_Reduce(local_stats, global_stats, 3, MPI_INT, MPI_SUM, 0, MPI_COMM_WORLD);
 
