@@ -7,3 +7,20 @@ snowman
 gmon.out
 tracing/
 scorep-*/
+
+# Windows Zone.Identifier metadata
+*:Zone.Identifier
+
+# LaTeX auxiliary and build files
+*.acn
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.glo
+*.ist
+*.lof
+*.lol
+*.lot
+*.toc
