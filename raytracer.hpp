@@ -36,6 +36,8 @@ private:
     // Populated once by setup(), reused by every render_tile() call.
     std::vector<Vec3> snowflakes;
 
+    std::vector<Vec3> snowflakes_in_bbox;
+
     bool intersect_sphere(const Vec3& ray_orig, const Vec3& ray_dir,
                           const Sphere& sphere, double& t);
     bool intersect_plane(const Vec3& ray_orig, const Vec3& ray_dir,
@@ -43,4 +45,3 @@ private:
 };
 
 #endif
-

@@ -18,6 +18,7 @@
 #include <iostream>
 #include <random>
 #include <cmath>
+#include <algorithm>
 
 RayTracer::RayTracer(int w, int h) : width(w), height(h), scene(nullptr) {}
 
@@ -78,7 +79,8 @@ void RayTracer::setup() {
         // Clamping bounds: covering a wide, deep area
         if (x_rand < -25.0) x_rand = -25.0;
         else if (x_rand > 25.0) x_rand = 25.0;
-
+        
+        // IMPORTANT!!!!! FARUK SOLVE snowflakes might be further away than max_distance
         if (z_rand < -25.0) z_rand = -25.0;
         else if (z_rand > 25.0) z_rand = 25.0;
 
@@ -112,7 +114,75 @@ void RayTracer::render_tile(int x0, int y0, int w, int h, std::vector<Color>& ou
         }
     }
 
-//change this to tile borders for x - (not sure about y but seems ok)
+    // Calculate snowflake bounding box
+    const double snowflake_radius = 0.008; 
+    const double max_ray_distance = 8.0; 
+
+
+    // Calculate vectors pointing to corners of the tile
+    double ndc_x0 = (x0 + 0.5) / width;
+    double ndc_y0 = (y0 + 0.5) / height;
+    double px0 = (2 * ndc_x0 - 1) * aspect_ratio * scale;
+    double py0 = (1 - 2 * ndc_y0) * scale;
+
+    double ndc_x1 = (x0 + w + 0.5) / width;
+    double ndc_y1 = (y0 + h + 0.5) / height;
+    double px1 = (2 * ndc_x1 - 1) * aspect_ratio * scale;
+    double py1 = (1 - 2 * ndc_y1) * scale;
+
+    Vec3 ray_dir0 = (camera_dir + right * px0 + cam_up * py0).normalize();
+    Vec3 ray_dir1 = (camera_dir + right * px1 + cam_up * py1).normalize();
+    Vec3 ray_dir2 = (camera_dir + right * px0 + cam_up * py1).normalize();
+    Vec3 ray_dir3 = (camera_dir + right * px1 + cam_up * py0).normalize();
+
+    // Calculate points where rays reach max distance
+    Vec3 max_point0 = ray_dir0 * max_ray_distance  + camera_pos;
+    Vec3 max_point1 = ray_dir1 * max_ray_distance + camera_pos;
+    Vec3 max_point2 = ray_dir2 * max_ray_distance + camera_pos;
+    Vec3 max_point3 = ray_dir3 * max_ray_distance + camera_pos;
+
+
+    double bb_x_min = std::min(
+        std::min(camera_pos.x, max_point0.x),
+        std::min(max_point1.x, std::min(max_point2.x, max_point3.x))
+    );
+    double bb_x_max = std::max(
+        std::max(camera_pos.x, max_point0.x),
+        std::max(max_point1.x, std::max(max_point2.x, max_point3.x))
+    );
+    double bb_y_min = std::min(
+        std::min(camera_pos.y, max_point0.y),
+        std::min(max_point1.y, std::min(max_point2.y, max_point3.y))
+    );
+    double bb_y_max = std::max(
+        std::max(camera_pos.y, max_point0.y),
+        std::max(max_point1.y, std::max(max_point2.y, max_point3.y))
+    );
+
+    double bb_z_min = camera_pos.z - max_ray_distance;
+    double bb_z_max = camera_pos.z;
+
+    // Check which snowflakes are in bounding box
+
+    snowflakes_in_bbox.clear();
+
+    for (const auto& flake_pos : snowflakes) {
+        if (flake_pos.x >= bb_x_min - snowflake_radius &&
+            flake_pos.x <= bb_x_max + snowflake_radius &&
+            flake_pos.y >= bb_y_min - snowflake_radius &&
+            flake_pos.y <= bb_y_max + snowflake_radius &&
+            flake_pos.z >= bb_z_min - snowflake_radius &&
+            flake_pos.z <= bb_z_max + snowflake_radius) {
+            snowflakes_in_bbox.push_back(flake_pos);
+        }
+    }
+
+    // produces a lot of output, add back again if needed
+    // std::cout << "Snowflakes in box: " << snowflakes_in_bbox.size() << "\n"
+    // << "x_min: " << bb_x_min << " x_max: " << bb_x_max << " y_min " << bb_y_min << " y_max " << bb_y_max << "\n";
+    
+
+//change this to tile borders for x - (not sure about y but seems ok)Franzi -- I think it does it for both alreay(Faruk)
     for (int y = y0; y < y0 + h; ++y) {
         for (int x = x0; x < x0 + w; ++x) {
             double ndc_x = (x + 0.5) / width;
@@ -233,10 +303,8 @@ void RayTracer::render_tile(int x0, int y0, int w, int h, std::vector<Color>& ou
 
             // SNOWFLAKE OVERLAY
             // Overlay snowflakes as tiny white dots
-            const double snowflake_radius = 0.008; 
-            const double max_ray_distance = 8.0; 
 
-            for (const auto& flake_pos : snowflakes) {
+            for (const auto& flake_pos : snowflakes_in_bbox) {
                 stats.flakeChecks++;
                 Vec3 to_flake = flake_pos - ray_orig;
                 double proj = to_flake.dot(ray_dir);
@@ -245,11 +313,12 @@ void RayTracer::render_tile(int x0, int y0, int w, int h, std::vector<Color>& ou
                 // AND not behind any other scene object (closest_t)
                 if (proj < 0 || proj > max_ray_distance || proj > closest_t) continue;
 
+
                 Vec3 closest_point_on_ray = ray_orig + ray_dir * proj;
                 double dist_sq = (closest_point_on_ray.x - flake_pos.x)*(closest_point_on_ray.x - flake_pos.x) +
                                  (closest_point_on_ray.y - flake_pos.y)*(closest_point_on_ray.y - flake_pos.y) +
                                  (closest_point_on_ray.z - flake_pos.z)*(closest_point_on_ray.z - flake_pos.z);
-
+                
                 if (dist_sq < snowflake_radius * snowflake_radius) {
                     stats.hits++;
                     pixel_color = Color(255, 255, 255); // Pure white snowflake dot
