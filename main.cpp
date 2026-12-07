@@ -64,7 +64,6 @@ int main(int argc, char* argv[]) {
     raytracer.set_use_aabb(use_aabb);
     raytracer.set_max_ray_distance(max_ray_distance);
 
-    raytracer
     std::vector<Tile> tiles;
     if (rank == 0) {
         for (int y = 0; y < image_size; y += tile_size) {
@@ -188,10 +187,10 @@ int main(int argc, char* argv[]) {
     MPI_Reduce(&local_compute_time, &sum_local_compute_time, 1, MPI_DOUBLE, MPI_SUM, 0, MPI_COMM_WORLD);
 
     Statistics stats = raytracer.get_statistics();
-    int local_stats[3] = {stats.flakeChecks, stats.hits, stats.snowflakeGenerations};
-    int global_stats[3] = {0, 0, 0};
+    long long local_stats[3] = {stats.flakeChecks, stats.hits, stats.snowflakeGenerations};
+    long long global_stats[3] = {0, 0, 0};
 
-    MPI_Reduce(&local_stats, &global_stats, 3, MPI_INT, MPI_SUM, 0, MPI_COMM_WORLD);
+    MPI_Reduce(&local_stats, &global_stats, 3, MPI_LONG_LONG, MPI_SUM, 0, MPI_COMM_WORLD);
 
     if (rank == 0) {
         // Image saving

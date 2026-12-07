@@ -1,0 +1,25 @@
+make: Entering directory '/home'
+make: Leaving directory '/home'
+make: Entering directory '/home'
+make: Leaving directory '/home'
+Running AABB: tile_size=8 max_ray_distance=2
+Running AABB: tile_size=16 max_ray_distance=2
+Running AABB: tile_size=32 max_ray_distance=2
+Running AABB: tile_size=64 max_ray_distance=2
+Running AABB: tile_size=8 max_ray_distance=4
+Running AABB: tile_size=16 max_ray_distance=4
+Running AABB: tile_size=32 max_ray_distance=4
+Running AABB: tile_size=64 max_ray_distance=4
+Running AABB: tile_size=8 max_ray_distance=8
+Running AABB: tile_size=16 max_ray_distance=8
+Running AABB: tile_size=32 max_ray_distance=8
+Running AABB: tile_size=64 max_ray_distance=8
+Running AABB: tile_size=8 max_ray_distance=16
+Running AABB: tile_size=16 max_ray_distance=16
+Running AABB: tile_size=32 max_ray_distance=16
+Running AABB: tile_size=64 max_ray_distance=16
+Running naive: max_ray_distance=2
+Running naive: max_ray_distance=4
+Running naive: max_ray_distance=8
+Running naive: max_ray_distance=16
+Task 2 / Task 3 sweep runs completed
