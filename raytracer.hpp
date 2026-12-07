@@ -28,10 +28,18 @@ public:
         return stats;
     }
 
+    // For assignment 4 task 2 - we need to collect statistics for both AABB on and off
+    void set_use_aabb(bool enabled) { use_aabb = enabled; }
+
+    // For assignment 4  task 3- making the distance settable to a parameter.
+    void set_max_ray_distance(double d) { max_ray_distance = d; }
+
 private:
     int width, height;
     Scene* scene;
     Statistics stats;
+    bool use_aabb = true;
+    double max_ray_distance = 8.0;
 
     // Populated once by setup(), reused by every render_tile() call.
     std::vector<Vec3> snowflakes;

@@ -79,7 +79,8 @@ void RayTracer::setup() {
         // Clamping bounds: covering a wide, deep area
         if (x_rand < -25.0) x_rand = -25.0;
         else if (x_rand > 25.0) x_rand = 25.0;
-
+        
+        // IMPORTANT!!!!! FARUK SOLVE snowflakes might be further away than max_distance
         if (z_rand < -25.0) z_rand = -25.0;
         else if (z_rand > 25.0) z_rand = 25.0;
 
@@ -114,67 +115,73 @@ void RayTracer::render_tile(int x0, int y0, int w, int h, std::vector<Color>& ou
     }
 
     // Calculate snowflake bounding box
-    const double snowflake_radius = 0.008; 
-    const double max_ray_distance = 8.0; 
+    const double snowflake_radius = 0.008;
 
 
-    // Calculate vectors pointing to corners of the tile
-    double ndc_x0 = (x0 + 0.5) / width;
-    double ndc_y0 = (y0 + 0.5) / height;
-    double px0 = (2 * ndc_x0 - 1) * aspect_ratio * scale;
-    double py0 = (1 - 2 * ndc_y0) * scale;
+    // AABB enable or not toggle - for task 2 of assignment 4.
+    if (use_aabb) {
+        // Calculate vectors pointing to corners of the tile
+        double ndc_x0 = (x0 + 0.5) / width;
+        double ndc_y0 = (y0 + 0.5) / height;
+        double px0 = (2 * ndc_x0 - 1) * aspect_ratio * scale;
+        double py0 = (1 - 2 * ndc_y0) * scale;
 
-    double ndc_x1 = (x0 + w + 0.5) / width;
-    double ndc_y1 = (y0 + h + 0.5) / height;
-    double px1 = (2 * ndc_x1 - 1) * aspect_ratio * scale;
-    double py1 = (1 - 2 * ndc_y1) * scale;
+        double ndc_x1 = (x0 + w + 0.5) / width;
+        double ndc_y1 = (y0 + h + 0.5) / height;
+        double px1 = (2 * ndc_x1 - 1) * aspect_ratio * scale;
+        double py1 = (1 - 2 * ndc_y1) * scale;
 
-    Vec3 ray_dir0 = (camera_dir + right * px0 + cam_up * py0).normalize();
-    Vec3 ray_dir1 = (camera_dir + right * px1 + cam_up * py1).normalize();
-    Vec3 ray_dir2 = (camera_dir + right * px0 + cam_up * py1).normalize();
-    Vec3 ray_dir3 = (camera_dir + right * px1 + cam_up * py0).normalize();
+        Vec3 ray_dir0 = (camera_dir + right * px0 + cam_up * py0).normalize();
+        Vec3 ray_dir1 = (camera_dir + right * px1 + cam_up * py1).normalize();
+        Vec3 ray_dir2 = (camera_dir + right * px0 + cam_up * py1).normalize();
+        Vec3 ray_dir3 = (camera_dir + right * px1 + cam_up * py0).normalize();
 
-    // Calculate points where rays reach max distance
-    Vec3 max_point0 = ray_dir0 * max_ray_distance  + camera_pos;
-    Vec3 max_point1 = ray_dir1 * max_ray_distance + camera_pos;
-    Vec3 max_point2 = ray_dir2 * max_ray_distance + camera_pos;
-    Vec3 max_point3 = ray_dir3 * max_ray_distance + camera_pos;
+        // Calculate points where rays reach max distance
+        Vec3 max_point0 = ray_dir0 * max_ray_distance  + camera_pos;
+        Vec3 max_point1 = ray_dir1 * max_ray_distance + camera_pos;
+        Vec3 max_point2 = ray_dir2 * max_ray_distance + camera_pos;
+        Vec3 max_point3 = ray_dir3 * max_ray_distance + camera_pos;
 
 
-    double bb_x_min = std::min(
-        std::min(camera_pos.x, max_point0.x),
-        std::min(max_point1.x, std::min(max_point2.x, max_point3.x))
-    );
-    double bb_x_max = std::max(
-        std::max(camera_pos.x, max_point0.x),
-        std::max(max_point1.x, std::max(max_point2.x, max_point3.x))
-    );
-    double bb_y_min = std::min(
-        std::min(camera_pos.y, max_point0.y),
-        std::min(max_point1.y, std::min(max_point2.y, max_point3.y))
-    );
-    double bb_y_max = std::max(
-        std::max(camera_pos.y, max_point0.y),
-        std::max(max_point1.y, std::max(max_point2.y, max_point3.y))
-    );
+        double bb_x_min = std::min(
+            std::min(camera_pos.x, max_point0.x),
+            std::min(max_point1.x, std::min(max_point2.x, max_point3.x))
+        );
+        double bb_x_max = std::max(
+            std::max(camera_pos.x, max_point0.x),
+            std::max(max_point1.x, std::max(max_point2.x, max_point3.x))
+        );
+        double bb_y_min = std::min(
+            std::min(camera_pos.y, max_point0.y),
+            std::min(max_point1.y, std::min(max_point2.y, max_point3.y))
+        );
+        double bb_y_max = std::max(
+            std::max(camera_pos.y, max_point0.y),
+            std::max(max_point1.y, std::max(max_point2.y, max_point3.y))
+        );
 
-    double bb_z_min = camera_pos.z - max_ray_distance;
-    double bb_z_max = camera_pos.z;
+        double bb_z_min = camera_pos.z - max_ray_distance;
+        double bb_z_max = camera_pos.z;
 
-    // Check which snowflakes are in bounding box
+        // Check which snowflakes are in bounding box
 
-    snowflakes_in_bbox.clear();
+        snowflakes_in_bbox.clear();
 
-    for (const auto& flake_pos : snowflakes) {
-        if (flake_pos.x >= bb_x_min - snowflake_radius &&
-            flake_pos.x <= bb_x_max + snowflake_radius &&
-            flake_pos.y >= bb_y_min - snowflake_radius &&
-            flake_pos.y <= bb_y_max + snowflake_radius &&
-            flake_pos.z >= bb_z_min - snowflake_radius &&
-            flake_pos.z <= bb_z_max + snowflake_radius) {
-            snowflakes_in_bbox.push_back(flake_pos);
+        for (const auto& flake_pos : snowflakes) {
+            if (flake_pos.x >= bb_x_min - snowflake_radius &&
+                flake_pos.x <= bb_x_max + snowflake_radius &&
+                flake_pos.y >= bb_y_min - snowflake_radius &&
+                flake_pos.y <= bb_y_max + snowflake_radius &&
+                flake_pos.z >= bb_z_min - snowflake_radius &&
+                flake_pos.z <= bb_z_max + snowflake_radius) {
+                snowflakes_in_bbox.push_back(flake_pos);
+            }
         }
     }
+
+    // Implemented by Faruki- Naive mode (use_aabb == false) skips all box computation above entirely
+    // and checks every snowflake per pixel below, for naive vs AABB comparison.
+    const std::vector<Vec3>& candidates = use_aabb ? snowflakes_in_bbox : snowflakes;
 
     // produces a lot of output, add back again if needed
     // std::cout << "Snowflakes in box: " << snowflakes_in_bbox.size() << "\n"
@@ -303,7 +310,7 @@ void RayTracer::render_tile(int x0, int y0, int w, int h, std::vector<Color>& ou
             // SNOWFLAKE OVERLAY
             // Overlay snowflakes as tiny white dots
 
-            for (const auto& flake_pos : snowflakes_in_bbox) {
+            for (const auto& flake_pos : candidates) {
                 stats.flakeChecks++;
                 Vec3 to_flake = flake_pos - ray_orig;
                 double proj = to_flake.dot(ray_dir);

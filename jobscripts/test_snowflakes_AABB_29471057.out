@@ -1,0 +1,2196 @@
+make: Entering directory '/home/s94fdemi_hpc/Snowman-clean'
+rm -f main.o raytracer.o scene.o snowman
+make: Leaving directory '/home/s94fdemi_hpc/Snowman-clean'
+make: Entering directory '/home/s94fdemi_hpc/Snowman-clean'
+mpicxx -O3 -std=c++17 -c main.cpp -o main.o
+mpicxx -O3 -std=c++17 -c raytracer.cpp -o raytracer.o
+mpicxx -O3 -std=c++17 -c scene.cpp -o scene.o
+mpicxx -O3 -std=c++17 -o snowman main.o raytracer.o scene.o
+make: Leaving directory '/home/s94fdemi_hpc/Snowman-clean'
+Snowflakes in box: 576
+x_min: -3.25368 x_max: 0 y_min 2 y_max 4.37072
+Snowflakes in box: 597
+x_min: -3.43951 x_max: 0 y_min 2 y_max 4.34487
+Snowflakes in box: 610
+x_min: -3.61876 x_max: 0 y_min 2 y_max 4.31808
+Snowflakes in box: 553
+x_min: -3.06132 x_max: 0 y_min 2 y_max 4.39548
+Snowflakes in box: 535
+x_min: -2.86253 x_max: 0 y_min 2 y_max 4.41901
+Snowflakes in box: 518
+x_min: -2.65747 x_max: 0 y_min 2 y_max 4.44119
+Snowflakes in box: 492
+x_min: -2.44635 x_max: 0 y_min 2 y_max 4.46185
+Snowflakes in box: 452
+x_min: -2.22944 x_max: 0 y_min 2 y_max 4.48088
+Snowflakes in box: 418
+x_min: -2.00706 x_max: 0 y_min 2 y_max 4.49813
+Snowflakes in box: 370
+x_min: -1.77961 x_max: 0 y_min 2 y_max 4.51349
+Snowflakes in box: 329
+x_min: -1.54752 x_max: 0 y_min 2 y_max 4.52683
+Snowflakes in box: 285
+x_min: -1.31131 x_max: 0 y_min 2 y_max 4.53806
+Snowflakes in box: 241
+x_min: -1.07151 x_max: 0 y_min 2 y_max 4.54709
+Snowflakes in box: 184
+x_min: -0.828742 x_max: 0 y_min 2 y_max 4.55384
+Snowflakes in box: 135
+x_min: -0.583636 x_max: 0 y_min 2 y_max 4.55825
+Snowflakes in box: 68
+x_min: -0.336867 x_max: 0 y_min 2 y_max 4.5603
+Snowflakes in box: 48
+x_min: -0.0891302 x_max: 0.158863 y_min 2 y_max 4.5603
+Snowflakes in box: 92
+x_min: 0 x_max: 0.406399 y_min 2 y_max 4.55997
+Snowflakes in box: 156
+x_min: 0 x_max: 0.65277 y_min 2 y_max 4.55725
+Snowflakes in box: 209
+x_min: 0 x_max: 0.897286 y_min 2 y_max 4.55217
+Snowflakes in box: 262
+x_min: 0 x_max: 1.13928 y_min 2 y_max 4.54478
+Snowflakes in box: 305
+x_min: 0 x_max: 1.37813 y_min 2 y_max 4.53512
+Snowflakes in box: 351
+x_min: 0 x_max: 1.61324 y_min 2 y_max 4.52329
+Snowflakes in box: 393
+x_min: 0 x_max: 1.84407 y_min 2 y_max 4.50937
+Snowflakes in box: 424
+x_min: 0 x_max: 2.07014 y_min 2 y_max 4.49347
+Snowflakes in box: 456
+x_min: 0 x_max: 2.29101 y_min 2 y_max 4.4757
+Snowflakes in box: 492
+x_min: 0 x_max: 2.50633 y_min 2 y_max 4.4562
+Snowflakes in box: 520
+x_min: 0 x_max: 2.71577 y_min 2 y_max 4.4351
+Snowflakes in box: 548
+x_min: 0 x_max: 2.91908 y_min 2 y_max 4.41253
+Snowflakes in box: 565
+x_min: 0 x_max: 3.11608 y_min 2 y_max 4.38863
+Snowflakes in box: 595
+x_min: 0 x_max: 3.30661 y_min 2 y_max 4.36355
+Snowflakes in box: 611
+x_min: 0 x_max: 3.49059 y_min 2 y_max 4.33742
+Snowflakes in box: 613
+x_min: 0 x_max: 3.62425 y_min 2 y_max 4.31039
+Snowflakes in box: 582
+x_min: -3.66058 x_max: 0 y_min 2 y_max 4.12712
+Snowflakes in box: 571
+x_min: -3.48027 x_max: 0 y_min 2 y_max 4.15233
+Snowflakes in box: 548
+x_min: -3.29318 x_max: 0 y_min 2 y_max 4.17666
+Snowflakes in box: 527
+x_min: -3.09934 x_max: 0 y_min 2 y_max 4.2
+Snowflakes in box: 505
+x_min: -2.89887 x_max: 0 y_min 2 y_max 4.2222
+Snowflakes in box: 486
+x_min: -2.6919 x_max: 0 y_min 2 y_max 4.24313
+Snowflakes in box: 454
+x_min: -2.47866 x_max: 0 y_min 2 y_max 4.26265
+Snowflakes in box: 429
+x_min: -2.2594 x_max: 0 y_min 2 y_max 4.28063
+Snowflakes in box: 389
+x_min: -2.03448 x_max: 0 y_min 2 y_max 4.29695
+Snowflakes in box: 344
+x_min: -1.80427 x_max: 0 y_min 2 y_max 4.31149
+Snowflakes in box: 306
+x_min: -1.56925 x_max: 0 y_min 2 y_max 4.32412
+Snowflakes in box: 257
+x_min: -1.32992 x_max: 0 y_min 2 y_max 4.33476
+Snowflakes in box: 220
+x_min: -1.08687 x_max: 0 y_min 2 y_max 4.34331
+Snowflakes in box: 165
+x_min: -0.840707 x_max: 0 y_min 2 y_max 4.34971
+Snowflakes in box: 121
+x_min: -0.592109 x_max: 0 y_min 2 y_max 4.3539
+Snowflakes in box: 64
+x_min: -0.341775 x_max: 0 y_min 2 y_max 4.35584
+Snowflakes in box: 47
+x_min: -0.090431 x_max: 0.161181 y_min 2 y_max 4.35584
+Snowflakes in box: 95
+x_min: 0 x_max: 0.412315 y_min 2 y_max 4.35552
+Snowflakes in box: 156
+x_min: 0 x_max: 0.662233 y_min 2 y_max 4.35294
+Snowflakes in box: 208
+x_min: 0 x_max: 0.910215 y_min 2 y_max 4.34813
+Snowflakes in box: 260
+x_min: 0 x_max: 1.15557 y_min 2 y_max 4.34112
+Snowflakes in box: 297
+x_min: 0 x_max: 1.39763 y_min 2 y_max 4.33197
+Snowflakes in box: 341
+x_min: 0 x_max: 1.63581 y_min 2 y_max 4.32076
+Snowflakes in box: 380
+x_min: 0 x_max: 1.86953 y_min 2 y_max 4.30759
+Snowflakes in box: 408
+x_min: 0 x_max: 2.09829 y_min 2 y_max 4.29254
+Snowflakes in box: 440
+x_min: 0 x_max: 2.32166 y_min 2 y_max 4.27574
+Snowflakes in box: 466
+x_min: 0 x_max: 2.53925 y_min 2 y_max 4.25731
+Snowflakes in box: 496
+x_min: 0 x_max: 2.75075 y_min 2 y_max 4.23738
+Snowflakes in box: 523
+x_min: 0 x_max: 2.95591 y_min 2 y_max 4.21608
+Snowflakes in box: 534
+x_min: 0 x_max: 3.15453 y_min 2 y_max 4.19355
+Snowflakes in box: 556
+x_min: 0 x_max: 3.34648 y_min 2 y_max 4.16991
+Snowflakes in box: 576
+x_min: 0 x_max: 3.53167 y_min 2 y_max 4.14532
+Snowflakes in box: 574
+x_min: 0 x_max: 3.66611 y_min 2 y_max 4.11989
+Snowflakes in box: 541
+x_min: -3.70093 x_max: 0 y_min 2 y_max 3.93014
+Snowflakes in box: 524
+x_min: -3.51962 x_max: 0 y_min 2 y_max 3.95357
+Snowflakes in box: 505
+x_min: -3.33134 x_max: 0 y_min 2 y_max 3.9762
+Snowflakes in box: 492
+x_min: -3.13611 x_max: 0 y_min 2 y_max 3.99793
+Snowflakes in box: 457
+x_min: -2.72525 x_max: 0 y_min 2 y_max 4.03813
+Snowflakes in box: 476
+x_min: -2.93403 x_max: 0 y_min 2 y_max 4.01861
+Snowflakes in box: 426
+x_min: -2.50997 x_max: 0 y_min 2 y_max 4.05634
+Snowflakes in box: 409
+x_min: -2.28847 x_max: 0 y_min 2 y_max 4.07314
+Snowflakes in box: 371
+x_min: -2.06109 x_max: 0 y_min 2 y_max 4.08838
+Snowflakes in box: 333
+x_min: -1.82823 x_max: 0 y_min 2 y_max 4.10197
+Snowflakes in box: 296
+x_min: -1.59036 x_max: 0 y_min 2 y_max 4.11378
+Snowflakes in box: 247
+x_min: -1.34802 x_max: 0 y_min 2 y_max 4.12374
+Snowflakes in box: 211
+x_min: -1.1018 x_max: 0 y_min 2 y_max 4.13174
+Snowflakes in box: 156
+x_min: -0.852346 x_max: 0 y_min 2 y_max 4.13773
+Snowflakes in box: 114
+x_min: -0.600354 x_max: 0 y_min 2 y_max 4.14165
+Snowflakes in box: 61
+x_min: -0.346552 x_max: 0 y_min 2 y_max 4.14347
+Snowflakes in box: 47
+x_min: -0.0916971 x_max: 0.163437 y_min 2 y_max 4.14347
+Snowflakes in box: 91
+x_min: 0 x_max: 0.418073 y_min 2 y_max 4.14318
+Snowflakes in box: 148
+x_min: 0 x_max: 0.671441 y_min 2 y_max 4.14076
+Snowflakes in box: 199
+x_min: 0 x_max: 0.922792 y_min 2 y_max 4.13625
+Snowflakes in box: 247
+x_min: 0 x_max: 1.1714 y_min 2 y_max 4.12969
+Snowflakes in box: 282
+x_min: 0 x_max: 1.4166 y_min 2 y_max 4.12113
+Snowflakes in box: 320
+x_min: 0 x_max: 1.65774 y_min 2 y_max 4.11064
+Snowflakes in box: 361
+x_min: 0 x_max: 1.89425 y_min 2 y_max 4.09832
+Snowflakes in box: 384
+x_min: 0 x_max: 2.12561 y_min 2 y_max 4.08426
+Snowflakes in box: 413
+x_min: 0 x_max: 2.35138 y_min 2 y_max 4.06856
+Snowflakes in box: 437
+x_min: 0 x_max: 2.57116 y_min 2 y_max 4.05136
+Snowflakes in box: 463
+x_min: 0 x_max: 2.78463 y_min 2 y_max 4.03276
+Snowflakes in box: 492
+x_min: 0 x_max: 2.99155 y_min 2 y_max 4.01291
+Snowflakes in box: 500
+x_min: 0 x_max: 3.19172 y_min 2 y_max 3.99192
+Snowflakes in box: 523
+x_min: 0 x_max: 3.385 y_min 2 y_max 3.96992
+Snowflakes in box: 537
+x_min: 0 x_max: 3.57132 y_min 2 y_max 3.94705
+Snowflakes in box: 539
+x_min: 0 x_max: 3.70648 y_min 2 y_max 3.92342
+Snowflakes in box: 499
+x_min: -3.73958 x_max: 0 y_min 2 y_max 3.72726
+Snowflakes in box: 483
+x_min: -3.55736 x_max: 0 y_min 2 y_max 3.74871
+Snowflakes in box: 469
+x_min: -3.36796 x_max: 0 y_min 2 y_max 3.76946
+Snowflakes in box: 451
+x_min: -3.17142 x_max: 0 y_min 2 y_max 3.78938
+Snowflakes in box: 438
+x_min: -2.96783 x_max: 0 y_min 2 y_max 3.80837
+Snowflakes in box: 417
+x_min: -2.75732 x_max: 0 y_min 2 y_max 3.82629
+Snowflakes in box: 397
+x_min: -2.54011 x_max: 0 y_min 2 y_max 3.84303
+Snowflakes in box: 375
+x_min: -2.31646 x_max: 0 y_min 2 y_max 3.85848
+Snowflakes in box: 340
+x_min: -2.08673 x_max: 0 y_min 2 y_max 3.87251
+Snowflakes in box: 308
+x_min: -1.85133 x_max: 0 y_min 2 y_max 3.88502
+Snowflakes in box: 273
+x_min: -1.61073 x_max: 0 y_min 2 y_max 3.89591
+Snowflakes in box: 233
+x_min: -1.36549 x_max: 0 y_min 2 y_max 3.90508
+Snowflakes in box: 196
+x_min: -1.11622 x_max: 0 y_min 2 y_max 3.91246
+Snowflakes in box: 145
+x_min: -0.863589 x_max: 0 y_min 2 y_max 3.91798
+Snowflakes in box: 107
+x_min: -0.60832 x_max: 0 y_min 2 y_max 3.9216
+Snowflakes in box: 58
+x_min: -0.351168 x_max: 0 y_min 2 y_max 3.92328
+Snowflakes in box: 41
+x_min: -0.0929207 x_max: 0.165617 y_min 2 y_max 3.92328
+Snowflakes in box: 83
+x_min: 0 x_max: 0.423637 y_min 2 y_max 3.92301
+Snowflakes in box: 137
+x_min: 0 x_max: 0.680338 y_min 2 y_max 3.92078
+Snowflakes in box: 185
+x_min: 0 x_max: 0.93494 y_min 2 y_max 3.91662
+Snowflakes in box: 227
+x_min: 0 x_max: 1.1867 y_min 2 y_max 3.91057
+Snowflakes in box: 267
+x_min: 0 x_max: 1.4349 y_min 2 y_max 3.90268
+Snowflakes in box: 304
+x_min: 0 x_max: 1.67889 y_min 2 y_max 3.89301
+Snowflakes in box: 339
+x_min: 0 x_max: 1.91808 y_min 2 y_max 3.88166
+Snowflakes in box: 357
+x_min: 0 x_max: 2.15194 y_min 2 y_max 3.86871
+Snowflakes in box: 386
+x_min: 0 x_max: 2.38 y_min 2 y_max 3.85427
+Snowflakes in box: 406
+x_min: 0 x_max: 2.60186 y_min 2 y_max 3.83845
+Snowflakes in box: 426
+x_min: 0 x_max: 2.81721 y_min 2 y_max 3.82136
+Snowflakes in box: 450
+x_min: 0 x_max: 3.02579 y_min 2 y_max 3.80313
+Snowflakes in box: 464
+x_min: 0 x_max: 3.22742 y_min 2 y_max 3.78387
+Snowflakes in box: 485
+x_min: 0 x_max: 3.42195 y_min 2 y_max 3.7637
+Snowflakes in box: 491
+x_min: 0 x_max: 3.60933 y_min 2 y_max 3.74275
+Snowflakes in box: 498
+x_min: 0 x_max: 3.74516 y_min 2 y_max 3.72112
+Snowflakes in box: 444
+x_min: -3.77633 x_max: 0 y_min 2 y_max 3.51867
+Snowflakes in box: 439
+x_min: -3.59325 x_max: 0 y_min 2 y_max 3.53794
+Snowflakes in box: 426
+x_min: -3.40283 x_max: 0 y_min 2 y_max 3.5566
+Snowflakes in box: 412
+x_min: -3.20507 x_max: 0 y_min 2 y_max 3.57453
+Snowflakes in box: 398
+x_min: -3.00006 x_max: 0 y_min 2 y_max 3.59163
+Snowflakes in box: 379
+x_min: -2.78793 x_max: 0 y_min 2 y_max 3.60778
+Snowflakes in box: 356
+x_min: -2.56889 x_max: 0 y_min 2 y_max 3.62288
+Snowflakes in box: 336
+x_min: -2.34322 x_max: 0 y_min 2 y_max 3.63682
+Snowflakes in box: 306
+x_min: -2.11125 x_max: 0 y_min 2 y_max 3.64949
+Snowflakes in box: 275
+x_min: -1.87343 x_max: 0 y_min 2 y_max 3.6608
+Snowflakes in box: 243
+x_min: -1.63022 x_max: 0 y_min 2 y_max 3.67064
+Snowflakes in box: 202
+x_min: -1.38222 x_max: 0 y_min 2 y_max 3.67893
+Snowflakes in box: 174
+x_min: -1.13003 x_max: 0 y_min 2 y_max 3.68561
+Snowflakes in box: 130
+x_min: -0.874363 x_max: 0 y_min 2 y_max 3.69061
+Snowflakes in box: 96
+x_min: -0.615954 x_max: 0 y_min 2 y_max 3.69389
+Snowflakes in box: 51
+x_min: -0.355593 x_max: 0 y_min 2 y_max 3.69541
+Snowflakes in box: 41
+x_min: -0.0940937 x_max: 0.167707 y_min 2 y_max 3.69541
+Snowflakes in box: 76
+x_min: 0 x_max: 0.42897 y_min 2 y_max 3.69516
+Snowflakes in box: 127
+x_min: 0 x_max: 0.688864 y_min 2 y_max 3.69314
+Snowflakes in box: 171
+x_min: 0 x_max: 0.94658 y_min 2 y_max 3.68938
+Snowflakes in box: 211
+x_min: 0 x_max: 1.20134 y_min 2 y_max 3.6839
+Snowflakes in box: 244
+x_min: 0 x_max: 1.45242 y_min 2 y_max 3.67676
+Snowflakes in box: 278
+x_min: 0 x_max: 1.69914 y_min 2 y_max 3.66802
+Snowflakes in box: 310
+x_min: 0 x_max: 1.94088 y_min 2 y_max 3.65776
+Snowflakes in box: 325
+x_min: 0 x_max: 2.17711 y_min 2 y_max 3.64606
+Snowflakes in box: 343
+x_min: 0 x_max: 2.40734 y_min 2 y_max 3.63303
+Snowflakes in box: 355
+x_min: 0 x_max: 2.63118 y_min 2 y_max 3.61875
+Snowflakes in box: 373
+x_min: 0 x_max: 2.8483 y_min 2 y_max 3.60334
+Snowflakes in box: 394
+x_min: 0 x_max: 3.05844 y_min 2 y_max 3.58691
+Snowflakes in box: 416
+x_min: 0 x_max: 3.26143 y_min 2 y_max 3.56957
+Snowflakes in box: 436
+x_min: 0 x_max: 3.45713 y_min 2 y_max 3.55142
+Snowflakes in box: 442
+x_min: 0 x_max: 3.64549 y_min 2 y_max 3.53258
+Snowflakes in box: 447
+x_min: 0 x_max: 3.78193 y_min 2 y_max 3.51315
+Snowflakes in box: 391
+x_min: -3.81094 x_max: 0 y_min 2 y_max 3.30459
+Snowflakes in box: 384
+x_min: -3.6271 x_max: 0 y_min 2 y_max 3.32149
+Snowflakes in box: 367
+x_min: -3.43572 x_max: 0 y_min 2 y_max 3.33786
+Snowflakes in box: 357
+x_min: -3.23684 x_max: 0 y_min 2 y_max 3.35361
+Snowflakes in box: 345
+x_min: -3.03051 x_max: 0 y_min 2 y_max 3.36863
+Snowflakes in box: 331
+x_min: -2.81687 x_max: 0 y_min 2 y_max 3.38284
+Snowflakes in box: 315
+x_min: -2.59612 x_max: 0 y_min 2 y_max 3.39613
+Snowflakes in box: 295
+x_min: -2.36854 x_max: 0 y_min 2 y_max 3.4084
+Snowflakes in box: 274
+x_min: -2.13448 x_max: 0 y_min 2 y_max 3.41956
+Snowflakes in box: 249
+x_min: -1.89437 x_max: 0 y_min 2 y_max 3.42953
+Snowflakes in box: 218
+x_min: -1.64871 x_max: 0 y_min 2 y_max 3.43821
+Snowflakes in box: 182
+x_min: -1.39809 x_max: 0 y_min 2 y_max 3.44553
+Snowflakes in box: 83
+x_min: -0.623204 x_max: 0 y_min 2 y_max 3.45872
+Snowflakes in box: 156
+x_min: -1.14314 x_max: 0 y_min 2 y_max 3.45142
+Snowflakes in box: 119
+x_min: -0.88459 x_max: 0 y_min 2 y_max 3.45583
+Snowflakes in box: 46
+x_min: -0.359794 x_max: 0 y_min 2 y_max 3.46007
+Snowflakes in box: 35
+x_min: -0.0952077 x_max: 0.169692 y_min 2 y_max 3.46007
+Snowflakes in box: 63
+x_min: 0 x_max: 0.434034 y_min 2 y_max 3.45985
+Snowflakes in box: 105
+x_min: 0 x_max: 0.696959 y_min 2 y_max 3.45807
+Snowflakes in box: 147
+x_min: 0 x_max: 0.957628 y_min 2 y_max 3.45474
+Snowflakes in box: 178
+x_min: 0 x_max: 1.21524 y_min 2 y_max 3.44991
+Snowflakes in box: 211
+x_min: 0 x_max: 1.46904 y_min 2 y_max 3.44361
+Snowflakes in box: 240
+x_min: 0 x_max: 1.71833 y_min 2 y_max 3.4359
+Snowflakes in box: 264
+x_min: 0 x_max: 1.96249 y_min 2 y_max 3.42685
+Snowflakes in box: 285
+x_min: 0 x_max: 2.20094 y_min 2 y_max 3.41654
+Snowflakes in box: 301
+x_min: 0 x_max: 2.43322 y_min 2 y_max 3.40506
+Snowflakes in box: 315
+x_min: 0 x_max: 2.65891 y_min 2 y_max 3.39249
+Snowflakes in box: 334
+x_min: 0 x_max: 2.87768 y_min 2 y_max 3.37893
+Snowflakes in box: 349
+x_min: 0 x_max: 3.08928 y_min 2 y_max 3.36448
+Snowflakes in box: 376
+x_min: 0 x_max: 3.29353 y_min 2 y_max 3.34925
+Snowflakes in box: 389
+x_min: 0 x_max: 3.49031 y_min 2 y_max 3.33332
+Snowflakes in box: 393
+x_min: 0 x_max: 3.67956 y_min 2 y_max 3.31679
+Snowflakes in box: 399
+x_min: 0 x_max: 3.81656 y_min 2 y_max 3.29975
+Snowflakes in box: 323
+x_min: -3.8432 x_max: 0 y_min 2 y_max 3.08531
+Snowflakes in box: 321
+x_min: -3.65866 x_max: 0 y_min 2 y_max 3.09964
+Snowflakes in box: 308
+x_min: -3.46643 x_max: 0 y_min 2 y_max 3.11354
+Snowflakes in box: 301
+x_min: -3.26651 x_max: 0 y_min 2 y_max 3.12691
+Snowflakes in box: 287
+x_min: -3.05897 x_max: 0 y_min 2 y_max 3.13968
+Snowflakes in box: 270
+x_min: -2.84394 x_max: 0 y_min 2 y_max 3.15176
+Snowflakes in box: 260
+x_min: -2.62161 x_max: 0 y_min 2 y_max 3.16306
+Snowflakes in box: 249
+x_min: -2.39226 x_max: 0 y_min 2 y_max 3.17351
+Snowflakes in box: 233
+x_min: -2.15625 x_max: 0 y_min 2 y_max 3.18303
+Snowflakes in box: 209
+x_min: -1.91401 x_max: 0 y_min 2 y_max 3.19152
+Snowflakes in box: 185
+x_min: -1.66605 x_max: 0 y_min 2 y_max 3.19892
+Snowflakes in box: 157
+x_min: -1.41298 x_max: 0 y_min 2 y_max 3.20516
+Snowflakes in box: 132
+x_min: -1.15545 x_max: 0 y_min 2 y_max 3.21019
+Snowflakes in box: 70
+x_min: -0.630012 x_max: 0 y_min 2 y_max 3.21642
+Snowflakes in box: 102
+x_min: -0.894193 x_max: 0 y_min 2 y_max 3.21396
+Snowflakes in box: 40
+x_min: -0.363741 x_max: 0 y_min 2 y_max 3.21757
+Snowflakes in box: 31
+x_min: -0.0962541 x_max: 0.171556 y_min 2 y_max 3.21757
+Snowflakes in box: 57
+x_min: 0 x_max: 0.438791 y_min 2 y_max 3.21738
+Snowflakes in box: 95
+x_min: 0 x_max: 0.704561 y_min 2 y_max 3.21586
+Snowflakes in box: 135
+x_min: 0 x_max: 0.968001 y_min 2 y_max 3.21303
+Snowflakes in box: 164
+x_min: 0 x_max: 1.22828 y_min 2 y_max 3.2089
+Snowflakes in box: 191
+x_min: 0 x_max: 1.48463 y_min 2 y_max 3.20353
+Snowflakes in box: 218
+x_min: 0 x_max: 1.73634 y_min 2 y_max 3.19695
+Snowflakes in box: 238
+x_min: 0 x_max: 1.98274 y_min 2 y_max 3.18924
+Snowflakes in box: 258
+x_min: 0 x_max: 2.22328 y_min 2 y_max 3.18045
+Snowflakes in box: 269
+x_min: 0 x_max: 2.45745 y_min 2 y_max 3.17067
+Snowflakes in box: 280
+x_min: 0 x_max: 2.68486 y_min 2 y_max 3.15997
+Snowflakes in box: 295
+x_min: 0 x_max: 2.90516 y_min 2 y_max 3.14843
+Snowflakes in box: 308
+x_min: 0 x_max: 3.11811 y_min 2 y_max 3.13615
+Snowflakes in box: 331
+x_min: 0 x_max: 3.32351 y_min 2 y_max 3.1232
+Snowflakes in box: 343
+x_min: 0 x_max: 3.52127 y_min 2 y_max 3.10968
+Snowflakes in box: 336
+x_min: 0 x_max: 3.71134 y_min 2 y_max 3.09566
+Snowflakes in box: 337
+x_min: 0 x_max: 3.84885 y_min 2 y_max 3.08121
+Snowflakes in box: 263
+x_min: -3.87291 x_max: 0 y_min 2 y_max 2.86118
+Snowflakes in box: 262
+x_min: -3.68774 x_max: 0 y_min 2 y_max 2.87276
+Snowflakes in box: 247
+x_min: -3.49474 x_max: 0 y_min 2 y_max 2.88398
+Snowflakes in box: 239
+x_min: -3.29389 x_max: 0 y_min 2 y_max 2.8948
+Snowflakes in box: 228
+x_min: -3.08524 x_max: 0 y_min 2 y_max 2.90513
+Snowflakes in box: 216
+x_min: -2.86894 x_max: 0 y_min 2 y_max 2.91491
+Snowflakes in box: 208
+x_min: -2.64516 x_max: 0 y_min 2 y_max 2.92408
+Snowflakes in box: 200
+x_min: -2.41419 x_max: 0 y_min 2 y_max 2.93255
+Snowflakes in box: 187
+x_min: -2.17639 x_max: 0 y_min 2 y_max 2.94026
+Snowflakes in box: 167
+x_min: -1.93219 x_max: 0 y_min 2 y_max 2.94715
+Snowflakes in box: 150
+x_min: -1.68211 x_max: 0 y_min 2 y_max 2.95316
+Snowflakes in box: 127
+x_min: -1.42677 x_max: 0 y_min 2 y_max 2.95823
+Snowflakes in box: 105
+x_min: -1.16685 x_max: 0 y_min 2 y_max 2.96232
+Snowflakes in box: 82
+x_min: -0.903094 x_max: 0 y_min 2 y_max 2.96538
+Snowflakes in box: 60
+x_min: -0.636324 x_max: 0 y_min 2 y_max 2.96738
+Snowflakes in box: 37
+x_min: -0.367401 x_max: 0 y_min 2 y_max 2.96832
+Snowflakes in box: 30
+x_min: -0.0972244 x_max: 0.173285 y_min 2 y_max 2.96832
+Snowflakes in box: 46
+x_min: 0 x_max: 0.443202 y_min 2 y_max 2.96816
+Snowflakes in box: 74
+x_min: 0 x_max: 0.711609 y_min 2 y_max 2.96693
+Snowflakes in box: 110
+x_min: 0 x_max: 0.977616 y_min 2 y_max 2.96462
+Snowflakes in box: 131
+x_min: 0 x_max: 1.24037 y_min 2 y_max 2.96127
+Snowflakes in box: 153
+x_min: 0 x_max: 1.49908 y_min 2 y_max 2.9569
+Snowflakes in box: 174
+x_min: 0 x_max: 1.75301 y_min 2 y_max 2.95156
+Snowflakes in box: 192
+x_min: 0 x_max: 2.00149 y_min 2 y_max 2.9453
+Snowflakes in box: 203
+x_min: 0 x_max: 2.24394 y_min 2 y_max 2.93817
+Snowflakes in box: 216
+x_min: 0 x_max: 2.47986 y_min 2 y_max 2.93024
+Snowflakes in box: 227
+x_min: 0 x_max: 2.70884 y_min 2 y_max 2.92157
+Snowflakes in box: 240
+x_min: 0 x_max: 2.93054 y_min 2 y_max 2.91222
+Snowflakes in box: 255
+x_min: 0 x_max: 3.14471 y_min 2 y_max 2.90228
+Snowflakes in box: 264
+x_min: 0 x_max: 3.35117 y_min 2 y_max 2.8918
+Snowflakes in box: 272
+x_min: 0 x_max: 3.54981 y_min 2 y_max 2.88086
+Snowflakes in box: 270
+x_min: 0 x_max: 3.74061 y_min 2 y_max 2.86953
+Snowflakes in box: 269
+x_min: 0 x_max: 3.87857 y_min 2 y_max 2.85787
+Snowflakes in box: 199
+x_min: -3.89984 x_max: 0 y_min 2 y_max 2.63259
+Snowflakes in box: 197
+x_min: -3.71413 x_max: 0 y_min 2 y_max 2.64123
+Snowflakes in box: 193
+x_min: -3.52044 x_max: 0 y_min 2 y_max 2.64962
+Snowflakes in box: 186
+x_min: -3.31876 x_max: 0 y_min 2 y_max 2.6577
+Snowflakes in box: 178
+x_min: -3.10913 x_max: 0 y_min 2 y_max 2.66543
+Snowflakes in box: 166
+x_min: -2.89168 x_max: 0 y_min 2 y_max 2.67275
+Snowflakes in box: 160
+x_min: -2.6666 x_max: 0 y_min 2 y_max 2.67961
+Snowflakes in box: 152
+x_min: -2.43416 x_max: 0 y_min 2 y_max 2.68596
+Snowflakes in box: 142
+x_min: -2.19473 x_max: 0 y_min 2 y_max 2.69174
+Snowflakes in box: 130
+x_min: -1.94875 x_max: 0 y_min 2 y_max 2.69691
+Snowflakes in box: 117
+x_min: -1.69675 x_max: 0 y_min 2 y_max 2.70142
+Snowflakes in box: 99
+x_min: -1.43935 x_max: 0 y_min 2 y_max 2.70522
+Snowflakes in box: 83
+x_min: -1.17725 x_max: 0 y_min 2 y_max 2.70829
+Snowflakes in box: 67
+x_min: -0.911217 x_max: 0 y_min 2 y_max 2.71059
+Snowflakes in box: 48
+x_min: -0.642085 x_max: 0 y_min 2 y_max 2.71209
+Snowflakes in box: 30
+x_min: -0.370742 x_max: 0 y_min 2 y_max 2.71279
+Snowflakes in box: 23
+x_min: -0.0981102 x_max: 0.174863 y_min 2 y_max 2.71279
+Snowflakes in box: 36
+x_min: 0 x_max: 0.447228 y_min 2 y_max 2.71268
+Snowflakes in box: 60
+x_min: 0 x_max: 0.718041 y_min 2 y_max 2.71175
+Snowflakes in box: 90
+x_min: 0 x_max: 0.986389 y_min 2 y_max 2.71002
+Snowflakes in box: 105
+x_min: 0 x_max: 1.2514 y_min 2 y_max 2.7075
+Snowflakes in box: 122
+x_min: 0 x_max: 1.51225 y_min 2 y_max 2.70423
+Snowflakes in box: 137
+x_min: 0 x_max: 1.7682 y_min 2 y_max 2.70022
+Snowflakes in box: 150
+x_min: 0 x_max: 2.01857 y_min 2 y_max 2.69552
+Snowflakes in box: 157
+x_min: 0 x_max: 2.26276 y_min 2 y_max 2.69018
+Snowflakes in box: 169
+x_min: 0 x_max: 2.50026 y_min 2 y_max 2.68423
+Snowflakes in box: 177
+x_min: 0 x_max: 2.73066 y_min 2 y_max 2.67773
+Snowflakes in box: 184
+x_min: 0 x_max: 2.95362 y_min 2 y_max 2.67074
+Snowflakes in box: 192
+x_min: 0 x_max: 3.16888 y_min 2 y_max 2.6633
+Snowflakes in box: 195
+x_min: 0 x_max: 3.37628 y_min 2 y_max 2.65546
+Snowflakes in box: 203
+x_min: 0 x_max: 3.57572 y_min 2 y_max 2.64729
+Snowflakes in box: 203
+x_min: 0 x_max: 3.76717 y_min 2 y_max 2.63883
+Snowflakes in box: 203
+x_min: 0 x_max: 3.90551 y_min 2 y_max 2.63012
+Snowflakes in box: 121
+x_min: -3.92381 x_max: 0 y_min 2 y_max 2.4
+Snowflakes in box: 121
+x_min: -3.73763 x_max: 0 y_min 2 y_max 2.40554
+Snowflakes in box: 115
+x_min: -3.54334 x_max: 0 y_min 2 y_max 2.41093
+Snowflakes in box: 115
+x_min: -3.34093 x_max: 0 y_min 2 y_max 2.41612
+Snowflakes in box: 110
+x_min: -3.13043 x_max: 0 y_min 2 y_max 2.42109
+Snowflakes in box: 105
+x_min: -2.91197 x_max: 0 y_min 2 y_max 2.42579
+Snowflakes in box: 100
+x_min: -2.68574 x_max: 0 y_min 2 y_max 2.43021
+Snowflakes in box: 95
+x_min: -2.45201 x_max: 0 y_min 2 y_max 2.43429
+Snowflakes in box: 87
+x_min: -2.21113 x_max: 0 y_min 2 y_max 2.43802
+Snowflakes in box: 81
+x_min: -1.96357 x_max: 0 y_min 2 y_max 2.44135
+Snowflakes in box: 75
+x_min: -1.70985 x_max: 0 y_min 2 y_max 2.44425
+Snowflakes in box: 67
+x_min: -1.45061 x_max: 0 y_min 2 y_max 2.4467
+Snowflakes in box: 53
+x_min: -1.18656 x_max: 0 y_min 2 y_max 2.44868
+Snowflakes in box: 40
+x_min: -0.918489 x_max: 0 y_min 2 y_max 2.45016
+Snowflakes in box: 30
+x_min: -0.647243 x_max: 0 y_min 2 y_max 2.45114
+Snowflakes in box: 20
+x_min: -0.373733 x_max: 0 y_min 2 y_max 2.45159
+Snowflakes in box: 16
+x_min: -0.0989034 x_max: 0.176277 y_min 2 y_max 2.45159
+Snowflakes in box: 26
+x_min: 0 x_max: 0.450833 y_min 2 y_max 2.45151
+Snowflakes in box: 46
+x_min: 0 x_max: 0.7238 y_min 2 y_max 2.45091
+Snowflakes in box: 64
+x_min: 0 x_max: 0.994243 y_min 2 y_max 2.4498
+Snowflakes in box: 70
+x_min: 0 x_max: 1.26127 y_min 2 y_max 2.44817
+Snowflakes in box: 82
+x_min: 0 x_max: 1.52404 y_min 2 y_max 2.44606
+Snowflakes in box: 90
+x_min: 0 x_max: 1.78179 y_min 2 y_max 2.44348
+Snowflakes in box: 98
+x_min: 0 x_max: 2.03384 y_min 2 y_max 2.44045
+Snowflakes in box: 104
+x_min: 0 x_max: 2.27957 y_min 2 y_max 2.43701
+Snowflakes in box: 111
+x_min: 0 x_max: 2.51848 y_min 2 y_max 2.43318
+Snowflakes in box: 118
+x_min: 0 x_max: 2.75014 y_min 2 y_max 2.429
+Snowflakes in box: 123
+x_min: 0 x_max: 2.97421 y_min 2 y_max 2.4245
+Snowflakes in box: 126
+x_min: 0 x_max: 3.19045 y_min 2 y_max 2.41971
+Snowflakes in box: 132
+x_min: 0 x_max: 3.39867 y_min 2 y_max 2.41468
+Snowflakes in box: 134
+x_min: 0 x_max: 3.5988 y_min 2 y_max 2.40943
+Snowflakes in box: 134
+x_min: 0 x_max: 3.79081 y_min 2 y_max 2.404
+Snowflakes in box: 135
+x_min: 0 x_max: 3.9295 y_min 2 y_max 2.39841
+Snowflakes in box: 78
+x_min: -3.94464 x_max: 0 y_min 1.92488 y_max 2.16391
+Snowflakes in box: 75
+x_min: -3.75806 x_max: 0 y_min 1.92382 y_max 2.16621
+Snowflakes in box: 73
+x_min: -3.56326 x_max: 0 y_min 1.92278 y_max 2.16845
+Snowflakes in box: 70
+x_min: -3.36022 x_max: 0 y_min 1.92178 y_max 2.1706
+Snowflakes in box: 68
+x_min: -3.14898 x_max: 0 y_min 1.92082 y_max 2.17267
+Snowflakes in box: 63
+x_min: -2.92965 x_max: 0 y_min 1.91991 y_max 2.17463
+Snowflakes in box: 61
+x_min: -2.70242 x_max: 0 y_min 1.91906 y_max 2.17646
+Snowflakes in box: 57
+x_min: -2.46756 x_max: 0 y_min 1.91827 y_max 2.17817
+Snowflakes in box: 55
+x_min: -2.22543 x_max: 0 y_min 1.91755 y_max 2.17972
+Snowflakes in box: 51
+x_min: -1.97649 x_max: 0 y_min 1.9169 y_max 2.1811
+Snowflakes in box: 41
+x_min: -1.46044 x_max: 0 y_min 1.91586 y_max 2.18334
+Snowflakes in box: 47
+x_min: -1.72128 x_max: 0 y_min 1.91634 y_max 2.18231
+Snowflakes in box: 35
+x_min: -1.19469 x_max: 0 y_min 1.91548 y_max 2.18416
+Snowflakes in box: 30
+x_min: -0.92484 x_max: 0 y_min 1.91519 y_max 2.18478
+Snowflakes in box: 20
+x_min: -0.651749 x_max: 0 y_min 1.915 y_max 2.18518
+Snowflakes in box: 13
+x_min: -0.376347 x_max: 0 y_min 1.91492 y_max 2.18537
+Snowflakes in box: 9
+x_min: -0.0995965 x_max: 0.177512 y_min 1.91492 y_max 2.18537
+Snowflakes in box: 13
+x_min: 0 x_max: 0.453982 y_min 1.91493 y_max 2.18534
+Snowflakes in box: 28
+x_min: 0 x_max: 0.728831 y_min 1.91505 y_max 2.18509
+Snowflakes in box: 35
+x_min: 0 x_max: 1.0011 y_min 1.91526 y_max 2.18463
+Snowflakes in box: 40
+x_min: 0 x_max: 1.26989 y_min 1.91558 y_max 2.18395
+Snowflakes in box: 45
+x_min: 0 x_max: 1.53433 y_min 1.91599 y_max 2.18307
+Snowflakes in box: 51
+x_min: 0 x_max: 1.79366 y_min 1.91649 y_max 2.18199
+Snowflakes in box: 59
+x_min: 0 x_max: 2.04716 y_min 1.91708 y_max 2.18073
+Snowflakes in box: 64
+x_min: 0 x_max: 2.29424 y_min 1.91774 y_max 2.1793
+Snowflakes in box: 66
+x_min: 0 x_max: 2.53437 y_min 1.91848 y_max 2.1777
+Snowflakes in box: 75
+x_min: 0 x_max: 2.76711 y_min 1.91929 y_max 2.17596
+Snowflakes in box: 80
+x_min: 0 x_max: 2.99215 y_min 1.92016 y_max 2.17409
+Snowflakes in box: 79
+x_min: 0 x_max: 3.20922 y_min 1.92108 y_max 2.1721
+Snowflakes in box: 73
+x_min: 0 x_max: 3.41816 y_min 1.92206 y_max 2.17001
+Snowflakes in box: 75
+x_min: 0 x_max: 3.61888 y_min 1.92307 y_max 2.16783
+Snowflakes in box: 75
+x_min: 0 x_max: 3.81136 y_min 1.92411 y_max 2.16557
+Snowflakes in box: 76
+x_min: 0 x_max: 3.95034 y_min 1.92519 y_max 2.16325
+Snowflakes in box: 103
+x_min: -3.96217 x_max: 0 y_min 1.68352 y_max 2
+Snowflakes in box: 104
+x_min: -3.77526 x_max: 0 y_min 1.67898 y_max 2
+Snowflakes in box: 99
+x_min: -3.58004 x_max: 0 y_min 1.67457 y_max 2
+Snowflakes in box: 99
+x_min: -3.37648 x_max: 0 y_min 1.67031 y_max 2
+Snowflakes in box: 95
+x_min: -3.16462 x_max: 0 y_min 1.66623 y_max 2
+Snowflakes in box: 90
+x_min: -2.94456 x_max: 0 y_min 1.66236 y_max 2
+Snowflakes in box: 83
+x_min: -2.71649 x_max: 0 y_min 1.65873 y_max 2
+Snowflakes in box: 76
+x_min: -2.48069 x_max: 0 y_min 1.65536 y_max 2
+Snowflakes in box: 73
+x_min: -2.2375 x_max: 0 y_min 1.65229 y_max 2
+Snowflakes in box: 66
+x_min: -1.9874 x_max: 0 y_min 1.64953 y_max 2
+Snowflakes in box: 52
+x_min: -1.73094 x_max: 0 y_min 1.64713 y_max 2
+Snowflakes in box: 50
+x_min: -1.46874 x_max: 0 y_min 1.6451 y_max 2
+Snowflakes in box: 44
+x_min: -1.20156 x_max: 0 y_min 1.64347 y_max 2
+Snowflakes in box: 32
+x_min: -0.930208 x_max: 0 y_min 1.64224 y_max 2
+Snowflakes in box: 17
+x_min: -0.655559 x_max: 0 y_min 1.64143 y_max 2
+Snowflakes in box: 8
+x_min: -0.378556 x_max: 0 y_min 1.64106 y_max 2
+Snowflakes in box: 4
+x_min: -0.100182 x_max: 0.178556 y_min 1.64106 y_max 2
+Snowflakes in box: 18
+x_min: 0 x_max: 0.456645 y_min 1.64112 y_max 2
+Snowflakes in box: 29
+x_min: 0 x_max: 0.733083 y_min 1.64162 y_max 2
+Snowflakes in box: 37
+x_min: 0 x_max: 1.0069 y_min 1.64254 y_max 2
+Snowflakes in box: 46
+x_min: 0 x_max: 1.27717 y_min 1.64389 y_max 2
+Snowflakes in box: 55
+x_min: 0 x_max: 1.54302 y_min 1.64564 y_max 2
+Snowflakes in box: 61
+x_min: 0 x_max: 1.80367 y_min 1.64777 y_max 2
+Snowflakes in box: 74
+x_min: 0 x_max: 2.05841 y_min 1.65027 y_max 2
+Snowflakes in box: 80
+x_min: 0 x_max: 2.30662 y_min 1.65312 y_max 2
+Snowflakes in box: 82
+x_min: 0 x_max: 2.54777 y_min 1.65628 y_max 2
+Snowflakes in box: 88
+x_min: 0 x_max: 2.78143 y_min 1.65972 y_max 2
+Snowflakes in box: 90
+x_min: 0 x_max: 3.00727 y_min 1.66343 y_max 2
+Snowflakes in box: 96
+x_min: 0 x_max: 3.22504 y_min 1.66736 y_max 2
+Snowflakes in box: 98
+x_min: 0 x_max: 3.43457 y_min 1.67149 y_max 2
+Snowflakes in box: 98
+x_min: 0 x_max: 3.63579 y_min 1.6758 y_max 2
+Snowflakes in box: 99
+x_min: 0 x_max: 3.82866 y_min 1.68025 y_max 2
+Snowflakes in box: 96
+x_min: 0 x_max: 3.96788 y_min 1.68481 y_max 2
+Snowflakes in box: 163
+x_min: -3.97626 x_max: 0 y_min 1.44045 y_max 2
+Snowflakes in box: 161
+x_min: -3.78909 x_max: 0 y_min 1.43237 y_max 2
+Snowflakes in box: 155
+x_min: -3.59353 x_max: 0 y_min 1.42452 y_max 2
+Snowflakes in box: 152
+x_min: -3.38956 x_max: 0 y_min 1.41692 y_max 2
+Snowflakes in box: 145
+x_min: -3.17721 x_max: 0 y_min 1.40965 y_max 2
+Snowflakes in box: 140
+x_min: -2.95657 x_max: 0 y_min 1.40275 y_max 2
+Snowflakes in box: 127
+x_min: -2.72783 x_max: 0 y_min 1.39626 y_max 2
+Snowflakes in box: 119
+x_min: -2.49126 x_max: 0 y_min 1.39025 y_max 2
+Snowflakes in box: 111
+x_min: -2.24723 x_max: 0 y_min 1.38477 y_max 2
+Snowflakes in box: 102
+x_min: -1.9962 x_max: 0 y_min 1.37986 y_max 2
+Snowflakes in box: 84
+x_min: -1.73872 x_max: 0 y_min 1.37557 y_max 2
+Snowflakes in box: 78
+x_min: -1.47544 x_max: 0 y_min 1.37194 y_max 2
+Snowflakes in box: 64
+x_min: -1.20711 x_max: 0 y_min 1.36902 y_max 2
+Snowflakes in box: 48
+x_min: -0.934539 x_max: 0 y_min 1.36683 y_max 2
+Snowflakes in box: 27
+x_min: -0.658632 x_max: 0 y_min 1.36539 y_max 2
+Snowflakes in box: 15
+x_min: -0.380339 x_max: 0 y_min 1.36472 y_max 2
+Snowflakes in box: 9
+x_min: -0.100655 x_max: 0.179398 y_min 1.36472 y_max 2
+Snowflakes in box: 29
+x_min: 0 x_max: 0.458793 y_min 1.36483 y_max 2
+Snowflakes in box: 47
+x_min: 0 x_max: 0.736514 y_min 1.36572 y_max 2
+Snowflakes in box: 60
+x_min: 0 x_max: 1.01158 y_min 1.36737 y_max 2
+Snowflakes in box: 80
+x_min: 0 x_max: 1.28304 y_min 1.36977 y_max 2
+Snowflakes in box: 95
+x_min: 0 x_max: 1.55003 y_min 1.37289 y_max 2
+Snowflakes in box: 112
+x_min: 0 x_max: 1.81175 y_min 1.37671 y_max 2
+Snowflakes in box: 127
+x_min: 0 x_max: 2.06748 y_min 1.38118 y_max 2
+Snowflakes in box: 140
+x_min: 0 x_max: 2.3166 y_min 1.38625 y_max 2
+Snowflakes in box: 147
+x_min: 0 x_max: 2.55857 y_min 1.39189 y_max 2
+Snowflakes in box: 156
+x_min: 0 x_max: 2.79297 y_min 1.39804 y_max 2
+Snowflakes in box: 166
+x_min: 0 x_max: 3.01945 y_min 1.40465 y_max 2
+Snowflakes in box: 171
+x_min: 0 x_max: 3.23777 y_min 1.41166 y_max 2
+Snowflakes in box: 177
+x_min: 0 x_max: 3.44778 y_min 1.41903 y_max 2
+Snowflakes in box: 178
+x_min: 0 x_max: 3.64938 y_min 1.4267 y_max 2
+Snowflakes in box: 178
+x_min: 0 x_max: 3.84257 y_min 1.43463 y_max 2
+Snowflakes in box: 173
+x_min: 0 x_max: 3.98198 y_min 1.44276 y_max 2
+Snowflakes in box: 236
+x_min: -3.9868 x_max: 0 y_min 1.19636 y_max 2
+Snowflakes in box: 237
+x_min: -3.79943 x_max: 0 y_min 1.18469 y_max 2
+Snowflakes in box: 232
+x_min: -3.60363 x_max: 0 y_min 1.17334 y_max 2
+Snowflakes in box: 228
+x_min: -3.39935 x_max: 0 y_min 1.16237 y_max 2
+Snowflakes in box: 221
+x_min: -3.18663 x_max: 0 y_min 1.15186 y_max 2
+Snowflakes in box: 215
+x_min: -2.96556 x_max: 0 y_min 1.14188 y_max 2
+Snowflakes in box: 201
+x_min: -2.73632 x_max: 0 y_min 1.1325 y_max 2
+Snowflakes in box: 186
+x_min: -2.49919 x_max: 0 y_min 1.12381 y_max 2
+Snowflakes in box: 169
+x_min: -2.25453 x_max: 0 y_min 1.11588 y_max 2
+Snowflakes in box: 153
+x_min: -2.0028 x_max: 0 y_min 1.10877 y_max 2
+Snowflakes in box: 131
+x_min: -1.74456 x_max: 0 y_min 1.10257 y_max 2
+Snowflakes in box: 117
+x_min: -1.48046 x_max: 0 y_min 1.09733 y_max 2
+Snowflakes in box: 95
+x_min: -1.21126 x_max: 0 y_min 1.09309 y_max 2
+Snowflakes in box: 71
+x_min: -0.937788 x_max: 0 y_min 1.08992 y_max 2
+Snowflakes in box: 42
+x_min: -0.660937 x_max: 0 y_min 1.08784 y_max 2
+Snowflakes in box: 26
+x_min: -0.381676 x_max: 0 y_min 1.08687 y_max 2
+Snowflakes in box: 16
+x_min: -0.10101 x_max: 0.18003 y_min 1.08687 y_max 2
+Snowflakes in box: 38
+x_min: 0 x_max: 0.460404 y_min 1.08703 y_max 2
+Snowflakes in box: 63
+x_min: 0 x_max: 0.739088 y_min 1.08831 y_max 2
+Snowflakes in box: 83
+x_min: 0 x_max: 1.01508 y_min 1.0907 y_max 2
+Snowflakes in box: 109
+x_min: 0 x_max: 1.28745 y_min 1.09418 y_max 2
+Snowflakes in box: 130
+x_min: 0 x_max: 1.55529 y_min 1.0987 y_max 2
+Snowflakes in box: 151
+x_min: 0 x_max: 1.81781 y_min 1.10422 y_max 2
+Snowflakes in box: 166
+x_min: 0 x_max: 2.07428 y_min 1.11068 y_max 2
+Snowflakes in box: 188
+x_min: 0 x_max: 2.32407 y_min 1.11803 y_max 2
+Snowflakes in box: 202
+x_min: 0 x_max: 2.56666 y_min 1.12618 y_max 2
+Snowflakes in box: 217
+x_min: 0 x_max: 2.8016 y_min 1.13507 y_max 2
+Snowflakes in box: 225
+x_min: 0 x_max: 3.02857 y_min 1.14463 y_max 2
+Snowflakes in box: 234
+x_min: 0 x_max: 3.24731 y_min 1.15476 y_max 2
+Snowflakes in box: 240
+x_min: 0 x_max: 3.45766 y_min 1.16541 y_max 2
+Snowflakes in box: 248
+x_min: 0 x_max: 3.65956 y_min 1.1765 y_max 2
+Snowflakes in box: 248
+x_min: 0 x_max: 3.85298 y_min 1.18795 y_max 2
+Snowflakes in box: 247
+x_min: 0 x_max: 3.99252 y_min 1.19969 y_max 2
+Snowflakes in box: 303
+x_min: -3.9937 x_max: 0 y_min 0.951929 y_max 2
+Snowflakes in box: 300
+x_min: -3.8062 x_max: 0 y_min 0.936659 y_max 2
+Snowflakes in box: 298
+x_min: -3.61024 x_max: 0 y_min 0.921797 y_max 2
+Snowflakes in box: 291
+x_min: -3.40577 x_max: 0 y_min 0.907435 y_max 2
+Snowflakes in box: 278
+x_min: -3.1928 x_max: 0 y_min 0.893668 y_max 2
+Snowflakes in box: 267
+x_min: -2.97145 x_max: 0 y_min 0.880595 y_max 2
+Snowflakes in box: 252
+x_min: -2.74188 x_max: 0 y_min 0.868316 y_max 2
+Snowflakes in box: 231
+x_min: -2.50438 x_max: 0 y_min 0.85693 y_max 2
+Snowflakes in box: 213
+x_min: -2.2593 x_max: 0 y_min 0.846536 y_max 2
+Snowflakes in box: 195
+x_min: -2.00712 x_max: 0 y_min 0.837229 y_max 2
+Snowflakes in box: 151
+x_min: -1.48376 x_max: 0 y_min 0.822223 y_max 2
+Snowflakes in box: 170
+x_min: -1.74838 x_max: 0 y_min 0.829098 y_max 2
+Snowflakes in box: 128
+x_min: -1.21399 x_max: 0 y_min 0.816677 y_max 2
+Snowflakes in box: 93
+x_min: -0.939918 x_max: 0 y_min 0.812516 y_max 2
+Snowflakes in box: 53
+x_min: -0.662449 x_max: 0 y_min 0.809787 y_max 2
+Snowflakes in box: 31
+x_min: -0.382553 x_max: 0 y_min 0.808519 y_max 2
+Snowflakes in box: 22
+x_min: -0.101243 x_max: 0.180444 y_min 0.808519 y_max 2
+Snowflakes in box: 51
+x_min: 0 x_max: 0.461461 y_min 0.808727 y_max 2
+Snowflakes in box: 80
+x_min: 0 x_max: 0.740776 y_min 0.810408 y_max 2
+Snowflakes in box: 109
+x_min: 0 x_max: 1.01738 y_min 0.813543 y_max 2
+Snowflakes in box: 136
+x_min: 0 x_max: 1.29033 y_min 0.818099 y_max 2
+Snowflakes in box: 164
+x_min: 0 x_max: 1.55874 y_min 0.824025 y_max 2
+Snowflakes in box: 190
+x_min: 0 x_max: 1.82178 y_min 0.831261 y_max 2
+Snowflakes in box: 213
+x_min: 0 x_max: 2.07873 y_min 0.839731 y_max 2
+Snowflakes in box: 238
+x_min: 0 x_max: 2.32897 y_min 0.849353 y_max 2
+Snowflakes in box: 258
+x_min: 0 x_max: 2.57196 y_min 0.860036 y_max 2
+Snowflakes in box: 273
+x_min: 0 x_max: 2.80726 y_min 0.871683 y_max 2
+Snowflakes in box: 282
+x_min: 0 x_max: 3.03454 y_min 0.884196 y_max 2
+Snowflakes in box: 296
+x_min: 0 x_max: 3.25355 y_min 0.897474 y_max 2
+Snowflakes in box: 302
+x_min: 0 x_max: 3.46413 y_min 0.911418 y_max 2
+Snowflakes in box: 306
+x_min: 0 x_max: 3.66622 y_min 0.92593 y_max 2
+Snowflakes in box: 310
+x_min: 0 x_max: 3.85979 y_min 0.940916 y_max 2
+Snowflakes in box: 307
+x_min: 0 x_max: 3.99942 y_min 0.956286 y_max 2
+Snowflakes in box: 388
+x_min: -3.9969 x_max: 0 y_min 0.707866 y_max 2
+Snowflakes in box: 380
+x_min: -3.80935 x_max: 0 y_min 0.689007 y_max 2
+Snowflakes in box: 376
+x_min: -3.61331 x_max: 0 y_min 0.670652 y_max 2
+Snowflakes in box: 359
+x_min: -3.40874 x_max: 0 y_min 0.652914 y_max 2
+Snowflakes in box: 342
+x_min: -3.19567 x_max: 0 y_min 0.635909 y_max 2
+Snowflakes in box: 333
+x_min: -2.97418 x_max: 0 y_min 0.61976 y_max 2
+Snowflakes in box: 320
+x_min: -2.74446 x_max: 0 y_min 0.60459 y_max 2
+Snowflakes in box: 292
+x_min: -2.50679 x_max: 0 y_min 0.590523 y_max 2
+Snowflakes in box: 273
+x_min: -2.26152 x_max: 0 y_min 0.577681 y_max 2
+Snowflakes in box: 247
+x_min: -2.00913 x_max: 0 y_min 0.566182 y_max 2
+Snowflakes in box: 219
+x_min: -1.75016 x_max: 0 y_min 0.556135 y_max 2
+Snowflakes in box: 190
+x_min: -1.48529 x_max: 0 y_min 0.54764 y_max 2
+Snowflakes in box: 156
+x_min: -1.21526 x_max: 0 y_min 0.540786 y_max 2
+Snowflakes in box: 117
+x_min: -0.940907 x_max: 0 y_min 0.535644 y_max 2
+Snowflakes in box: 65
+x_min: -0.663152 x_max: 0 y_min 0.532272 y_max 2
+Snowflakes in box: 37
+x_min: -0.382961 x_max: 0 y_min 0.530705 y_max 2
+Snowflakes in box: 31
+x_min: -0.101351 x_max: 0.180637 y_min 0.530705 y_max 2
+Snowflakes in box: 66
+x_min: 0 x_max: 0.461952 y_min 0.530962 y_max 2
+Snowflakes in box: 101
+x_min: 0 x_max: 0.74156 y_min 0.533039 y_max 2
+Snowflakes in box: 141
+x_min: 0 x_max: 1.01845 y_min 0.536914 y_max 2
+Snowflakes in box: 171
+x_min: 0 x_max: 1.29168 y_min 0.542543 y_max 2
+Snowflakes in box: 199
+x_min: 0 x_max: 1.56034 y_min 0.549867 y_max 2
+Snowflakes in box: 233
+x_min: 0 x_max: 1.82362 y_min 0.558808 y_max 2
+Snowflakes in box: 264
+x_min: 0 x_max: 2.0808 y_min 0.569274 y_max 2
+Snowflakes in box: 289
+x_min: 0 x_max: 2.33125 y_min 0.581162 y_max 2
+Snowflakes in box: 311
+x_min: 0 x_max: 2.57442 y_min 0.594361 y_max 2
+Snowflakes in box: 332
+x_min: 0 x_max: 2.80989 y_min 0.60875 y_max 2
+Snowflakes in box: 346
+x_min: 0 x_max: 3.03731 y_min 0.624208 y_max 2
+Snowflakes in box: 361
+x_min: 0 x_max: 3.25645 y_min 0.64061 y_max 2
+Snowflakes in box: 365
+x_min: 0 x_max: 3.46714 y_min 0.657834 y_max 2
+Snowflakes in box: 373
+x_min: 0 x_max: 3.66931 y_min 0.675757 y_max 2
+Snowflakes in box: 376
+x_min: 0 x_max: 3.86295 y_min 0.694265 y_max 2
+Snowflakes in box: 374
+x_min: 0 x_max: 4.00262 y_min 0.713246 y_max 2
+Snowflakes in box: 454
+x_min: -3.9969 x_max: 0 y_min 0.464875 y_max 2
+Snowflakes in box: 442
+x_min: -3.80935 x_max: 0 y_min 0.442476 y_max 2
+Snowflakes in box: 430
+x_min: -3.61331 x_max: 0 y_min 0.420676 y_max 2
+Snowflakes in box: 417
+x_min: -3.40874 x_max: 0 y_min 0.399608 y_max 2
+Snowflakes in box: 398
+x_min: -3.19567 x_max: 0 y_min 0.379412 y_max 2
+Snowflakes in box: 384
+x_min: -2.97418 x_max: 0 y_min 0.360232 y_max 2
+Snowflakes in box: 369
+x_min: -2.74446 x_max: 0 y_min 0.342215 y_max 2
+Snowflakes in box: 341
+x_min: -2.50679 x_max: 0 y_min 0.325508 y_max 2
+Snowflakes in box: 322
+x_min: -2.26152 x_max: 0 y_min 0.310257 y_max 2
+Snowflakes in box: 295
+x_min: -2.00913 x_max: 0 y_min 0.2966 y_max 2
+Snowflakes in box: 258
+x_min: -1.75016 x_max: 0 y_min 0.284668 y_max 2
+Snowflakes in box: 228
+x_min: -1.48529 x_max: 0 y_min 0.27458 y_max 2
+Snowflakes in box: 184
+x_min: -1.21526 x_max: 0 y_min 0.26644 y_max 2
+Snowflakes in box: 137
+x_min: -0.940907 x_max: 0 y_min 0.260334 y_max 2
+Snowflakes in box: 84
+x_min: -0.663152 x_max: 0 y_min 0.256328 y_max 2
+Snowflakes in box: 52
+x_min: -0.382961 x_max: 0 y_min 0.254468 y_max 2
+Snowflakes in box: 38
+x_min: -0.101351 x_max: 0.180637 y_min 0.254468 y_max 2
+Snowflakes in box: 77
+x_min: 0 x_max: 0.461952 y_min 0.254773 y_max 2
+Snowflakes in box: 119
+x_min: 0 x_max: 0.74156 y_min 0.25724 y_max 2
+Snowflakes in box: 162
+x_min: 0 x_max: 1.01845 y_min 0.261841 y_max 2
+Snowflakes in box: 196
+x_min: 0 x_max: 1.29168 y_min 0.268527 y_max 2
+Snowflakes in box: 229
+x_min: 0 x_max: 1.56034 y_min 0.277224 y_max 2
+Snowflakes in box: 269
+x_min: 0 x_max: 1.82362 y_min 0.287842 y_max 2
+Snowflakes in box: 305
+x_min: 0 x_max: 2.0808 y_min 0.300272 y_max 2
+Snowflakes in box: 334
+x_min: 0 x_max: 2.33125 y_min 0.314391 y_max 2
+Snowflakes in box: 366
+x_min: 0 x_max: 2.57442 y_min 0.330066 y_max 2
+Snowflakes in box: 392
+x_min: 0 x_max: 2.80989 y_min 0.347156 y_max 2
+Snowflakes in box: 408
+x_min: 0 x_max: 3.03731 y_min 0.365515 y_max 2
+Snowflakes in box: 433
+x_min: 0 x_max: 3.25645 y_min 0.384995 y_max 2
+Snowflakes in box: 442
+x_min: 0 x_max: 3.46714 y_min 0.405451 y_max 2
+Snowflakes in box: 452
+x_min: 0 x_max: 3.66931 y_min 0.426739 y_max 2
+Snowflakes in box: 462
+x_min: 0 x_max: 3.86295 y_min 0.448721 y_max 2
+Snowflakes in box: 459
+x_min: 0 x_max: 4.00262 y_min 0.471265 y_max 2
+Snowflakes in box: 522
+x_min: -3.99637 x_max: 0 y_min 0.223656 y_max 2
+Snowflakes in box: 517
+x_min: -3.80883 x_max: 0 y_min 0.197795 y_max 2
+Snowflakes in box: 509
+x_min: -3.61281 x_max: 0 y_min 0.172628 y_max 2
+Snowflakes in box: 495
+x_min: -3.40825 x_max: 0 y_min 0.148308 y_max 2
+Snowflakes in box: 467
+x_min: -3.1952 x_max: 0 y_min 0.124998 y_max 2
+Snowflakes in box: 448
+x_min: -2.97373 x_max: 0 y_min 0.102861 y_max 2
+Snowflakes in box: 430
+x_min: -2.74404 x_max: 0 y_min 0.0820697 y_max 2
+Snowflakes in box: 398
+x_min: -2.5064 x_max: 0 y_min 0.0627916 y_max 2
+Snowflakes in box: 371
+x_min: -2.26116 x_max: 0 y_min 0.045194 y_max 2
+Snowflakes in box: 340
+x_min: -2.0088 x_max: 0 y_min 0.029437 y_max 2
+Snowflakes in box: 300
+x_min: -1.74987 x_max: 0 y_min 0.015671 y_max 2
+Snowflakes in box: 258
+x_min: -1.48504 x_max: 0 y_min 0.00403298 y_max 2
+Snowflakes in box: 203
+x_min: -1.21505 x_max: 0 y_min -0.00535744 y_max 2
+Snowflakes in box: 151
+x_min: -0.940745 x_max: 0 y_min -0.0124008 y_max 2
+Snowflakes in box: 95
+x_min: -0.663037 x_max: 0 y_min -0.017021 y_max 2
+Snowflakes in box: 61
+x_min: -0.382894 x_max: 0 y_min -0.0191671 y_max 2
+Snowflakes in box: 45
+x_min: -0.101333 x_max: 0.180605 y_min -0.0191671 y_max 2
+Snowflakes in box: 85
+x_min: 0 x_max: 0.461872 y_min -0.0188154 y_max 2
+Snowflakes in box: 133
+x_min: 0 x_max: 0.741431 y_min -0.0159699 y_max 2
+Snowflakes in box: 185
+x_min: 0 x_max: 1.01828 y_min -0.010662 y_max 2
+Snowflakes in box: 227
+x_min: 0 x_max: 1.29146 y_min -0.00294972 y_max 2
+Snowflakes in box: 268
+x_min: 0 x_max: 1.56008 y_min 0.00708382 y_max 2
+Snowflakes in box: 312
+x_min: 0 x_max: 1.82332 y_min 0.0193333 y_max 2
+Snowflakes in box: 348
+x_min: 0 x_max: 2.08046 y_min 0.0336737 y_max 2
+Snowflakes in box: 382
+x_min: 0 x_max: 2.33088 y_min 0.049964 y_max 2
+Snowflakes in box: 420
+x_min: 0 x_max: 2.57402 y_min 0.0680508 y_max 2
+Snowflakes in box: 444
+x_min: 0 x_max: 2.80946 y_min 0.0877717 y_max 2
+Snowflakes in box: 473
+x_min: 0 x_max: 3.03686 y_min 0.108959 y_max 2
+Snowflakes in box: 499
+x_min: 0 x_max: 3.25597 y_min 0.131442 y_max 2
+Snowflakes in box: 507
+x_min: 0 x_max: 3.46665 y_min 0.155053 y_max 2
+Snowflakes in box: 514
+x_min: 0 x_max: 3.6688 y_min 0.179627 y_max 2
+Snowflakes in box: 529
+x_min: 0 x_max: 3.86243 y_min 0.205005 y_max 2
+Snowflakes in box: 528
+x_min: 0 x_max: 4.0021 y_min 0.231034 y_max 2
+Snowflakes in box: 592
+x_min: -3.99213 x_max: 0 y_min -0.0151123 y_max 2
+Snowflakes in box: 578
+x_min: -3.80466 x_max: 0 y_min -0.0443263 y_max 2
+Snowflakes in box: 559
+x_min: -3.60874 x_max: 0 y_min -0.0727518 y_max 2
+Snowflakes in box: 544
+x_min: -3.40431 x_max: 0 y_min -0.100215 y_max 2
+Snowflakes in box: 492
+x_min: -2.97011 x_max: 0 y_min -0.151525 y_max 2
+Snowflakes in box: 520
+x_min: -3.1914 x_max: 0 y_min -0.126535 y_max 2
+Snowflakes in box: 474
+x_min: -2.74062 x_max: 0 y_min -0.174993 y_max 2
+Snowflakes in box: 440
+x_min: -2.5032 x_max: 0 y_min -0.196749 y_max 2
+Snowflakes in box: 407
+x_min: -2.25822 x_max: 0 y_min -0.216606 y_max 2
+Snowflakes in box: 372
+x_min: -2.00614 x_max: 0 y_min -0.234384 y_max 2
+Snowflakes in box: 284
+x_min: -1.48301 x_max: 0 y_min -0.263041 y_max 2
+Snowflakes in box: 328
+x_min: -1.74751 x_max: 0 y_min -0.249913 y_max 2
+Snowflakes in box: 226
+x_min: -1.21337 x_max: 0 y_min -0.273633 y_max 2
+Snowflakes in box: 168
+x_min: -0.939433 x_max: 0 y_min -0.281577 y_max 2
+Snowflakes in box: 111
+x_min: -0.662105 x_max: 0 y_min -0.286787 y_max 2
+Snowflakes in box: 68
+x_min: -0.382354 x_max: 0 y_min -0.289208 y_max 2
+Snowflakes in box: 45
+x_min: -0.10119 x_max: 0.18035 y_min -0.289208 y_max 2
+Snowflakes in box: 93
+x_min: 0 x_max: 0.461221 y_min -0.288811 y_max 2
+Snowflakes in box: 147
+x_min: 0 x_max: 0.740392 y_min -0.285602 y_max 2
+Snowflakes in box: 203
+x_min: 0 x_max: 1.01686 y_min -0.279616 y_max 2
+Snowflakes in box: 259
+x_min: 0 x_max: 1.28968 y_min -0.270917 y_max 2
+Snowflakes in box: 300
+x_min: 0 x_max: 1.55795 y_min -0.2596 y_max 2
+Snowflakes in box: 348
+x_min: 0 x_max: 1.82088 y_min -0.245782 y_max 2
+Snowflakes in box: 395
+x_min: 0 x_max: 2.07772 y_min -0.229604 y_max 2
+Snowflakes in box: 431
+x_min: 0 x_max: 2.32786 y_min -0.211224 y_max 2
+Snowflakes in box: 472
+x_min: 0 x_max: 2.57075 y_min -0.190814 y_max 2
+Snowflakes in box: 498
+x_min: 0 x_max: 2.80598 y_min -0.168557 y_max 2
+Snowflakes in box: 526
+x_min: 0 x_max: 3.03318 y_min -0.144642 y_max 2
+Snowflakes in box: 547
+x_min: 0 x_max: 3.25213 y_min -0.119259 y_max 2
+Snowflakes in box: 557
+x_min: 0 x_max: 3.46266 y_min -0.0925988 y_max 2
+Snowflakes in box: 572
+x_min: 0 x_max: 3.6647 y_min -0.0648467 y_max 2
+Snowflakes in box: 587
+x_min: 0 x_max: 3.85824 y_min -0.0361823 y_max 2
+Snowflakes in box: 586
+x_min: 0 x_max: 3.99785 y_min -0.00677644 y_max 2
+Snowflakes in box: 640
+x_min: -3.9842 x_max: 0 y_min -0.250775 y_max 2
+Snowflakes in box: 632
+x_min: -3.79688 x_max: 0 y_min -0.283207 y_max 2
+Snowflakes in box: 620
+x_min: -3.60114 x_max: 0 y_min -0.314755 y_max 2
+Snowflakes in box: 597
+x_min: -3.39694 x_max: 0 y_min -0.345228 y_max 2
+Snowflakes in box: 575
+x_min: -3.1843 x_max: 0 y_min -0.374425 y_max 2
+Snowflakes in box: 548
+x_min: -2.96334 x_max: 0 y_min -0.402138 y_max 2
+Snowflakes in box: 515
+x_min: -2.73422 x_max: 0 y_min -0.428159 y_max 2
+Snowflakes in box: 475
+x_min: -2.49723 x_max: 0 y_min -0.452277 y_max 2
+Snowflakes in box: 439
+x_min: -2.25273 x_max: 0 y_min -0.474285 y_max 2
+Snowflakes in box: 406
+x_min: -2.00117 x_max: 0 y_min -0.493985 y_max 2
+Snowflakes in box: 351
+x_min: -1.74312 x_max: 0 y_min -0.51119 y_max 2
+Snowflakes in box: 307
+x_min: -1.47922 x_max: 0 y_min -0.525733 y_max 2
+Snowflakes in box: 245
+x_min: -1.21024 x_max: 0 y_min -0.537465 y_max 2
+Snowflakes in box: 182
+x_min: -0.936986 x_max: 0 y_min -0.546263 y_max 2
+Snowflakes in box: 118
+x_min: -0.660368 x_max: 0 y_min -0.552033 y_max 2
+Snowflakes in box: 70
+x_min: -0.381346 x_max: 0 y_min -0.554714 y_max 2
+Snowflakes in box: 52
+x_min: -0.100922 x_max: 0.179874 y_min -0.554714 y_max 2
+Snowflakes in box: 108
+x_min: 0 x_max: 0.460007 y_min -0.554275 y_max 2
+Snowflakes in box: 172
+x_min: 0 x_max: 0.738452 y_min -0.550721 y_max 2
+Snowflakes in box: 235
+x_min: 0 x_max: 1.01422 y_min -0.544091 y_max 2
+Snowflakes in box: 293
+x_min: 0 x_max: 1.28636 y_min -0.534457 y_max 2
+Snowflakes in box: 337
+x_min: 0 x_max: 1.55399 y_min -0.521921 y_max 2
+Snowflakes in box: 387
+x_min: 0 x_max: 1.81631 y_min -0.506613 y_max 2
+Snowflakes in box: 429
+x_min: 0 x_max: 2.0726 y_min -0.488688 y_max 2
+Snowflakes in box: 473
+x_min: 0 x_max: 2.32223 y_min -0.46832 y_max 2
+Snowflakes in box: 515
+x_min: 0 x_max: 2.56466 y_min -0.445698 y_max 2
+Snowflakes in box: 546
+x_min: 0 x_max: 2.79947 y_min -0.421024 y_max 2
+Snowflakes in box: 574
+x_min: 0 x_max: 3.02632 y_min -0.394506 y_max 2
+Snowflakes in box: 595
+x_min: 0 x_max: 3.24495 y_min -0.366354 y_max 2
+Snowflakes in box: 615
+x_min: 0 x_max: 3.45522 y_min -0.336778 y_max 2
+Snowflakes in box: 630
+x_min: 0 x_max: 3.65705 y_min -0.305982 y_max 2
+Snowflakes in box: 649
+x_min: 0 x_max: 3.85041 y_min -0.274167 y_max 2
+Snowflakes in box: 650
+x_min: 0 x_max: 3.98992 y_min -0.24152 y_max 2
+Snowflakes in box: 699
+x_min: -3.97265 x_max: 0 y_min -0.482716 y_max 2
+Snowflakes in box: 691
+x_min: -3.78555 x_max: 0 y_min -0.518205 y_max 2
+Snowflakes in box: 672
+x_min: -3.59008 x_max: 0 y_min -0.552715 y_max 2
+Snowflakes in box: 642
+x_min: -3.38621 x_max: 0 y_min -0.586038 y_max 2
+Snowflakes in box: 621
+x_min: -3.17398 x_max: 0 y_min -0.617955 y_max 2
+Snowflakes in box: 590
+x_min: -2.95349 x_max: 0 y_min -0.648242 y_max 2
+Snowflakes in box: 561
+x_min: -2.72492 x_max: 0 y_min -0.67667 y_max 2
+Snowflakes in box: 510
+x_min: -2.48855 x_max: 0 y_min -0.703011 y_max 2
+Snowflakes in box: 476
+x_min: -2.24474 x_max: 0 y_min -0.727042 y_max 2
+Snowflakes in box: 437
+x_min: -1.99395 x_max: 0 y_min -0.748547 y_max 2
+Snowflakes in box: 382
+x_min: -1.73672 x_max: 0 y_min -0.767326 y_max 2
+Snowflakes in box: 325
+x_min: -1.47373 x_max: 0 y_min -0.783196 y_max 2
+Snowflakes in box: 260
+x_min: -1.20569 x_max: 0 y_min -0.795996 y_max 2
+Snowflakes in box: 198
+x_min: -0.933429 x_max: 0 y_min -0.805594 y_max 2
+Snowflakes in box: 130
+x_min: -0.657844 x_max: 0 y_min -0.811889 y_max 2
+Snowflakes in box: 79
+x_min: -0.379882 x_max: 0 y_min -0.814812 y_max 2
+Snowflakes in box: 59
+x_min: -0.100534 x_max: 0.179182 y_min -0.814812 y_max 2
+Snowflakes in box: 119
+x_min: 0 x_max: 0.458242 y_min -0.814333 y_max 2
+Snowflakes in box: 190
+x_min: 0 x_max: 0.735635 y_min -0.810457 y_max 2
+Snowflakes in box: 256
+x_min: 0 x_max: 1.01038 y_min -0.803225 y_max 2
+Snowflakes in box: 321
+x_min: 0 x_max: 1.28154 y_min -0.792714 y_max 2
+Snowflakes in box: 364
+x_min: 0 x_max: 1.54824 y_min -0.779036 y_max 2
+Snowflakes in box: 420
+x_min: 0 x_max: 1.80968 y_min -0.762331 y_max 2
+Snowflakes in box: 471
+x_min: 0 x_max: 2.06516 y_min -0.742766 y_max 2
+Snowflakes in box: 513
+x_min: 0 x_max: 2.31404 y_min -0.720529 y_max 2
+Snowflakes in box: 556
+x_min: 0 x_max: 2.5558 y_min -0.695827 y_max 2
+Snowflakes in box: 588
+x_min: 0 x_max: 2.79001 y_min -0.668875 y_max 2
+Snowflakes in box: 621
+x_min: 0 x_max: 3.01633 y_min -0.639902 y_max 2
+Snowflakes in box: 649
+x_min: 0 x_max: 3.23451 y_min -0.609133 y_max 2
+Snowflakes in box: 670
+x_min: 0 x_max: 3.4444 y_min -0.576798 y_max 2
+Snowflakes in box: 690
+x_min: 0 x_max: 3.6459 y_min -0.54312 y_max 2
+Snowflakes in box: 710
+x_min: 0 x_max: 3.83901 y_min -0.508313 y_max 2
+Snowflakes in box: 709
+x_min: 0 x_max: 3.97837 y_min -0.472585 y_max 2
+Snowflakes in box: 751
+x_min: -3.95758 x_max: 0 y_min -0.71036 y_max 2
+Snowflakes in box: 740
+x_min: -3.77076 x_max: 0 y_min -0.748724 y_max 2
+Snowflakes in box: 725
+x_min: -3.57564 x_max: 0 y_min -0.786014 y_max 2
+Snowflakes in box: 695
+x_min: -3.37222 x_max: 0 y_min -0.822007 y_max 2
+Snowflakes in box: 663
+x_min: -3.16052 x_max: 0 y_min -0.856468 y_max 2
+Snowflakes in box: 637
+x_min: -2.94066 x_max: 0 y_min -0.889156 y_max 2
+Snowflakes in box: 603
+x_min: -2.71281 x_max: 0 y_min -0.919827 y_max 2
+Snowflakes in box: 549
+x_min: -2.47725 x_max: 0 y_min -0.948236 y_max 2
+Snowflakes in box: 516
+x_min: -2.23434 x_max: 0 y_min -0.974146 y_max 2
+Snowflakes in box: 473
+x_min: -1.98454 x_max: 0 y_min -0.997326 y_max 2
+Snowflakes in box: 408
+x_min: -1.7284 x_max: 0 y_min -1.01756 y_max 2
+Snowflakes in box: 345
+x_min: -1.46657 x_max: 0 y_min -1.03466 y_max 2
+Snowflakes in box: 276
+x_min: -1.19976 x_max: 0 y_min -1.04845 y_max 2
+Snowflakes in box: 210
+x_min: -0.928801 x_max: 0 y_min -1.05878 y_max 2
+Snowflakes in box: 139
+x_min: -0.65456 x_max: 0 y_min -1.06556 y_max 2
+Snowflakes in box: 84
+x_min: -0.377977 x_max: 0 y_min -1.06871 y_max 2
+Snowflakes in box: 63
+x_min: -0.100029 x_max: 0.178282 y_min -1.06871 y_max 2
+Snowflakes in box: 128
+x_min: 0 x_max: 0.455947 y_min -1.0682 y_max 2
+Snowflakes in box: 199
+x_min: 0 x_max: 0.731969 y_min -1.06402 y_max 2
+Snowflakes in box: 270
+x_min: 0 x_max: 1.00538 y_min -1.05623 y_max 2
+Snowflakes in box: 335
+x_min: 0 x_max: 1.27526 y_min -1.04491 y_max 2
+Snowflakes in box: 386
+x_min: 0 x_max: 1.54075 y_min -1.03018 y_max 2
+Snowflakes in box: 451
+x_min: 0 x_max: 1.80105 y_min -1.01218 y_max 2
+Snowflakes in box: 507
+x_min: 0 x_max: 2.05547 y_min -0.991095 y_max 2
+Snowflakes in box: 555
+x_min: 0 x_max: 2.30338 y_min -0.967125 y_max 2
+Snowflakes in box: 603
+x_min: 0 x_max: 2.54426 y_min -0.940489 y_max 2
+Snowflakes in box: 642
+x_min: 0 x_max: 2.77768 y_min -0.911419 y_max 2
+Snowflakes in box: 677
+x_min: 0 x_max: 3.00331 y_min -0.880156 y_max 2
+Snowflakes in box: 703
+x_min: 0 x_max: 3.2209 y_min -0.846944 y_max 2
+Snowflakes in box: 725
+x_min: 0 x_max: 3.43027 y_min -0.812029 y_max 2
+Snowflakes in box: 744
+x_min: 0 x_max: 3.63136 y_min -0.775648 y_max 2
+Snowflakes in box: 756
+x_min: 0 x_max: 3.82414 y_min -0.738033 y_max 2
+Snowflakes in box: 753
+x_min: 0 x_max: 3.96329 y_min -0.699407 y_max 2
+Snowflakes in box: 798
+x_min: -3.93911 x_max: 0 y_min -0.933186 y_max 2
+Snowflakes in box: 793
+x_min: -3.75263 x_max: 0 y_min -0.974223 y_max 2
+Snowflakes in box: 772
+x_min: -3.55797 x_max: 0 y_min -1.01409 y_max 2
+Snowflakes in box: 734
+x_min: -3.3551 x_max: 0 y_min -1.05256 y_max 2
+Snowflakes in box: 697
+x_min: -3.14405 x_max: 0 y_min -1.08937 y_max 2
+Snowflakes in box: 657
+x_min: -2.92495 x_max: 0 y_min -1.12427 y_max 2
+Snowflakes in box: 605
+x_min: -2.69799 x_max: 0 y_min -1.157 y_max 2
+Snowflakes in box: 556
+x_min: -2.46342 x_max: 0 y_min -1.18731 y_max 2
+Snowflakes in box: 514
+x_min: -2.22163 x_max: 0 y_min -1.21494 y_max 2
+Snowflakes in box: 466
+x_min: -1.97305 x_max: 0 y_min -1.23966 y_max 2
+Snowflakes in box: 400
+x_min: -1.71824 x_max: 0 y_min -1.26122 y_max 2
+Snowflakes in box: 336
+x_min: -1.45783 x_max: 0 y_min -1.27944 y_max 2
+Snowflakes in box: 266
+x_min: -1.19253 x_max: 0 y_min -1.29413 y_max 2
+Snowflakes in box: 203
+x_min: -0.92315 x_max: 0 y_min -1.30514 y_max 2
+Snowflakes in box: 136
+x_min: -0.650551 x_max: 0 y_min -1.31236 y_max 2
+Snowflakes in box: 81
+x_min: -0.375651 x_max: 0 y_min -1.31571 y_max 2
+Snowflakes in box: 61
+x_min: -0.0994121 x_max: 0.177183 y_min -1.31571 y_max 2
+Snowflakes in box: 125
+x_min: 0 x_max: 0.453144 y_min -1.31516 y_max 2
+Snowflakes in box: 194
+x_min: 0 x_max: 0.727492 y_min -1.31071 y_max 2
+Snowflakes in box: 268
+x_min: 0 x_max: 0.999278 y_min -1.30242 y_max 2
+Snowflakes in box: 329
+x_min: 0 x_max: 1.26759 y_min -1.29036 y_max 2
+Snowflakes in box: 382
+x_min: 0 x_max: 1.53159 y_min -1.27467 y_max 2
+Snowflakes in box: 446
+x_min: 0 x_max: 1.7905 y_min -1.25549 y_max 2
+Snowflakes in box: 498
+x_min: 0 x_max: 2.04362 y_min -1.23301 y_max 2
+Snowflakes in box: 552
+x_min: 0 x_max: 2.29034 y_min -1.20746 y_max 2
+Snowflakes in box: 606
+x_min: 0 x_max: 2.53014 y_min -1.17905 y_max 2
+Snowflakes in box: 646
+x_min: 0 x_max: 2.7626 y_min -1.14803 y_max 2
+Snowflakes in box: 686
+x_min: 0 x_max: 2.98738 y_min -1.11466 y_max 2
+Snowflakes in box: 727
+x_min: 0 x_max: 3.20423 y_min -1.0792 y_max 2
+Snowflakes in box: 754
+x_min: 0 x_max: 3.41298 y_min -1.0419 y_max 2
+Snowflakes in box: 782
+x_min: 0 x_max: 3.61355 y_min -1.00301 y_max 2
+Snowflakes in box: 808
+x_min: 0 x_max: 3.8059 y_min -0.96279 y_max 2
+Snowflakes in box: 815
+x_min: 0 x_max: 3.94481 y_min -0.921465 y_max 2
+Snowflakes in box: 804
+x_min: -3.91738 x_max: 0 y_min -1.15072 y_max 2
+Snowflakes in box: 788
+x_min: -3.73132 x_max: 0 y_min -1.19422 y_max 2
+Snowflakes in box: 755
+x_min: -3.53719 x_max: 0 y_min -1.23646 y_max 2
+Snowflakes in box: 719
+x_min: -3.33497 x_max: 0 y_min -1.27718 y_max 2
+Snowflakes in box: 685
+x_min: -3.12471 x_max: 0 y_min -1.31614 y_max 2
+Snowflakes in box: 649
+x_min: -2.90652 x_max: 0 y_min -1.35305 y_max 2
+Snowflakes in box: 598
+x_min: -2.6806 x_max: 0 y_min -1.38766 y_max 2
+Snowflakes in box: 541
+x_min: -2.44721 x_max: 0 y_min -1.41968 y_max 2
+Snowflakes in box: 503
+x_min: -2.20672 x_max: 0 y_min -1.44887 y_max 2
+Snowflakes in box: 456
+x_min: -1.95958 x_max: 0 y_min -1.47496 y_max 2
+Snowflakes in box: 390
+x_min: -1.70633 x_max: 0 y_min -1.49773 y_max 2
+Snowflakes in box: 329
+x_min: -1.44759 x_max: 0 y_min -1.51695 y_max 2
+Snowflakes in box: 258
+x_min: -1.18406 x_max: 0 y_min -1.53244 y_max 2
+Snowflakes in box: 195
+x_min: -0.916534 x_max: 0 y_min -1.54405 y_max 2
+Snowflakes in box: 131
+x_min: -0.645857 x_max: 0 y_min -1.55167 y_max 2
+Snowflakes in box: 59
+x_min: -0.0986902 x_max: 0.175897 y_min -1.5552 y_max 2
+Snowflakes in box: 78
+x_min: -0.372929 x_max: 0 y_min -1.5552 y_max 2
+Snowflakes in box: 122
+x_min: 0 x_max: 0.449863 y_min -1.55462 y_max 2
+Snowflakes in box: 192
+x_min: 0 x_max: 0.722252 y_min -1.54994 y_max 2
+Snowflakes in box: 262
+x_min: 0 x_max: 0.992132 y_min -1.54119 y_max 2
+Snowflakes in box: 323
+x_min: 0 x_max: 1.25862 y_min -1.52847 y_max 2
+Snowflakes in box: 375
+x_min: 0 x_max: 1.52087 y_min -1.51191 y_max 2
+Snowflakes in box: 435
+x_min: 0 x_max: 1.77814 y_min -1.49167 y_max 2
+Snowflakes in box: 486
+x_min: 0 x_max: 2.02974 y_min -1.46795 y_max 2
+Snowflakes in box: 538
+x_min: 0 x_max: 2.27506 y_min -1.44096 y_max 2
+Snowflakes in box: 595
+x_min: 0 x_max: 2.51359 y_min -1.41095 y_max 2
+Snowflakes in box: 635
+x_min: 0 x_max: 2.74491 y_min -1.37817 y_max 2
+Snowflakes in box: 673
+x_min: 0 x_max: 2.96868 y_min -1.34289 y_max 2
+Snowflakes in box: 716
+x_min: 0 x_max: 3.18466 y_min -1.30537 y_max 2
+Snowflakes in box: 740
+x_min: 0 x_max: 3.39266 y_min -1.2659 y_max 2
+Snowflakes in box: 769
+x_min: 0 x_max: 3.59261 y_min -1.22472 y_max 2
+Snowflakes in box: 806
+x_min: 0 x_max: 3.78446 y_min -1.1821 y_max 2
+Snowflakes in box: 818
+x_min: 0 x_max: 3.92306 y_min -1.1383 y_max 2
+Snowflakes in box: 789
+x_min: -3.89256 x_max: 0 y_min -1.36257 y_max 2
+Snowflakes in box: 773
+x_min: -3.70699 x_max: 0 y_min -1.40829 y_max 2
+Snowflakes in box: 738
+x_min: -3.51349 x_max: 0 y_min -1.45267 y_max 2
+Snowflakes in box: 703
+x_min: -3.31203 x_max: 0 y_min -1.49544 y_max 2
+Snowflakes in box: 666
+x_min: -3.10266 x_max: 0 y_min -1.53632 y_max 2
+Snowflakes in box: 639
+x_min: -2.88552 x_max: 0 y_min -1.57504 y_max 2
+Snowflakes in box: 580
+x_min: -2.66079 x_max: 0 y_min -1.61131 y_max 2
+Snowflakes in box: 530
+x_min: -2.42876 x_max: 0 y_min -1.64487 y_max 2
+Snowflakes in box: 493
+x_min: -2.18976 x_max: 0 y_min -1.67544 y_max 2
+Snowflakes in box: 443
+x_min: -1.94426 x_max: 0 y_min -1.70276 y_max 2
+Snowflakes in box: 381
+x_min: -1.69279 x_max: 0 y_min -1.72658 y_max 2
+Snowflakes in box: 323
+x_min: -1.43594 x_max: 0 y_min -1.74669 y_max 2
+Snowflakes in box: 254
+x_min: -1.17443 x_max: 0 y_min -1.76289 y_max 2
+Snowflakes in box: 192
+x_min: -0.909015 x_max: 0 y_min -1.77504 y_max 2
+Snowflakes in box: 131
+x_min: -0.640524 x_max: 0 y_min -1.783 y_max 2
+Snowflakes in box: 77
+x_min: -0.369836 x_max: 0 y_min -1.78669 y_max 2
+Snowflakes in box: 57
+x_min: -0.0978701 x_max: 0.174436 y_min -1.78669 y_max 2
+Snowflakes in box: 120
+x_min: 0 x_max: 0.446136 y_min -1.78609 y_max 2
+Snowflakes in box: 189
+x_min: 0 x_max: 0.716298 y_min -1.78119 y_max 2
+Snowflakes in box: 255
+x_min: 0 x_max: 0.984012 y_min -1.77204 y_max 2
+Snowflakes in box: 315
+x_min: 0 x_max: 1.24841 y_min -1.75874 y_max 2
+Snowflakes in box: 364
+x_min: 0 x_max: 1.50868 y_min -1.74142 y_max 2
+Snowflakes in box: 424
+x_min: 0 x_max: 1.76408 y_min -1.72025 y_max 2
+Snowflakes in box: 473
+x_min: 0 x_max: 2.01394 y_min -1.69542 y_max 2
+Snowflakes in box: 526
+x_min: 0 x_max: 2.25766 y_min -1.66716 y_max 2
+Snowflakes in box: 579
+x_min: 0 x_max: 2.49474 y_min -1.63573 y_max 2
+Snowflakes in box: 622
+x_min: 0 x_max: 2.72475 y_min -1.60137 y_max 2
+Snowflakes in box: 661
+x_min: 0 x_max: 2.94737 y_min -1.56438 y_max 2
+Snowflakes in box: 703
+x_min: 0 x_max: 3.16234 y_min -1.52503 y_max 2
+Snowflakes in box: 729
+x_min: 0 x_max: 3.36949 y_min -1.48359 y_max 2
+Snowflakes in box: 759
+x_min: 0 x_max: 3.56871 y_min -1.44034 y_max 2
+Snowflakes in box: 788
+x_min: 0 x_max: 3.75998 y_min -1.39556 y_max 2
+Snowflakes in box: 798
+x_min: 0 x_max: 3.89823 y_min -1.3495 y_max 2
+Snowflakes in box: 774
+x_min: -3.86482 x_max: 0 y_min -1.56836 y_max 2
+Snowflakes in box: 756
+x_min: -3.67983 x_max: 0 y_min -1.61609 y_max 2
+Snowflakes in box: 719
+x_min: -3.48703 x_max: 0 y_min -1.66238 y_max 2
+Snowflakes in box: 684
+x_min: -3.28643 x_max: 0 y_min -1.70695 y_max 2
+Snowflakes in box: 650
+x_min: -3.07809 x_max: 0 y_min -1.74954 y_max 2
+Snowflakes in box: 618
+x_min: -2.86213 x_max: 0 y_min -1.78985 y_max 2
+Snowflakes in box: 565
+x_min: -2.63874 x_max: 0 y_min -1.8276 y_max 2
+Snowflakes in box: 519
+x_min: -2.40822 x_max: 0 y_min -1.8625 y_max 2
+Snowflakes in box: 484
+x_min: -2.1709 x_max: 0 y_min -1.89427 y_max 2
+Snowflakes in box: 434
+x_min: -1.92723 x_max: 0 y_min -1.92265 y_max 2
+Snowflakes in box: 368
+x_min: -1.67773 x_max: 0 y_min -1.94739 y_max 2
+Snowflakes in box: 315
+x_min: -1.42301 x_max: 0 y_min -1.96827 y_max 2
+Snowflakes in box: 250
+x_min: -1.16374 x_max: 0 y_min -1.98509 y_max 2
+Snowflakes in box: 185
+x_min: -0.900666 x_max: 0 y_min -1.99769 y_max 2
+Snowflakes in box: 126
+x_min: -0.634602 x_max: 0 y_min -2.00595 y_max 2
+Snowflakes in box: 71
+x_min: -0.366403 x_max: 0 y_min -2.00978 y_max 2
+Snowflakes in box: 53
+x_min: -0.0969597 x_max: 0.172814 y_min -2.00978 y_max 2
+Snowflakes in box: 117
+x_min: 0 x_max: 0.441998 y_min -2.00915 y_max 2
+Snowflakes in box: 183
+x_min: 0 x_max: 0.709686 y_min -2.00407 y_max 2
+Snowflakes in box: 245
+x_min: 0 x_max: 0.974993 y_min -1.99458 y_max 2
+Snowflakes in box: 303
+x_min: 0 x_max: 1.23708 y_min -1.98078 y_max 2
+Snowflakes in box: 355
+x_min: 0 x_max: 1.49514 y_min -1.9628 y_max 2
+Snowflakes in box: 409
+x_min: 0 x_max: 1.74846 y_min -1.94082 y_max 2
+Snowflakes in box: 467
+x_min: 0 x_max: 1.99638 y_min -1.91503 y_max 2
+Snowflakes in box: 511
+x_min: 0 x_max: 2.23831 y_min -1.88567 y_max 2
+Snowflakes in box: 566
+x_min: 0 x_max: 2.47376 y_min -1.85299 y_max 2
+Snowflakes in box: 611
+x_min: 0 x_max: 2.70231 y_min -1.81726 y_max 2
+Snowflakes in box: 645
+x_min: 0 x_max: 2.92363 y_min -1.77876 y_max 2
+Snowflakes in box: 692
+x_min: 0 x_max: 3.13746 y_min -1.73778 y_max 2
+Snowflakes in box: 717
+x_min: 0 x_max: 3.34364 y_min -1.69461 y_max 2
+Snowflakes in box: 742
+x_min: 0 x_max: 3.54205 y_min -1.64952 y_max 2
+Snowflakes in box: 768
+x_min: 0 x_max: 3.73265 y_min -1.6028 y_max 2
+Snowflakes in box: 783
+x_min: 0 x_max: 3.87048 y_min -1.55471 y_max 2
+Snowflakes in box: 756
+x_min: -3.83438 x_max: 0 y_min -1.76782 y_max 2
+Snowflakes in box: 740
+x_min: -3.65003 x_max: 0 y_min -1.81732 y_max 2
+Snowflakes in box: 706
+x_min: -3.45803 x_max: 0 y_min -1.86528 y_max 2
+Snowflakes in box: 669
+x_min: -3.25839 x_max: 0 y_min -1.91144 y_max 2
+Snowflakes in box: 627
+x_min: -3.05118 x_max: 0 y_min -1.95551 y_max 2
+Snowflakes in box: 599
+x_min: -2.83652 x_max: 0 y_min -1.9972 y_max 2
+Snowflakes in box: 549
+x_min: -2.61463 x_max: 0 y_min -2.03621 y_max 2
+Snowflakes in box: 501
+x_min: -2.38576 x_max: 0 y_min -2.07226 y_max 2
+Snowflakes in box: 470
+x_min: -2.15029 x_max: 0 y_min -2.10506 y_max 2
+Snowflakes in box: 418
+x_min: -1.90863 x_max: 0 y_min -2.13435 y_max 2
+Snowflakes in box: 354
+x_min: -1.6613 x_max: 0 y_min -2.15987 y_max 2
+Snowflakes in box: 308
+x_min: -1.40889 x_max: 0 y_min -2.18139 y_max 2
+Snowflakes in box: 243
+x_min: -1.15207 x_max: 0 y_min -2.19873 y_max 2
+Snowflakes in box: 181
+x_min: -0.89156 x_max: 0 y_min -2.21172 y_max 2
+Snowflakes in box: 120
+x_min: -0.628145 x_max: 0 y_min -2.22022 y_max 2
+Snowflakes in box: 71
+x_min: -0.362659 x_max: 0 y_min -2.22417 y_max 2
+Snowflakes in box: 53
+x_min: -0.0959671 x_max: 0.171045 y_min -2.22417 y_max 2
+Snowflakes in box: 116
+x_min: 0 x_max: 0.437487 y_min -2.22353 y_max 2
+Snowflakes in box: 182
+x_min: 0 x_max: 0.702476 y_min -2.21829 y_max 2
+Snowflakes in box: 242
+x_min: 0 x_max: 0.965157 y_min -2.20851 y_max 2
+Snowflakes in box: 301
+x_min: 0 x_max: 1.22471 y_min -2.19429 y_max 2
+Snowflakes in box: 352
+x_min: 0 x_max: 1.48036 y_min -2.17576 y_max 2
+Snowflakes in box: 398
+x_min: 0 x_max: 1.7314 y_min -2.15309 y_max 2
+Snowflakes in box: 453
+x_min: 0 x_max: 1.97719 y_min -2.12648 y_max 2
+Snowflakes in box: 501
+x_min: 0 x_max: 2.21716 y_min -2.09618 y_max 2
+Snowflakes in box: 549
+x_min: 0 x_max: 2.45082 y_min -2.06244 y_max 2
+Snowflakes in box: 595
+x_min: 0 x_max: 2.67775 y_min -2.02553 y_max 2
+Snowflakes in box: 632
+x_min: 0 x_max: 2.89764 y_min -1.98573 y_max 2
+Snowflakes in box: 671
+x_min: 0 x_max: 3.11022 y_min -1.94334 y_max 2
+Snowflakes in box: 696
+x_min: 0 x_max: 3.31531 y_min -1.89866 y_max 2
+Snowflakes in box: 723
+x_min: 0 x_max: 3.5128 y_min -1.85196 y_max 2
+Snowflakes in box: 748
+x_min: 0 x_max: 3.70265 y_min -1.80354 y_max 2
+Snowflakes in box: 763
+x_min: 0 x_max: 3.84002 y_min -1.75366 y_max 2
+Snowflakes in box: 742
+x_min: -3.80143 x_max: 0 y_min -1.96072 y_max 2
+Snowflakes in box: 713
+x_min: -3.6178 x_max: 0 y_min -2.01175 y_max 2
+Snowflakes in box: 684
+x_min: -3.42668 x_max: 0 y_min -2.06116 y_max 2
+Snowflakes in box: 652
+x_min: -3.2281 x_max: 0 y_min -2.10867 y_max 2
+Snowflakes in box: 613
+x_min: -3.02213 x_max: 0 y_min -2.154 y_max 2
+Snowflakes in box: 581
+x_min: -2.80891 x_max: 0 y_min -2.19686 y_max 2
+Snowflakes in box: 520
+x_min: -2.58863 x_max: 0 y_min -2.23694 y_max 2
+Snowflakes in box: 481
+x_min: -2.36157 x_max: 0 y_min -2.27395 y_max 2
+Snowflakes in box: 453
+x_min: -2.12809 x_max: 0 y_min -2.3076 y_max 2
+Snowflakes in box: 401
+x_min: -1.88861 x_max: 0 y_min -2.33764 y_max 2
+Snowflakes in box: 337
+x_min: -1.64362 x_max: 0 y_min -2.3638 y_max 2
+Snowflakes in box: 295
+x_min: -1.39372 x_max: 0 y_min -2.38586 y_max 2
+Snowflakes in box: 236
+x_min: -1.13953 x_max: 0 y_min -2.40362 y_max 2
+Snowflakes in box: 178
+x_min: -0.881773 x_max: 0 y_min -2.41691 y_max 2
+Snowflakes in box: 116
+x_min: -0.621207 x_max: 0 y_min -2.42562 y_max 2
+Snowflakes in box: 67
+x_min: -0.358637 x_max: 0 y_min -2.42967 y_max 2
+Snowflakes in box: 52
+x_min: -0.0949008 x_max: 0.169145 y_min -2.42967 y_max 2
+Snowflakes in box: 113
+x_min: 0 x_max: 0.432639 y_min -2.42901 y_max 2
+Snowflakes in box: 178
+x_min: 0 x_max: 0.694729 y_min -2.42364 y_max 2
+Snowflakes in box: 233
+x_min: 0 x_max: 0.954585 y_min -2.41363 y_max 2
+Snowflakes in box: 290
+x_min: 0 x_max: 1.21141 y_min -2.39907 y_max 2
+Snowflakes in box: 339
+x_min: 0 x_max: 1.46446 y_min -2.38008 y_max 2
+Snowflakes in box: 389
+x_min: 0 x_max: 1.71305 y_min -2.35685 y_max 2
+Snowflakes in box: 440
+x_min: 0 x_max: 1.95654 y_min -2.32957 y_max 2
+Snowflakes in box: 484
+x_min: 0 x_max: 2.19438 y_min -2.29849 y_max 2
+Snowflakes in box: 532
+x_min: 0 x_max: 2.4261 y_min -2.26386 y_max 2
+Snowflakes in box: 580
+x_min: 0 x_max: 2.65128 y_min -2.22596 y_max 2
+Snowflakes in box: 619
+x_min: 0 x_max: 2.8696 y_min -2.18507 y_max 2
+Snowflakes in box: 651
+x_min: 0 x_max: 3.0808 y_min -2.14149 y_max 2
+Snowflakes in box: 685
+x_min: 0 x_max: 3.28471 y_min -2.09552 y_max 2
+Snowflakes in box: 703
+x_min: 0 x_max: 3.48119 y_min -2.04744 y_max 2
+Snowflakes in box: 729
+x_min: 0 x_max: 3.6702 y_min -1.99755 y_max 2
+Snowflakes in box: 743
+x_min: 0 x_max: 3.80705 y_min -1.94612 y_max 2
+Snowflakes in box: 719
+x_min: -3.7662 x_max: 0 y_min -2.1469 y_max 2
+Snowflakes in box: 695
+x_min: -3.58336 x_max: 0 y_min -2.19921 y_max 2
+Snowflakes in box: 665
+x_min: -3.39321 x_max: 0 y_min -2.24984 y_max 2
+Snowflakes in box: 626
+x_min: -3.19579 x_max: 0 y_min -2.29849 y_max 2
+Snowflakes in box: 596
+x_min: -2.99116 x_max: 0 y_min -2.34487 y_max 2
+Snowflakes in box: 568
+x_min: -2.77948 x_max: 0 y_min -2.38868 y_max 2
+Snowflakes in box: 508
+x_min: -2.56094 x_max: 0 y_min -2.42963 y_max 2
+Snowflakes in box: 468
+x_min: -2.33583 x_max: 0 y_min -2.46742 y_max 2
+Snowflakes in box: 433
+x_min: -2.10448 x_max: 0 y_min -2.50176 y_max 2
+Snowflakes in box: 382
+x_min: -1.86732 x_max: 0 y_min -2.5324 y_max 2
+Snowflakes in box: 327
+x_min: -1.62484 x_max: 0 y_min -2.55906 y_max 2
+Snowflakes in box: 284
+x_min: -1.37759 x_max: 0 y_min -2.58154 y_max 2
+Snowflakes in box: 226
+x_min: -1.12621 x_max: 0 y_min -2.59963 y_max 2
+Snowflakes in box: 112
+x_min: -0.613844 x_max: 0 y_min -2.62204 y_max 2
+Snowflakes in box: 169
+x_min: -0.871385 x_max: 0 y_min -2.61317 y_max 2
+Snowflakes in box: 63
+x_min: -0.354369 x_max: 0 y_min -2.62616 y_max 2
+Snowflakes in box: 50
+x_min: -0.0937694 x_max: 0.167129 y_min -2.62616 y_max 2
+Snowflakes in box: 111
+x_min: 0 x_max: 0.427495 y_min -2.62549 y_max 2
+Snowflakes in box: 170
+x_min: 0 x_max: 0.686507 y_min -2.62003 y_max 2
+Snowflakes in box: 225
+x_min: 0 x_max: 0.943362 y_min -2.60983 y_max 2
+Snowflakes in box: 284
+x_min: 0 x_max: 1.19729 y_min -2.595 y_max 2
+Snowflakes in box: 333
+x_min: 0 x_max: 1.44758 y_min -2.57565 y_max 2
+Snowflakes in box: 382
+x_min: 0 x_max: 1.69354 y_min -2.55198 y_max 2
+Snowflakes in box: 431
+x_min: 0 x_max: 1.93458 y_min -2.52417 y_max 2
+Snowflakes in box: 470
+x_min: 0 x_max: 2.17015 y_min -2.49247 y_max 2
+Snowflakes in box: 517
+x_min: 0 x_max: 2.39979 y_min -2.45713 y_max 2
+Snowflakes in box: 559
+x_min: 0 x_max: 2.62308 y_min -2.41842 y_max 2
+Snowflakes in box: 598
+x_min: 0 x_max: 2.83972 y_min -2.37664 y_max 2
+Snowflakes in box: 630
+x_min: 0 x_max: 3.04943 y_min -2.33207 y_max 2
+Snowflakes in box: 661
+x_min: 0 x_max: 3.25204 y_min -2.28502 y_max 2
+Snowflakes in box: 687
+x_min: 0 x_max: 3.44743 y_min -2.23579 y_max 2
+Snowflakes in box: 711
+x_min: 0 x_max: 3.63552 y_min -2.18466 y_max 2
+Snowflakes in box: 720
+x_min: 0 x_max: 3.77179 y_min -2.13191 y_max 2
+Snowflakes in box: 694
+x_min: -3.7289 x_max: 0 y_min -2.32623 y_max 2
+Snowflakes in box: 670
+x_min: -3.54692 x_max: 0 y_min -2.37962 y_max 2
+Snowflakes in box: 638
+x_min: -3.35783 x_max: 0 y_min -2.43124 y_max 2
+Snowflakes in box: 617
+x_min: -3.16165 x_max: 0 y_min -2.4808 y_max 2
+Snowflakes in box: 574
+x_min: -2.95847 x_max: 0 y_min -2.52802 y_max 2
+Snowflakes in box: 543
+x_min: -2.74844 x_max: 0 y_min -2.57259 y_max 2
+Snowflakes in box: 496
+x_min: -2.53176 x_max: 0 y_min -2.61422 y_max 2
+Snowflakes in box: 457
+x_min: -2.30871 x_max: 0 y_min -2.65261 y_max 2
+Snowflakes in box: 423
+x_min: -2.07963 x_max: 0 y_min -2.68749 y_max 2
+Snowflakes in box: 371
+x_min: -1.84492 x_max: 0 y_min -2.71857 y_max 2
+Snowflakes in box: 315
+x_min: -1.60508 x_max: 0 y_min -2.74562 y_max 2
+Snowflakes in box: 273
+x_min: -1.36064 x_max: 0 y_min -2.76841 y_max 2
+Snowflakes in box: 214
+x_min: -1.11222 x_max: 0 y_min -2.78674 y_max 2
+Snowflakes in box: 162
+x_min: -0.860471 x_max: 0 y_min -2.80047 y_max 2
+Snowflakes in box: 107
+x_min: -0.60611 x_max: 0 y_min -2.80945 y_max 2
+Snowflakes in box: 61
+x_min: -0.349887 x_max: 0 y_min -2.81362 y_max 2
+Snowflakes in box: 49
+x_min: -0.0925814 x_max: 0.165012 y_min -2.81362 y_max 2
+Snowflakes in box: 111
+x_min: 0 x_max: 0.422094 y_min -2.81294 y_max 2
+Snowflakes in box: 166
+x_min: 0 x_max: 0.677871 y_min -2.80741 y_max 2
+Snowflakes in box: 221
+x_min: 0 x_max: 0.931571 y_min -2.79708 y_max 2
+Snowflakes in box: 278
+x_min: 0 x_max: 1.18246 y_min -2.78205 y_max 2
+Snowflakes in box: 326
+x_min: 0 x_max: 1.42982 y_min -2.76244 y_max 2
+Snowflakes in box: 370
+x_min: 0 x_max: 1.67303 y_min -2.73843 y_max 2
+Snowflakes in box: 415
+x_min: 0 x_max: 1.91148 y_min -2.71023 y_max 2
+Snowflakes in box: 453
+x_min: 0 x_max: 2.14464 y_min -2.67805 y_max 2
+Snowflakes in box: 501
+x_min: 0 x_max: 2.37207 y_min -2.64216 y_max 2
+Snowflakes in box: 542
+x_min: 0 x_max: 2.59336 y_min -2.60283 y_max 2
+Snowflakes in box: 581
+x_min: 0 x_max: 2.80819 y_min -2.56034 y_max 2
+Snowflakes in box: 611
+x_min: 0 x_max: 3.01632 y_min -2.515 y_max 2
+Snowflakes in box: 641
+x_min: 0 x_max: 3.21754 y_min -2.46709 y_max 2
+Snowflakes in box: 661
+x_min: 0 x_max: 3.41173 y_min -2.41691 y_max 2
+Snowflakes in box: 677
+x_min: 0 x_max: 3.59882 y_min -2.36477 y_max 2
+Snowflakes in box: 692
+x_min: 0 x_max: 3.73447 y_min -2.31093 y_max 2
+Snowflakes in box: 671
+x_min: -3.68974 x_max: 0 y_min -2.49866 y_max 2
+Snowflakes in box: 642
+x_min: -3.50871 x_max: 0 y_min -2.5529 y_max 2
+Snowflakes in box: 620
+x_min: -3.32075 x_max: 0 y_min -2.6053 y_max 2
+Snowflakes in box: 594
+x_min: -3.12591 x_max: 0 y_min -2.65558 y_max 2
+Snowflakes in box: 561
+x_min: -2.92427 x_max: 0 y_min -2.70344 y_max 2
+Snowflakes in box: 524
+x_min: -2.71599 x_max: 0 y_min -2.74858 y_max 2
+Snowflakes in box: 476
+x_min: -2.50127 x_max: 0 y_min -2.79071 y_max 2
+Snowflakes in box: 439
+x_min: -2.28039 x_max: 0 y_min -2.82954 y_max 2
+Snowflakes in box: 407
+x_min: -2.05369 x_max: 0 y_min -2.86478 y_max 2
+Snowflakes in box: 358
+x_min: -1.82157 x_max: 0 y_min -2.89619 y_max 2
+Snowflakes in box: 305
+x_min: -1.58449 x_max: 0 y_min -2.9235 y_max 2
+Snowflakes in box: 267
+x_min: -1.34299 x_max: 0 y_min -2.9465 y_max 2
+Snowflakes in box: 207
+x_min: -1.09765 x_max: 0 y_min -2.965 y_max 2
+Snowflakes in box: 160
+x_min: -0.849109 x_max: 0 y_min -2.97884 y_max 2
+Snowflakes in box: 106
+x_min: -0.598061 x_max: 0 y_min -2.9879 y_max 2
+Snowflakes in box: 61
+x_min: -0.345223 x_max: 0 y_min -2.99211 y_max 2
+Snowflakes in box: 49
+x_min: -0.091345 x_max: 0.162809 y_min -2.99211 y_max 2
+Snowflakes in box: 106
+x_min: 0 x_max: 0.416472 y_min -2.99142 y_max 2
+Snowflakes in box: 162
+x_min: 0 x_max: 0.668881 y_min -2.98584 y_max 2
+Snowflakes in box: 210
+x_min: 0 x_max: 0.919295 y_min -2.97542 y_max 2
+Snowflakes in box: 265
+x_min: 0 x_max: 1.167 y_min -2.96026 y_max 2
+Snowflakes in box: 312
+x_min: 0 x_max: 1.41132 y_min -2.94048 y_max 2
+Snowflakes in box: 356
+x_min: 0 x_max: 1.65164 y_min -2.91624 y_max 2
+Snowflakes in box: 402
+x_min: 0 x_max: 1.88738 y_min -2.88776 y_max 2
+Snowflakes in box: 437
+x_min: 0 x_max: 2.11802 y_min -2.85525 y_max 2
+Snowflakes in box: 485
+x_min: 0 x_max: 2.34312 y_min -2.81897 y_max 2
+Snowflakes in box: 522
+x_min: 0 x_max: 2.5623 y_min -2.77918 y_max 2
+Snowflakes in box: 559
+x_min: 0 x_max: 2.77523 y_min -2.73617 y_max 2
+Snowflakes in box: 590
+x_min: 0 x_max: 2.98166 y_min -2.69024 y_max 2
+Snowflakes in box: 621
+x_min: 0 x_max: 3.1814 y_min -2.64167 y_max 2
+Snowflakes in box: 636
+x_min: 0 x_max: 3.37431 y_min -2.59077 y_max 2
+Snowflakes in box: 656
+x_min: 0 x_max: 3.56033 y_min -2.53782 y_max 2
+Snowflakes in box: 671
+x_min: 0 x_max: 3.69529 y_min -2.48311 y_max 2
+Snowflakes in box: 654
+x_min: -3.64896 x_max: 0 y_min -2.66417 y_max 2
+Snowflakes in box: 622
+x_min: -3.46894 x_max: 0 y_min -2.71906 y_max 2
+Snowflakes in box: 594
+x_min: -3.28219 x_max: 0 y_min -2.77205 y_max 2
+Snowflakes in box: 569
+x_min: -3.08877 x_max: 0 y_min -2.82284 y_max 2
+Snowflakes in box: 543
+x_min: -2.88876 x_max: 0 y_min -2.87115 y_max 2
+Snowflakes in box: 504
+x_min: -2.68232 x_max: 0 y_min -2.91668 y_max 2
+Snowflakes in box: 458
+x_min: -2.46966 x_max: 0 y_min -2.95914 y_max 2
+Snowflakes in box: 395
+x_min: -2.02684 x_max: 0 y_min -3.03374 y_max 2
+Snowflakes in box: 432
+x_min: -2.25106 x_max: 0 y_min -2.99825 y_max 2
+Snowflakes in box: 342
+x_min: -1.7974 x_max: 0 y_min -3.06533 y_max 2
+Snowflakes in box: 290
+x_min: -1.56319 x_max: 0 y_min -3.09279 y_max 2
+Snowflakes in box: 255
+x_min: -1.32473 x_max: 0 y_min -3.11591 y_max 2
+Snowflakes in box: 200
+x_min: -1.08259 x_max: 0 y_min -3.1345 y_max 2
+Snowflakes in box: 154
+x_min: -0.837372 x_max: 0 y_min -3.1484 y_max 2
+Snowflakes in box: 103
+x_min: -0.589747 x_max: 0 y_min -3.1575 y_max 2
+Snowflakes in box: 60
+x_min: -0.340406 x_max: 0 y_min -3.16172 y_max 2
+Snowflakes in box: 47
+x_min: -0.0900684 x_max: 0.160535 y_min -3.16172 y_max 2
+Snowflakes in box: 100
+x_min: 0 x_max: 0.410666 y_min -3.16103 y_max 2
+Snowflakes in box: 154
+x_min: 0 x_max: 0.659595 y_min -3.15543 y_max 2
+Snowflakes in box: 202
+x_min: 0 x_max: 0.906611 y_min -3.14497 y_max 2
+Snowflakes in box: 253
+x_min: 0 x_max: 1.15103 y_min -3.12974 y_max 2
+Snowflakes in box: 299
+x_min: 0 x_max: 1.3922 y_min -3.10986 y_max 2
+Snowflakes in box: 344
+x_min: 0 x_max: 1.62952 y_min -3.0855 y_max 2
+Snowflakes in box: 382
+x_min: 0 x_max: 1.86243 y_min -3.05685 y_max 2
+Snowflakes in box: 421
+x_min: 0 x_max: 2.09045 y_min -3.02414 y_max 2
+Snowflakes in box: 464
+x_min: 0 x_max: 2.31313 y_min -2.98761 y_max 2
+Snowflakes in box: 509
+x_min: 0 x_max: 2.53009 y_min -2.94753 y_max 2
+Snowflakes in box: 541
+x_min: 0 x_max: 2.74102 y_min -2.90417 y_max 2
+Snowflakes in box: 562
+x_min: 0 x_max: 2.94567 y_min -2.85783 y_max 2
+Snowflakes in box: 600
+x_min: 0 x_max: 3.14384 y_min -2.80879 y_max 2
+Snowflakes in box: 620
+x_min: 0 x_max: 3.3354 y_min -2.75736 y_max 2
+Snowflakes in box: 636
+x_min: 0 x_max: 3.52025 y_min -2.70381 y_max 2
+Snowflakes in box: 653
+x_min: 0 x_max: 3.65447 y_min -2.64843 y_max 2
+Snowflakes in box: 625
+x_min: -3.60675 x_max: 0 y_min -2.78379 y_max 2
+Snowflakes in box: 604
+x_min: -3.42782 x_max: 0 y_min -2.83904 y_max 2
+Snowflakes in box: 577
+x_min: -3.24236 x_max: 0 y_min -2.89233 y_max 2
+Snowflakes in box: 543
+x_min: -3.05043 x_max: 0 y_min -2.94339 y_max 2
+Snowflakes in box: 519
+x_min: -2.85213 x_max: 0 y_min -2.99192 y_max 2
+Snowflakes in box: 479
+x_min: -2.64762 x_max: 0 y_min -3.03764 y_max 2
+Snowflakes in box: 444
+x_min: -2.43711 x_max: 0 y_min -3.08025 y_max 2
+Snowflakes in box: 417
+x_min: -2.22087 x_max: 0 y_min -3.11947 y_max 2
+Snowflakes in box: 380
+x_min: -1.99923 x_max: 0 y_min -3.15505 y_max 2
+Snowflakes in box: 332
+x_min: -1.77256 x_max: 0 y_min -3.1867 y_max 2
+Snowflakes in box: 283
+x_min: -1.54132 x_max: 0 y_min -3.21421 y_max 2
+Snowflakes in box: 243
+x_min: -1.30599 x_max: 0 y_min -3.23736 y_max 2
+Snowflakes in box: 192
+x_min: -1.06713 x_max: 0 y_min -3.25597 y_max 2
+Snowflakes in box: 145
+x_min: -0.825328 x_max: 0 y_min -3.26989 y_max 2
+Snowflakes in box: 93
+x_min: -0.581219 x_max: 0 y_min -3.27899 y_max 2
+Snowflakes in box: 55
+x_min: -0.335466 x_max: 0 y_min -3.28322 y_max 2
+Snowflakes in box: 42
+x_min: -0.0887591 x_max: 0.158202 y_min -3.28322 y_max 2
+Snowflakes in box: 88
+x_min: 0 x_max: 0.404711 y_min -3.28253 y_max 2
+Snowflakes in box: 140
+x_min: 0 x_max: 0.65007 y_min -3.27692 y_max 2
+Snowflakes in box: 191
+x_min: 0 x_max: 0.893596 y_min -3.26645 y_max 2
+Snowflakes in box: 240
+x_min: 0 x_max: 1.13463 y_min -3.25121 y_max 2
+Snowflakes in box: 285
+x_min: 0 x_max: 1.37256 y_min -3.2313 y_max 2
+Snowflakes in box: 327
+x_min: 0 x_max: 1.60679 y_min -3.20691 y_max 2
+Snowflakes in box: 372
+x_min: 0 x_max: 1.8368 y_min -3.17821 y_max 2
+Snowflakes in box: 404
+x_min: 0 x_max: 2.06209 y_min -3.14543 y_max 2
+Snowflakes in box: 443
+x_min: 0 x_max: 2.28225 y_min -3.1088 y_max 2
+Snowflakes in box: 479
+x_min: 0 x_max: 2.49691 y_min -3.06859 y_max 2
+Snowflakes in box: 518
+x_min: 0 x_max: 2.70576 y_min -3.02508 y_max 2
+Snowflakes in box: 543
+x_min: 0 x_max: 2.90854 y_min -2.97854 y_max 2
+Snowflakes in box: 576
+x_min: 0 x_max: 3.10506 y_min -2.92927 y_max 2
+Snowflakes in box: 606
+x_min: 0 x_max: 3.29518 y_min -2.87756 y_max 2
+Snowflakes in box: 620
+x_min: 0 x_max: 3.47881 y_min -2.82369 y_max 2
+Snowflakes in box: 630
+x_min: 0 x_max: 3.61224 y_min -2.76794 y_max 2
+Image saved to output.ppm
+
+--- Computational Performance Metrics ---
+Image Size: 1048, Tile Size: 32
+Num Tiles: 1089, Num Snowmen: 3, MPI Processes: 4
+Max Local Computation Time (across all ranks): 0.576777 seconds
+Min Local Computation Time (across all ranks): 0.575539 seconds
+Avg Local Computation Time (across all ranks): 0.576265 seconds
+Rank 0 / Master Local Computation Time: 0.575539 seconds

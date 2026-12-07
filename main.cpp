@@ -42,7 +42,7 @@ int main(int argc, char* argv[]) {
 
     if (size < 2 || argc < 3) {
         if (rank == 0) {
-            std::cout << "Usage: " << argv[0] << " <image_size> <num_snowmen> [tile_size:32]\n";
+            std::cout << "Usage: " << argv[0] << " <image_size> <num_snowmen> [tile_size:32] [use_aabb:1] [max_ray_distance:8.0]\n";
             std::cout << "Number of MPI processes has to be at least 2\n";
         }
         MPI_Finalize();
@@ -52,14 +52,19 @@ int main(int argc, char* argv[]) {
     int image_size = std::stoi(argv[1]);
     int num_snowmen = std::stoi(argv[2]);
     int tile_size = (argc > 3) ? std::stoi(argv[3]) : 32;
-
+    bool use_aabb = (argc > 4) ? (std::stoi(argv[4]) != 0) : true;
+    double max_ray_distance = (argc > 5) ? std::stod(argv[5]) : 8.0;
     // Scene generation and RayTracer setup
     Scene scene;
     scene.generate_snowmen(num_snowmen);
 
     RayTracer raytracer(image_size, image_size);
     raytracer.set_scene(&scene);
+    // Set AABB usage - for assignment 4 task 2 - defaullt is AABB on -- 1, 0  is for AABB off.
+    raytracer.set_use_aabb(use_aabb);
+    raytracer.set_max_ray_distance(max_ray_distance);
 
+    raytracer
     std::vector<Tile> tiles;
     if (rank == 0) {
         for (int y = 0; y < image_size; y += tile_size) {
@@ -202,7 +207,7 @@ int main(int argc, char* argv[]) {
         double avg_local_compute_time = sum_local_compute_time / size;
 
         std::cout << "\n--- Computational Performance Metrics ---\n";
-        std::cout << "Image Size: " << image_size << ", Tile Size: " << tile_size << "\n";
+        std::cout << "Image Size: " << image_size << ", Tile Size: " << tile_size << ", Mode: " << (use_aabb ? "AABB" : "naive") << ", Max Ray Distance: " << max_ray_distance << "\n";
         std::cout << "Num Tiles: " << tiles.size() << ", Num Snowmen: " << num_snowmen << ", MPI Processes: " << size << "\n";
         std::cout << "Max Local Computation Time (across all ranks): " << max_local_compute_time << " seconds\n";
         std::cout << "Min Local Computation Time (across all ranks): " << min_local_compute_time << " seconds\n";
