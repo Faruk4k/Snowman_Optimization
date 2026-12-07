@@ -1,0 +1,220 @@
+main.cpp: In function ‘int main(int, char**)’:
+main.cpp:67:14: error: expected ‘;’ before ‘std’
+   67 |     raytracer
+      |              ^
+      |              ;
+   68 |     std::vector<Tile> tiles;
+      |     ~~~       
+main.cpp:72:17: error: ‘tiles’ was not declared in this scope
+   72 |                 tiles.push_back({
+      |                 ^~~~~
+main.cpp:91:30: error: ‘tiles’ was not declared in this scope
+   91 |             if (tile_index < tiles.size()) {
+      |                              ^~~~~
+main.cpp:132:30: error: ‘tiles’ was not declared in this scope
+  132 |             if (tile_index < tiles.size()) {
+      |                              ^~~~~
+main.cpp:211:39: error: ‘tiles’ was not declared in this scope
+  211 |         std::cout << "Num Tiles: " << tiles.size() << ", Num Snowmen: " << num_snowmen << ", MPI Processes: " << size << "\n";
+      |                                       ^~~~~
+make: *** [Makefile:18: main.o] Error 1
+--------------------------------------------------------------------------
+mpirun was unable to launch the specified application as it could not access
+or execute an executable:
+
+Executable: ../../snowman
+Node: node028
+
+while attempting to start process rank 0.
+--------------------------------------------------------------------------
+mv: cannot stat 'output.ppm': No such file or directory
+--------------------------------------------------------------------------
+mpirun was unable to launch the specified application as it could not access
+or execute an executable:
+
+Executable: ../../snowman
+Node: node028
+
+while attempting to start process rank 0.
+--------------------------------------------------------------------------
+mv: cannot stat 'output.ppm': No such file or directory
+--------------------------------------------------------------------------
+mpirun was unable to launch the specified application as it could not access
+or execute an executable:
+
+Executable: ../../snowman
+Node: node028
+
+while attempting to start process rank 0.
+--------------------------------------------------------------------------
+mv: cannot stat 'output.ppm': No such file or directory
+--------------------------------------------------------------------------
+mpirun was unable to launch the specified application as it could not access
+or execute an executable:
+
+Executable: ../../snowman
+Node: node028
+
+while attempting to start process rank 0.
+--------------------------------------------------------------------------
+mv: cannot stat 'output.ppm': No such file or directory
+--------------------------------------------------------------------------
+mpirun was unable to launch the specified application as it could not access
+or execute an executable:
+
+Executable: ../../snowman
+Node: node028
+
+while attempting to start process rank 0.
+--------------------------------------------------------------------------
+mv: cannot stat 'output.ppm': No such file or directory
+--------------------------------------------------------------------------
+mpirun was unable to launch the specified application as it could not access
+or execute an executable:
+
+Executable: ../../snowman
+Node: node028
+
+while attempting to start process rank 0.
+--------------------------------------------------------------------------
+mv: cannot stat 'output.ppm': No such file or directory
+--------------------------------------------------------------------------
+mpirun was unable to launch the specified application as it could not access
+or execute an executable:
+
+Executable: ../../snowman
+Node: node028
+
+while attempting to start process rank 0.
+--------------------------------------------------------------------------
+mv: cannot stat 'output.ppm': No such file or directory
+--------------------------------------------------------------------------
+mpirun was unable to launch the specified application as it could not access
+or execute an executable:
+
+Executable: ../../snowman
+Node: node028
+
+while attempting to start process rank 0.
+--------------------------------------------------------------------------
+mv: cannot stat 'output.ppm': No such file or directory
+--------------------------------------------------------------------------
+mpirun was unable to launch the specified application as it could not access
+or execute an executable:
+
+Executable: ../../snowman
+Node: node028
+
+while attempting to start process rank 0.
+--------------------------------------------------------------------------
+mv: cannot stat 'output.ppm': No such file or directory
+--------------------------------------------------------------------------
+mpirun was unable to launch the specified application as it could not access
+or execute an executable:
+
+Executable: ../../snowman
+Node: node028
+
+while attempting to start process rank 0.
+--------------------------------------------------------------------------
+mv: cannot stat 'output.ppm': No such file or directory
+--------------------------------------------------------------------------
+mpirun was unable to launch the specified application as it could not access
+or execute an executable:
+
+Executable: ../../snowman
+Node: node028
+
+while attempting to start process rank 0.
+--------------------------------------------------------------------------
+mv: cannot stat 'output.ppm': No such file or directory
+--------------------------------------------------------------------------
+mpirun was unable to launch the specified application as it could not access
+or execute an executable:
+
+Executable: ../../snowman
+Node: node028
+
+while attempting to start process rank 0.
+--------------------------------------------------------------------------
+mv: cannot stat 'output.ppm': No such file or directory
+--------------------------------------------------------------------------
+mpirun was unable to launch the specified application as it could not access
+or execute an executable:
+
+Executable: ../../snowman
+Node: node028
+
+while attempting to start process rank 0.
+--------------------------------------------------------------------------
+mv: cannot stat 'output.ppm': No such file or directory
+--------------------------------------------------------------------------
+mpirun was unable to launch the specified application as it could not access
+or execute an executable:
+
+Executable: ../../snowman
+Node: node028
+
+while attempting to start process rank 0.
+--------------------------------------------------------------------------
+mv: cannot stat 'output.ppm': No such file or directory
+--------------------------------------------------------------------------
+mpirun was unable to launch the specified application as it could not access
+or execute an executable:
+
+Executable: ../../snowman
+Node: node028
+
+while attempting to start process rank 0.
+--------------------------------------------------------------------------
+mv: cannot stat 'output.ppm': No such file or directory
+--------------------------------------------------------------------------
+mpirun was unable to launch the specified application as it could not access
+or execute an executable:
+
+Executable: ../../snowman
+Node: node028
+
+while attempting to start process rank 0.
+--------------------------------------------------------------------------
+mv: cannot stat 'output.ppm': No such file or directory
+--------------------------------------------------------------------------
+mpirun was unable to launch the specified application as it could not access
+or execute an executable:
+
+Executable: ../../snowman
+Node: node028
+
+while attempting to start process rank 0.
+--------------------------------------------------------------------------
+mv: cannot stat 'output.ppm': No such file or directory
+--------------------------------------------------------------------------
+mpirun was unable to launch the specified application as it could not access
+or execute an executable:
+
+Executable: ../../snowman
+Node: node028
+
+while attempting to start process rank 0.
+--------------------------------------------------------------------------
+mv: cannot stat 'output.ppm': No such file or directory
+--------------------------------------------------------------------------
+mpirun was unable to launch the specified application as it could not access
+or execute an executable:
+
+Executable: ../../snowman
+Node: node028
+
+while attempting to start process rank 0.
+--------------------------------------------------------------------------
+mv: cannot stat 'output.ppm': No such file or directory
+--------------------------------------------------------------------------
+mpirun was unable to launch the specified application as it could not access
+or execute an executable:
+
+Executable: ../../snowman
+Node: node028
+
+while attempting to start process rank 0.
+--------------------------------------------------------------------------
+mv: cannot stat 'output.ppm': No such file or directory
