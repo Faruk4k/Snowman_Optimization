@@ -1,0 +1,45 @@
+\chapter{Task 2: Code Metrics Comparison}
+
+\section{Tracked Metrics}
+
+Notes
+
+Flake Checks - increased when a snowflake is tested against a pixel's ray.
+
+Hit -  increased when a ray actually intersects a snowflake.
+
+Snowflake Generations is incremented once per \texttt{setup()} call, should equal number of worker ranks (see Task 4 on why this is).
+
+These are combined across ranks with \texttt{MPI\_Reduce} \& \texttt{MPI\_SUM}.
+
+The \texttt{use\_aabb} toggle. To control if either we run naive or AABB. The naive approach iterates the full 75{,}000-snowflake list instead of the reduced candidate list.
+
+\section{A 32 bit Overflow Bug Faced}
+Found that naive Flake Checks reported $\approx$706 million, versus the $\approx$78.6 billion expected for a full $1024\times1024$ naive render ($1{,}048{,}576$ pixels $\times$ 75{,}000 snowflakes).
+
+The reason was that we had a 32-bit integer, changed it to a long long which is 64 bit and updated our other measurement variables to 64 bit too to avoid further issues.
+Like \texttt{MPI\_Reduce}.
+
+We noticed this while analyzing table (Refer to table w values)
+
+
+\section{Results at the Default Configuration}
+
+Talk about the aprox 194 times reduiction in flake checks for default config.
+
+
+Then the fact that we have the identical number of hits also confirms we have the correct implementation of AABB \& refer to task 1 for Franzis discussion
+
+
+\begin{center}
+\begin{tabular}{l r r}
+\toprule
+Metric & Naive & AABB \\
+\midrule
+Flake Checks & 78{,}015{,}271{,}541 & 401{,}956{,}854 \\
+Hits & 16{,}483 & 16{,}483 \\
+Snowflake Generations & 95 & 95 \\
+Avg. Compute Time (s) & 7.29 & 0.023 \\
+\bottomrule
+\end{tabular}
+\end{center}
