@@ -1,0 +1,11 @@
+\chapter{Task 4: Architectural Design \& Seeding}
+
+\section{Placement Rule}
+In dynamic scheduling the master hands tiles to whichever worker asks next, with no fixed rank to tile mapping -- so every rank must see the same snowflake field  no matter which tiles it gets.
+
+That is why generation lives in \texttt{raytracer.setup()}, called once per rank before the \texttt{while(true)} tile loop in \texttt{main.cpp}'s worker branch -- not per-tile or per-pixel.
+
+\section{Deterministic Seeding}
+Placement alone is not enough: if each rank seeded its generation differently, ranks would generate different fields, breaking correctness once neighboring tiles land on different ranks.
+
+So we use a fixed seed, \texttt{std::mt19937 rng(12345)}, identical on every rank, so all 75{,}000 snowflake positions match exactly -- which is also why \texttt{Snowflake Generations} (Task 2) equals the number of worker ranks.

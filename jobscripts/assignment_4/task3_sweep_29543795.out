@@ -1,0 +1,30 @@
+make: Entering directory '/home/s94fdemi_hpc/Snowman-clean'
+rm -f main.o raytracer.o scene.o snowman
+make: Leaving directory '/home/s94fdemi_hpc/Snowman-clean'
+make: Entering directory '/home/s94fdemi_hpc/Snowman-clean'
+mpicxx -O3 -std=c++17 -c main.cpp -o main.o
+mpicxx -O3 -std=c++17 -c raytracer.cpp -o raytracer.o
+mpicxx -O3 -std=c++17 -c scene.cpp -o scene.o
+mpicxx -O3 -std=c++17 -o snowman main.o raytracer.o scene.o
+make: Leaving directory '/home/s94fdemi_hpc/Snowman-clean'
+Running AABB: tile_size=8 max_ray_distance=2
+Running AABB: tile_size=16 max_ray_distance=2
+Running AABB: tile_size=32 max_ray_distance=2
+Running AABB: tile_size=64 max_ray_distance=2
+Running AABB: tile_size=8 max_ray_distance=4
+Running AABB: tile_size=16 max_ray_distance=4
+Running AABB: tile_size=32 max_ray_distance=4
+Running AABB: tile_size=64 max_ray_distance=4
+Running AABB: tile_size=8 max_ray_distance=8
+Running AABB: tile_size=16 max_ray_distance=8
+Running AABB: tile_size=32 max_ray_distance=8
+Running AABB: tile_size=64 max_ray_distance=8
+Running AABB: tile_size=8 max_ray_distance=16
+Running AABB: tile_size=16 max_ray_distance=16
+Running AABB: tile_size=32 max_ray_distance=16
+Running AABB: tile_size=64 max_ray_distance=16
+Running naive: max_ray_distance=2
+Running naive: max_ray_distance=4
+Running naive: max_ray_distance=8
+Running naive: max_ray_distance=16
+Task 2 / Task 3 sweep runs completed

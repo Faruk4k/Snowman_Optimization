@@ -11,7 +11,8 @@
 #include "scene.hpp"
 
 struct Statistics {
-    int flakeChecks = 0;
+    // we had overflow so changed to long long
+    long long flakeChecks = 0;
     int hits = 0;
     int snowflakeGenerations = 0;
 };

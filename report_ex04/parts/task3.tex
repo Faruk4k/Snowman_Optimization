@@ -1,0 +1,41 @@
+\chapter{Task 3: Max Ray Distance \& Parameter Sweep}
+
+\section{Why is max\_ray\_distance = 8 by Default}
+
+Snowflake \texttt{x} and \texttt{z} positions follow a bell curve (Normal distribution, mean 0, standard deviation 6), so most snowflakes sit close to $z=0$ and decrease fast as you get further away. The camera sits at $z=5$, facing down the negative z-axis, so a ray of length 8 reaches $z=5-8=-3$ -- about half a standard deviation past the center of that bell curve. So max distance of 8 already covers almost half the field (see figure below).
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=\textwidth]{parts/images/max_ray_distance_coverage.pdf}
+    \caption{Left: the snowflake z-distribution with the region covered by the default max\_ray\_distance=8 shaded in. Right: cumulative \% of the field covered as max\_ray\_distance grows in steps of 2 -- note the flattening curve past the default.}
+\end{figure}
+
+\section{Parameter Sweep}
+Sweep configuration: \texttt{max\_ray\_distance} $\in \{2,4,8,16\}$ against tile size $\in \{8,16,32,64\}$ for AABB, plus a naive baseline (tile size fixed at 32, since tiling doesnt affect the naive version).
+
+All runs: $1024\times1024$ image, 4 snowmen, 96 MPI ranks.
+
+Data parsed from the sweep's output files and are put below.
+
+\input{parts/task3_table}
+
+\section{Correctness}
+\texttt{Hits} identical across all tile sizes and the naive baseline for a given \texttt{max\_ray\_distance}
+
+This is because tge tile size and max\_ray\_distance only change which snowflakes are considered, never the geometric hit test itself.
+
+
+This is how we found Task 2s overflow bug- the tables flake checks did not look right.
+
+
+
+\section{Performance}
+Max ray distance dominates AABB flake checks -- roughly 200$\times$ growth from distance 2 to 16 at tile 32, since box depth scales with \texttt{max\_ray\_distance}.
+
+Tile size shows the opposite tradeoff: smaller tiles do fewer flake checks, but splitting the image into more, smaller tiles also means paying the fixed cost of handling a tile -- building its bounding box, dispatching and collecting it over MPI -- many more times. Tile size 8 produces $(1024/8)^2 = 16{,}384$ tiles versus tile size 64's $(1024/64)^2 = 256$, a $64\times$ difference. At distance 16, tile 64 actually does more flake checks than tile 8 (1.69B vs 1.42B) yet finishes $2.4\times$ faster (0.054s vs 0.132s) -- the only explanation I can think of is that the per-tile overhead, paid 64$\times$ more often at tile size 8, outweighs the extra checks tile 64 performs.
+
+One exception at distance 16, tile 64 (0.0540s) is marginally slower than tile 32 (0.0530s) -- the only case where the biggest tile isn't fastest. Likely because thetile 64's box is already wide, so stretching it to \texttt{max\_ray\_distance}=16 pulls in enough extra snowflakes to outweigh its lower per-tile overhead, i.e. the best tile size may shrink as \texttt{max\_ray\_distance} grows. Although the difference is very small.
+
+
+Naive versions flake check count stays flat across distances, since \texttt{max\_ray\_distance} only changes how many tests register as hits, not how many tests happen.
+

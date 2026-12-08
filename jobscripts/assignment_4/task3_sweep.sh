@@ -3,13 +3,18 @@
 #SBATCH --partition=intelsr_short
 #SBATCH --ntasks=96
 #SBATCH --cpus-per-task=1
-#SBATCH --time=02:00:00
+#SBATCH --time=00:30:00
 #SBATCH --job-name=snowman_task3_sweep
 #SBATCH --output=task3_sweep_%j.out
 #SBATCH --error=task3_sweep_%j.err
 #SBATCH --exclusive
 
 unset SLURM_EXPORT_ENV
+
+# SLURM copies this script into a spool directory before running it, so $0
+# would point there, not here -- $SLURM_SUBMIT_DIR is the reliable way to get
+# back to wherever `sbatch` was actually invoked from.
+cd "$SLURM_SUBMIT_DIR"
 
 ## Load modules
 module purge
