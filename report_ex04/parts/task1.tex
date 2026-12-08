@@ -1,28 +1,37 @@
 \chapter{Task 1: Code Implementation \& Tiling}
 
 \section{Implementation}
-We went through three different approaches to calculate the boundaries of the bounding box before we settled on the final one. The different approaches are explained below and illustrated as a 2-dimensional sketch. 
+We went through three different approaches to calculate the boundaries of the bounding box before we settled on the final one. The different approaches are explained below and illustrated as a 2-dimensional sketch in Figure \ref{box_sketches}. 
 
 \subsection{Attempt 1}
 For each tile we did the following: for each corner of the tile, we looked at the ray pointing from the camera at the corner. We then calculated the coordinates where this ray intersects with a plane that is \texttt{max\_ray\_distance} away from the camera and orthogonal to the camera direction. To obtain the boundaries of the bounding box we took the maximum and minimum of the x-, y- and z-coordinates of the camera and these four end points. We realized that this gives us a box that is a bit wider than necessary. 
 
+
 \subsection{Attempt 2}
-Instead of computing the intersection points with a plain, for each corner ray, we calculated the coordinates of the point along the ray, which is \texttt{max\_ray\_distance} away from the camera. Again, we calculated the boundaries by taking the maximum and minimum of the x-, y- and z-coordinates of the camera and these four points. We then realized that depending on the position of the tile we are cutting of some far (but less than \texttt{max\_ray\_distance}) away snowflakes this way.
+Instead of computing the intersection points with a plane, for each corner ray, we calculated the coordinates of the point along the ray, which is \texttt{max\_ray\_distance} away from the camera. Again, we calculated the boundaries by taking the maximum and minimum of the x-, y- and z-coordinates of the camera and these four points. We then realized that depending on the position of the tile we are cutting of some far (but less than \texttt{max\_ray\_distance}) away snowflakes this way. This area is marked in orange in Figure \ref{box_sketches_b}.
 
 \subsection{Attempt 3}
-We calculated the x- and y- boundaries the same way as in the previous attempt. For the z-boundaries we wanted to make sure that all snowflakes that are at most \texttt{max\_ray\_distance} away from the camera are included, so we set the minimum to \texttt{camera\_pos.z - max\_ray\_distance} and the maximum to \texttt{camera\_pos.z}. It is notable here that the camera is pointed in the \textit{negative} z-direction, which is why the boundaries have to by defined this way. We figured this out while implementing the first approach and it took us a while. \\
-\\
-Once we obtained the boundaries of the box, we iterate through all 75.000 snowflakes, check which ones are within the box and save these to the vector \texttt{snowflakes\_in\_bbox}. This is done once per tile. In the rendering loop, when checking whether the ray of a pixel is hitting a snowflake, instead checking all 75.000 snowflakes again, we only iterate through this much smaller vector. 
+This is the method we finally used. We calculated the x- and y- boundaries the same way as in the previous attempt. For the z-boundaries we wanted to make sure that all snowflakes that are at most \texttt{max\_ray\_distance} away from the camera are included, so we set the minimum to \texttt{camera\_pos.z - max\_ray\_distance} and the maximum to \texttt{camera\_pos.z}. It is notable here that the camera is pointed in the \textit{negative} z-direction, which is why the boundaries have to by defined this way. We figured this out while implementing the first approach and it took us a while.
+
+\begin{figure}[h!]\centering
+\subfloat[Attempt 1]{\label{box_sketches_a}\includegraphics[width=.3\linewidth]{parts/images/approach1.png}}\hfill
+\subfloat[Attempt 2]{\label{box_sketches_b}\includegraphics[width=.3\linewidth]{parts/images/approach2.png}}\hfill
+\subfloat[Attempt 3]{\label{box_sketches_c}\includegraphics[width=.3\linewidth]{parts/images/approach3.png}}
+\caption{2d-representation of bounding boxes (green) calculated by our three different approaches. Light blue area represents the field of vision of the camera for the given tile.}
+\label{box_sketches}
+\end{figure}
+
+Once we have obtained the boundaries of the box, we iterate through all 75.000 snowflakes, check which ones are within the box and save these to the vector \texttt{snowflakes\_in\_bbox}. This is done once per tile. In the rendering loop, when checking whether the ray of a pixel is hitting a snowflake, instead checking all 75.000 snowflakes again, we only iterate through this much smaller vector. 
 
 \subsection{Testing the Implementation}
 
-\begin{figure}
-    \includegraphics[width=0.5\textwidth]{parts/images/output_bbox.png}
-    \caption{1024 x 1024 image using bounding boxes (tile size: 16)}
+Figure \ref{output_comparison} shows three images with four snowmen of size 1024 x 1024 rendered by the tile decomposition with and without bounding boxes and the naive implementation. We compared the SHA256-hashes of all three images and they are the same, meaning the images are really bit-by-bit identical. For the images using tile decomposition, we used 16-pixel tiles.
 
-    \includegraphics[width=0.5\textwidth]{parts/images/output_naive.png}
-    \caption{1024 x 1024 image using naive implementation}
+\begin{figure}\centering
+\subfloat[With bounding boxes]{\label{a}\includegraphics[width=.45\linewidth]{parts/images/output_bbox.png}}\hfill
+\subfloat[Without bounding boxes]{\label{b}\includegraphics[width=.45\linewidth]{parts/images/output_no_bbox.png}}\par 
+\vspace{4mm}
+\subfloat[Naive implementation]{\label{c}\includegraphics[width=.45\linewidth]{parts/images/output_naive.png}}
+\caption{1024 x 1024 images rendered by three different implementations}
+\label{output_comparison}
 \end{figure}
-
-
-\
