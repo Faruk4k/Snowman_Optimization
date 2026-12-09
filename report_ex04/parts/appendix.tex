@@ -1,0 +1,69 @@
+\section{Task 3: Naive Mode Tile-Size Invariance}
+\label{sec:appendix-task3-naive-tile}
+
+Supporting data for Task 3's claim that naive mode's cost does not depend on tile size (Section~\ref{sec:task3-sweep}): naive re-run at tile size 16 (the baseline established in Task 1) across all four tested \texttt{max\_ray\_distance} values, alongside the original tile size 32 run used in Table~\ref{tab:task3-sweep}.
+
+\begin{table}[H]
+    \centering
+    \input{parts/task3_naive_appendix_table}
+    \caption{Naive mode at tile size 16 vs.\ tile size 32: Flake Checks and Hits match exactly at every max\_ray\_distance; timing differs only by run-to-run noise ($<$3\%).}
+    \label{tab:task3-naive-tile-invariance}
+\end{table}
+
+\section{Task 5: Full Scaling Sweep Data}
+\label{sec:appendix-task5-full}
+
+Supporting data for Task 5 (Chapter~\ref{chap:task5}): every tile size $\times$ \texttt{max\_ray\_distance} combination swept across all tested process counts, for both strong and weak scaling.
+
+Raw max computation time at the remaining tested \texttt{max\_ray\_distance} values (2, 4, 16; distance 8 is Figures~\ref{fig:task5-strong-time} and~\ref{fig:task5-weak-time} in Chapter~\ref{chap:task5}), for both strong and weak scaling.
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{parts/images/strong_tile_sweep_dist2.png}
+        \caption{dist = 2}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{parts/images/strong_tile_sweep_dist4.png}
+        \caption{dist = 4}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{parts/images/strong_tile_sweep_dist16.png}
+        \caption{dist = 16}
+    \end{subfigure}
+    \caption{Task 5 strong scaling: raw max computation time at the remaining tested max\_ray\_distance values.}
+    \label{fig:task5-strong-time-full}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{parts/images/weak_tile_sweep_dist2.png}
+        \caption{dist = 2}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{parts/images/weak_tile_sweep_dist4.png}
+        \caption{dist = 4}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{parts/images/weak_tile_sweep_dist16.png}
+        \caption{dist = 16}
+    \end{subfigure}
+    \caption{Task 5 weak scaling: raw max computation time at the remaining tested max\_ray\_distance values.}
+    \label{fig:task5-weak-time-full}
+\end{figure}
+
+\footnotesize
+\input{parts/task5_strong_full_table}
+
+\input{parts/task5_weak_full_table}

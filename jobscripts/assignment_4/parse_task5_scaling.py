@@ -62,8 +62,13 @@ def load_group(default_dir, deep_dive_dir, weak):
     (n=2 -- the smallest possible with this master-worker setup, so it
     stands in for the usual n=1 reference).
 
-    Strong scaling: Speedup(n) = T(base)/T(n), Efficiency(n) =
-    Speedup(n)/(n/n_base) -- the standard fixed-problem-size definitions.
+    Strong scaling: Speedup(n) = T(base)/T(n). Efficiency(n) is normalized by
+    the *worker*-count ratio (n-1)/(n_base-1), not the raw process-count
+    ratio n/n_base -- rank 0 is a pure dispatcher that never renders (see
+    main.cpp), so only n-1 of the n processes do any compute. Normalizing by
+    n instead would manufacture spurious superlinear efficiency purely from
+    the fact that going from n_base=2 to n=4 is really a 1-worker-to-3-worker
+    jump, not a 2x one.
 
     Weak scaling: problem size already grows with n, so the standard metric
     is just Efficiency(n) = T(base)/T(n) (ideal: flat at 1) -- there is no
@@ -86,8 +91,9 @@ def load_group(default_dir, deep_dive_dir, weak):
             else:
                 r["speedup_avg"] = base["avg_time_s"] / r["avg_time_s"]
                 r["speedup_max"] = base["max_time_s"] / r["max_time_s"]
-                r["efficiency_avg"] = r["speedup_avg"] / (r["n_procs"] / base["n_procs"])
-                r["efficiency_max"] = r["speedup_max"] / (r["n_procs"] / base["n_procs"])
+                worker_ratio = (r["n_procs"] - 1) / (base["n_procs"] - 1)
+                r["efficiency_avg"] = r["speedup_avg"] / worker_ratio
+                r["efficiency_max"] = r["speedup_max"] / worker_ratio
 
     rows.sort(key=lambda r: (r["max_dist"], r["tile"], r["n_procs"]))
     return rows

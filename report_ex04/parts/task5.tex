@@ -1,3 +1,81 @@
 \chapter{Task 5: Scaling Studies}
+\label{chap:task5}
 
-% TODO: strong and weak scaling plots for different tile sizes.
+\section{Setup}
+\label{sec:task5-setup}
+
+Baseline configuration throughout this chapter: tile size 16, max\_ray\_distance 8 -- the same default used in Tasks 2 and 3. Process counts tested: $n \in \{2,4,8,16,32,64,96\}$; $n=2$ is the smallest possible here rather than $n=1$, for the same reason as in Assignment 3's master worker setup.
+
+This is important for reading both scaling studies below. Of the $n$ MPI processes launched, only $n-1$ of them actually render tiles. The full sweep across every tile size $\times$ \texttt{max\_ray\_distance} combination is in Appendix~\ref{sec:appendix-task5-full}. Here we mostly discuss the baseline configuration other than some relavant findings.
+
+\section{Strong Scaling}
+
+Fixed problem size ($1024\times1024$), process count varied. Speedup$(n) = T(n_{\text{base}})/T(n)$ with $n_{\text{base}}=2$. Efficiency$(n) = $ Speedup$(n) / \frac{n-1}{n_{\text{base}}-1}$ -- normalized by the \emph{worker}-count ratio, not the raw process-count ratio $n/n_{\text{base}}$, since rank 0 never renders (Section~\ref{sec:task5-setup}): going from $n_{\text{base}}=2$ to $n=4$ is a 1-worker-to-3-worker jump ($\times 3$), not $\times 2$.
+
+\begin{table}[H]
+    \centering
+    \input{parts/task5_strong_default_table}
+    \caption{Task 5 strong scaling at the baseline configuration (tile size 16, max\_ray\_distance 8).}
+    \label{tab:task5-strong-default}
+\end{table}
+
+Efficiency declines smoothly from $1.00$ at $n=2$ to $0.89$ avg / $0.87$ max at $n=96$ (Table~\ref{tab:task5-strong-default}), staying at or below 1 throughout. The decline is expected as with 4096 tiles handed out across up to 95 workers, per-tile dispatch overhead (an \texttt{MPI\_Send}/\texttt{MPI\_Recv} round trip per tile) competes more and more with the shrinking amount of rendering work left per tile as $n$ grows.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{parts/images/strong_tile_sweep_dist8.png}
+    \caption{Task 5 strong scaling: raw max computation time at max\_ray\_distance = 8, all tested tile sizes.}
+    \label{fig:task5-strong-time}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{parts/images/strong_speedup.png}
+        \caption{Speedup}
+        \label{fig:task5-strong-speedup}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{parts/images/strong_efficiency.png}
+        \caption{Efficiency}
+        \label{fig:task5-strong-efficiency}
+    \end{subfigure}
+    \caption{Task 5 strong scaling at max\_ray\_distance = 8: all tested tile sizes.}
+    \label{fig:task5-strong-chart}
+\end{figure}
+
+This decline is much sharper for larger tiles. At $n=96$, tile size 8 (16{,}384 tiles total, $\approx$172 per worker) is still at $0.94$ avg / $0.94$ max efficiency; tile size 64 (only 256 tiles total, $\approx$2.7 per worker) has dropped much further, to $0.81$ avg and just $0.64$ \emph{max} efficiency. The avg/max gap tells the same story: at $n=96$ it is negligible for tile 8 ($0.94$ vs.\ $0.94$) but large for tile 64 ($0.81$ vs.\ $0.64$). This is the same load-imbalance mechanism from Task 3 -- fewer, larger tiles give the dynamic scheduler too few chunks to spread evenly across workers, so a straggler(this means that a worker that finishes notecably later than others- the reason I get both avg and max for my tables :D - optimization slang) rank's inflated finish time pulls max efficiency well below avg efficiency once process count approaches (or exceeds) the tile count. The full sweep across every \texttt{max\_ray\_distance} is in Appendix Table~\ref{tab:task5-strong-full} and shows the same pattern holds at every distance tested, not just 8.
+
+\section{Weak Scaling}
+
+Problem size grows with $n$: image side length is $104 \times \sqrt{n}$ pixels, so total pixel count (and total work) scales linearly with $n$. Efficiency$(n) = T(n_{\text{base}})/T(n)$ directly -- no further normalization by $n$, since the problem size already grew with it. Ideal weak scaling is a flat line at 1.
+
+\begin{table}[H]
+    \centering
+    \input{parts/task5_weak_default_table}
+    \caption{Task 5 weak scaling at the baseline configuration (tile size 16, max\_ray\_distance 8).}
+    \label{tab:task5-weak-default}
+\end{table}
+
+Rather than staying flat, time keeps \emph{dropping} as $n$ grows (0.089s at $n=2$ down to 0.038s at $n=96$, Table~\ref{tab:task5-weak-default}), so efficiency climbs well above 1 instead of degrading toward 0 the way weak scaling normally does under real overhead.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{parts/images/weak_tile_sweep_dist8.png}
+    \caption{Task 5 weak scaling: raw max computation time at max\_ray\_distance = 8, all tested tile sizes.}
+    \label{fig:task5-weak-time}
+\end{figure}
+
+This traces back to the same root cause as the strong-scaling section: the image-size formula scales with the \emph{total process count} $n$, not the \emph{worker count} $n-1$ that actually renders it. Total pixel count is $104^2 \times n$, shared across $n-1$ workers, so the true pixels-per-worker is $104^2 \times n/(n-1)$ -- exactly double $104^2$ at $n=2$ (1 worker rendering a 2-process-sized image alone), dropping to $104^2\times 4/3$ at $n=4$, and converging toward $104^2$ only as $n\to\infty$ ($104^2\times96/95$ at the top of our sweep). So the per-worker workload this sweep actually produces is systematically larger than intended at low $n$ and shrinks toward the intended constant as $n$ grows -- which is precisely why measured time keeps falling instead of staying flat. A corrected version of this sweep would scale image size with $n-1$ (the worker count) rather than $n$, which should flatten the curve out to the textbook-flat weak-scaling result.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\textwidth]{parts/images/weak_speedup.png}
+    \caption{Task 5 weak scaling efficiency at max\_ray\_distance = 8: all tested tile sizes. (The chart title reads ``speedup'', but the plotted values are $T(n_{\text{base}})/T(n)$ -- the efficiency metric defined above, with no separate speedup concept for weak scaling.)}
+    \label{fig:task5-weak-chart}
+\end{figure}
+
+The same tile-size pattern from the strong-scaling sweep shows up here too: at $n=96$ the avg/max gap is negligible for tile 8 ($2.10$ vs.\ $2.09$) but grows to a full point for tile 64 ($4.07$ vs.\ $3.39$) -- the same few-tiles-per-worker load imbalance as the strong-scaling case, just layered on top of the growing-image-size effect here instead of a fixed one. The full sweep across every \texttt{max\_ray\_distance} is in Appendix Table~\ref{tab:task5-weak-full} and shows the same pattern holds at every distance tested, not just 8.

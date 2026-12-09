@@ -1,6 +1,6 @@
 #!/bin/bash
 #SBATCH --nodes=1
-#SBATCH --partition=intelsr_short
+#SBATCH --partition=intelsr_devel
 #SBATCH --ntasks=96
 #SBATCH --cpus-per-task=1
 #SBATCH --time=00:10:00
