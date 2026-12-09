@@ -3,8 +3,6 @@
 \section{Tracked Metrics}
 \label{sec:tracked-metrics}
 
-Notes
-
 Flake Checks - increased when a snowflake is tested against a pixel's ray.
 
 This only counts the per-pixel distance checks in the rendering loop. AABB has an additional cost this does not capture: building each tile's candidate list requires testing all 75{,}000 snowflakes against that tile's bounding box. This cost is tile-size-dependent rather than fixed -- at tile size 16 it is $(1024/16)^2 \times 75{,}000 = 307.2$ million, at tile size 32 it is $(1024/32)^2 \times 75{,}000 = 76.8$ million, and at tile size 64 only $19.2$ million, since fewer, larger tiles need fewer box-membership passes. Even added on top, AABB's total stays well below naive's.
