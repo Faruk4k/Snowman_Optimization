@@ -35,6 +35,14 @@ SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 SNOWMAN_ROOT = os.path.dirname(os.path.dirname(SCRIPT_DIR))  # .../Snowman-clean
 CSV_PATH = os.path.join(SCRIPT_DIR, "task3_sweep_results.csv")
 TEX_PATH = os.path.join(SNOWMAN_ROOT, "report_ex04", "parts", "task3_table.tex")
+NAIVE_APPENDIX_TEX_PATH = os.path.join(SNOWMAN_ROOT, "report_ex04", "parts", "task3_naive_appendix_table.tex")
+
+# The baseline switched from tile=16 (exercise sheet) after the original sweep
+# used tile=32 for naive (naive_dist{D}.out, no tile suffix). The matching
+# tile=16 naive re-run (naive_dist{D}_tile16.out) is now the primary naive
+# reference in Table 3.1; the original tile=32 run moves to an appendix table
+# as empirical support that naive's cost is tile-invariant.
+NAIVE_PRIMARY_SUFFIX = "_tile16"
 
 
 def parse_file(path):
@@ -60,14 +68,36 @@ def box_checks(mode, tile):
     return num_tiles * SNOWFLAKE_COUNT
 
 
+def _naive_files(sweep_dir):
+    """Split naive .out files into the primary (tile=16, baseline) set and the
+    original tile=32 set, which moves to the appendix. A plain glob on
+    'naive_dist*.out' would match both (the suffix is itself a '*' match), so
+    filenames are checked explicitly instead."""
+    all_naive = glob.glob(os.path.join(sweep_dir, "naive_dist*.out"))
+    primary = sorted(f for f in all_naive if f.endswith(NAIVE_PRIMARY_SUFFIX + ".out"))
+    legacy = sorted(f for f in all_naive if not f.endswith(NAIVE_PRIMARY_SUFFIX + ".out"))
+    return primary, legacy
+
+
 def load_rows(sweep_dir):
-    files = sorted(glob.glob(os.path.join(sweep_dir, "aabb_dist*_tile*.out"))) + \
-        sorted(glob.glob(os.path.join(sweep_dir, "naive_dist*.out")))
+    naive_primary, _ = _naive_files(sweep_dir)
+    files = sorted(glob.glob(os.path.join(sweep_dir, "aabb_dist*_tile*.out"))) + naive_primary
     rows = [parse_file(f) for f in files]
     for r in rows:
         r["box_checks"] = box_checks(r["mode"], r["tile"])
     # naive block first, then AABB grouped by distance then tile -- matches report layout
     rows.sort(key=lambda r: (r["mode"] != "naive", r["max_dist"], r["tile"]))
+    return rows
+
+
+def load_naive_comparison_rows(sweep_dir):
+    """Tile=16 (primary) vs tile=32 (legacy) naive rows, paired by distance --
+    appendix evidence that naive's cost doesn't depend on tile size."""
+    naive_primary, naive_legacy = _naive_files(sweep_dir)
+    rows = [parse_file(f) for f in naive_primary + naive_legacy]
+    for r in rows:
+        r["box_checks"] = 0
+    rows.sort(key=lambda r: (r["max_dist"], r["tile"]))
     return rows
 
 
@@ -114,6 +144,31 @@ def write_tex_table(rows, path):
         f.write("\n".join(lines) + "\n")
 
 
+def write_naive_appendix_table(rows, path):
+    lines = []
+    lines.append(r"\begin{tabular}{r r r r r r}")
+    lines.append(r"\toprule")
+    lines.append(r"Tile & Max Dist. & Flake Checks & Hits & Avg. (s) & Max (s) \\")
+    lines.append(r"\midrule")
+
+    prev_dist = None
+    for r in rows:
+        if prev_dist is not None and r["max_dist"] != prev_dist:
+            lines.append(r"\midrule")
+        prev_dist = r["max_dist"]
+        lines.append(
+            f"{r['tile']} & {r['max_dist']:g} & "
+            f"{tex_int(r['flake_checks'])} & {tex_int(r['hits'])} & "
+            f"{r['avg_time_s']:.4f} & {r['max_time_s']:.4f} \\\\"
+        )
+
+    lines.append(r"\bottomrule")
+    lines.append(r"\end{tabular}")
+
+    with open(path, "w") as f:
+        f.write("\n".join(lines) + "\n")
+
+
 def main():
     sweep_dir = sys.argv[1] if len(sys.argv) > 1 else "task3_sweep"
     rows = load_rows(sweep_dir)
@@ -128,6 +183,11 @@ def main():
 
     print(f"\nWrote {CSV_PATH}")
     print(f"Wrote {TEX_PATH}")
+
+    naive_cmp_rows = load_naive_comparison_rows(sweep_dir)
+    if naive_cmp_rows:
+        write_naive_appendix_table(naive_cmp_rows, NAIVE_APPENDIX_TEX_PATH)
+        print(f"Wrote {NAIVE_APPENDIX_TEX_PATH}")
 
 
 if __name__ == "__main__":
