@@ -1,0 +1,14 @@
+Image saved to output.ppm
+
+--- Computational Performance Metrics ---
+Image Size: 1024, Tile Size: 64, Mode: AABB, Max Ray Distance: 16
+Num Tiles: 256, Num Snowmen: 4, MPI Processes: 96
+Max Local Computation Time (across all ranks): 0.0649008 seconds
+Min Local Computation Time (across all ranks): 0.047331 seconds
+Avg Local Computation Time (across all ranks): 0.0541471 seconds
+Rank 0 / Master Local Computation Time: 0.0640283 seconds
+
+--- Snowflake Metrics ---
+Flake Checks: 1694955473
+Hits: 21692
+Snowflake Generations: 95 (should be equal to number of workers)
