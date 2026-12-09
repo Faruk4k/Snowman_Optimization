@@ -11,7 +11,7 @@ Snowflake \texttt{x} and \texttt{z} positions follow a bell curve (Normal distri
 \end{figure}
 
 \section{Parameter Sweep}
-Sweep configuration: \texttt{max\_ray\_distance} $\in \{2,4,8,16\}$ against tile size $\in \{8,16,32,64\}$ for AABB, plus a naive baseline (tile size fixed at 32, since tiling doesnt affect the naive version).
+Sweep configuration: \texttt{max\_ray\_distance} $\in \{2,4,8,16\}$ against tile size $\in \{8,16,32,64\}$ for AABB, plus a naive baseline (tile size fixed at 32 -- naive checks all 75{,}000 snowflakes per pixel regardless of tile, so tiling only changes how work is divided for dispatch, not how much work there is).
 
 All runs: $1024\times1024$ image, 4 snowmen, 96 MPI ranks.
 
