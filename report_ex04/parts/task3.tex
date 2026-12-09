@@ -35,7 +35,7 @@ This is how we found Task 2s overflow bug- the tables flake checks did not look 
 
 
 \section{Performance}
-Max ray distance dominates AABB flake checks -- roughly 200$\times$ growth from distance 2 to 16 at tile 32, since box depth scales with \texttt{max\_ray\_distance}.
+Max ray distance dominates AABB flake checks -- roughly 200$\times$ growth from distance 2 to 16 at tile 16 (the baseline tile size), since box depth scales with \texttt{max\_ray\_distance}.
 
 Tile size shows the opposite tradeoff: smaller tiles do fewer flake checks, but splitting the image into more, smaller tiles also means paying the fixed cost of handling a tile -- building its bounding box, dispatching and collecting it over MPI -- many more times. Tile size 8 produces $(1024/8)^2 = 16{,}384$ tiles versus tile size 64's $(1024/64)^2 = 256$, a $64\times$ difference. At distance 16, tile 64 actually does more flake checks than tile 8 (1.69B vs 1.42B) yet finishes $2.4\times$ faster (0.054s vs 0.132s) -- the only explanation I can think of is that the per-tile overhead, paid 64$\times$ more often at tile size 8, outweighs the extra checks tile 64 performs.
 

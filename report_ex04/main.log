@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.20)  9 DEC 2026 20:29
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.20)  9 DEC 2026 21:29
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2012,7 +2012,7 @@ chapter 2.
 
 ]
 chapter 3.
-<parts/images/max_ray_distance_coverage.pdf, id=124, 641.9502pt x 236.70683pt>
+<parts/images/max_ray_distance_coverage.pdf, id=125, 641.9502pt x 236.70683pt>
 File: parts/images/max_ray_distance_coverage.pdf Graphic file (type pdf)
 <use parts/images/max_ray_distance_coverage.pdf>
 Package pdftex.def Info: parts/images/max_ray_distance_coverage.pdf  used on in
@@ -2021,7 +2021,7 @@ put line 9.
 (parts/task3_table.tex) [4
 
  <./parts/images/max_ray_distance_coverage.pdf>]
-<parts/images/task3_sweep_chart.pdf, id=205, 787.25244pt x 239.97629pt>
+<parts/images/task3_sweep_chart.pdf, id=206, 787.25244pt x 239.97629pt>
 File: parts/images/task3_sweep_chart.pdf Graphic file (type pdf)
 <use parts/images/task3_sweep_chart.pdf>
 Package pdftex.def Info: parts/images/task3_sweep_chart.pdf  used on input line
@@ -2081,11 +2081,11 @@ L3 programming layer <2026-03-20>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 56418 strings out of 467691
- 1297996 string characters out of 5412083
+ 56421 strings out of 467691
+ 1298020 string characters out of 5412083
  2064715 words of memory out of 5000000
  84303 multiletter control sequences out of 15000+600000
- 723522 words of font info for 251 fonts, out of 8000000 for 9000
+ 723652 words of font info for 253 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  118i,20n,122p,11209b,761s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/faruk.SATAN/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfon
@@ -2099,9 +2099,9 @@ ruk.SATAN/AppData/Local/Programs/MiKTeX/fonts/type1/urw/palatino/uplb8a.pfb><C:
 fb><C:/Users/faruk.SATAN/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/ut
 mr8a.pfb><C:/Users/faruk.SATAN/AppData/Local/Programs/MiKTeX/fonts/type1/urw/ti
 mes/utmri8a.pfb>
-Output written on main.pdf (14 pages, 513563 bytes).
+Output written on main.pdf (14 pages, 514015 bytes).
 PDF statistics:
- 430 PDF objects out of 1000 (max. 8388607)
+ 431 PDF objects out of 1000 (max. 8388607)
  45 named destinations out of 1000 (max. 500000)
  76045 words of extra memory for PDF output out of 89155 (max. 10000000)
 

@@ -26,7 +26,7 @@ We noticed this while analyzing the Task 3 sweep results (Table~\ref{tab:task3-s
 
 \section{Results at the Default Configuration}
 
-At the default configuration (tile size 32, max\_ray\_distance 8), AABB's Flake Checks are about $194\times$ lower than naive's ($401{,}956{,}854$ vs. $78{,}015{,}271{,}541$). That is not quite the full picture, though: at tile size 32 AABB also pays $76.8$ million box checks (Section~\ref{sec:tracked-metrics}), which are not counted in Flake Checks. Adding those on top brings AABB's real total check cost to about $478.8$ million -- still roughly $163\times$ lower than naive, just not quite as dramatic as the raw Flake Checks number alone suggests.
+At the baseline configuration (tile size 16, max\_ray\_distance 8), AABB's Flake Checks are about $205\times$ lower than naive's ($381{,}444{,}430$ vs. $78{,}015{,}271{,}541$). That is not quite the full picture, though: at tile size 16 AABB also pays $307.2$ million box checks (Section~\ref{sec:tracked-metrics}), which are not counted in Flake Checks. Adding those on top brings AABB's real total check cost to about $688.6$ million -- still roughly $113\times$ lower than naive, just not quite as dramatic as the raw Flake Checks number alone suggests. The smaller the tile, the bigger a share box checks make up of the real total, since the box-check cost grows as tiles shrink while the flake-check savings keep growing too -- compare Table~\ref{tab:task3-sweep}, where tile 32's box checks are only $76.8$ million against its $401{,}956{,}854$ flake checks.
 
 The fact that we have the identical number of hits also confirms we have the correct implementation of AABB \& refer to task 1 for Franzis discussion
 
@@ -36,11 +36,11 @@ The fact that we have the identical number of hits also confirms we have the cor
 \toprule
 Metric & Naive & AABB \\
 \midrule
-Flake Checks & 78{,}015{,}271{,}541 & 401{,}956{,}854 \\
+Flake Checks & 78{,}015{,}271{,}541 & 381{,}444{,}430 \\
 Hits & 16{,}483 & 16{,}483 \\
 Snowflake Generations & 95 & 95 \\
-Avg. Compute Time (s) & 7.29 & 0.023 \\
-Max. Compute Time (s) & 7.47 & 0.024 \\
+Avg. Compute Time (s) & 7.29 & 0.0385 \\
+Max. Compute Time (s) & 7.47 & 0.0394 \\
 \bottomrule
 \end{tabular}
 \end{center}
