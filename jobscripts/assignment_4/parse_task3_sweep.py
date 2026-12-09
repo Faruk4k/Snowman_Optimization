@@ -25,6 +25,7 @@ FIELDS = [
     ("flake_checks", r"Flake Checks:\s*(\d+)", int),
     ("hits", r"Hits:\s*(\d+)", int),
     ("avg_time_s", r"Avg Local Computation Time \(across all ranks\):\s*([\d.]+)", float),
+    ("max_time_s", r"Max Local Computation Time \(across all ranks\):\s*([\d.]+)", float),
 ]
 
 IMAGE_SIZE = 1024
@@ -85,9 +86,10 @@ def tex_int(n):
 
 def write_tex_table(rows, path):
     lines = []
-    lines.append(r"\begin{tabular}{l r r r r r r}")
+    lines.append(r"\footnotesize")
+    lines.append(r"\begin{tabular}{l r r r r r r r}")
     lines.append(r"\toprule")
-    lines.append(r"Mode & Tile & Max Dist. & Flake Checks & Box Checks & Hits & Avg. Time (s) \\")
+    lines.append(r"Mode & Tile & Max Dist. & Flake Checks & Box Checks & Hits & Avg. (s) & Max (s) \\")
     lines.append(r"\midrule")
 
     prev_key = None
@@ -102,7 +104,7 @@ def write_tex_table(rows, path):
         lines.append(
             f"{r['mode']} & {r['tile']} & {r['max_dist']:g} & "
             f"{tex_int(r['flake_checks'])} & {box_str} & {tex_int(r['hits'])} & "
-            f"{r['avg_time_s']:.4f} \\\\"
+            f"{r['avg_time_s']:.4f} & {r['max_time_s']:.4f} \\\\"
         )
 
     lines.append(r"\bottomrule")
@@ -119,10 +121,10 @@ def main():
     write_csv(rows, CSV_PATH)
     write_tex_table(rows, TEX_PATH)
 
-    header = f"{'mode':<8}{'tile':>6}{'max_dist':>10}{'flake_checks':>16}{'box_checks':>14}{'hits':>10}{'avg_time_s':>12}"
+    header = f"{'mode':<8}{'tile':>6}{'max_dist':>10}{'flake_checks':>16}{'box_checks':>14}{'hits':>10}{'avg_time_s':>12}{'max_time_s':>12}"
     print(header)
     for r in rows:
-        print(f"{r['mode']:<8}{r['tile']:>6}{r['max_dist']:>10g}{r['flake_checks']:>16}{r['box_checks']:>14}{r['hits']:>10}{r['avg_time_s']:>12.4f}")
+        print(f"{r['mode']:<8}{r['tile']:>6}{r['max_dist']:>10g}{r['flake_checks']:>16}{r['box_checks']:>14}{r['hits']:>10}{r['avg_time_s']:>12.4f}{r['max_time_s']:>12.4f}")
 
     print(f"\nWrote {CSV_PATH}")
     print(f"Wrote {TEX_PATH}")
