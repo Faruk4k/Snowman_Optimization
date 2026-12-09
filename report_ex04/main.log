@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.20)  8 DEC 2026 02:54
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.20)  9 DEC 2026 16:57
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1669,21 +1669,29 @@ Package babel Info: Hyphen rules for 'australian' set to \l@ukenglish
 Package babel Info: Hyphen rules for 'newzealand' set to \l@ukenglish
 (babel)             (\language73). Reported on input line 108.
 )))
+(C:\Users\faruk.SATAN\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count469
+\float@exts=\toks77
+\float@box=\box133
+\@float@everytoks=\toks78
+\@floatcapt=\box134
+)
 (C:\Users\faruk.SATAN\AppData\Local\Programs\MiKTeX\tex/latex/todonotes\todonot
 es.sty
 Package: todonotes 2024/01/05 v1.1.7 Todonotes source and documentation.
 Package: todonotes 2024/01/05
-\c@@todonotes@numberoftodonotes=\count469
+\c@@todonotes@numberoftodonotes=\count470
 )
 \glswrite=\write4
 \glo@main@file=\write5
 \openout5 = `main.glo'.
 
-Package glossaries Info: Writing glossary file main.glo on input line 20.
+Package glossaries Info: Writing glossary file main.glo on input line 21.
 \glo@acronym@file=\write6
 \openout6 = `main.acn'.
 
-Package glossaries Info: Writing glossary file main.acn on input line 20.
+Package glossaries Info: Writing glossary file main.acn on input line 21.
  (parts/_acronyms.tex) (parts/_glossary.tex)
 Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... found 'babel' package.
@@ -1696,7 +1704,7 @@ Class scrreprt Info: loading recommended package `bookmark'.
 (scrreprt)           `bookmarkpackage=false' before \begin{document} and
 (scrreprt)           you can avoid this message adding:
 (scrreprt)             \usepackage{bookmark}
-(scrreprt)           before \begin{document} on input line 28.
+(scrreprt)           before \begin{document} on input line 29.
 
 (C:\Users\faruk.SATAN\AppData\Local\Programs\MiKTeX\tex/latex/bookmark\bookmark
 .sty
@@ -1705,10 +1713,10 @@ Package: bookmark 2026-10-17 v1.33 PDF bookmarks (HO)
 (C:\Users\faruk.SATAN\AppData\Local\Programs\MiKTeX\tex/latex/bookmark\bkm-pdft
 ex.def
 File: bkm-pdftex.def 2026-10-17 v1.33 bookmark driver for pdfTeX (HO)
-\BKM@id=\count470
+\BKM@id=\count471
 ))
 \tikzscale@accuracy=\skip96
-LaTeX Font Info:    Trying to load font information for T1+ptm on input line 28
+LaTeX Font Info:    Trying to load font information for T1+ptm on input line 29
 .
 
 (C:\Users\faruk.SATAN\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1ptm.fd
@@ -1718,55 +1726,53 @@ File: t1ptm.fd 2001/06/04 font definitions for T1/ptm.
 LaTeX Warning: Unused global option(s):
     [main].
 
-(main.aux (parts/task1.aux) (parts/task2.aux) (parts/task3.aux)
-(parts/task4.aux) (parts/task5.aux) (parts/contributions.aux)
-(parts/appendix.aux))
+(main.aux (parts/appendix.aux))
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-Package scrbase Info: activating english \abstractname on input line 28.
-Package scrbase Info: activating english \partname on input line 28.
-Package scrbase Info: activating english \chaptername on input line 28.
-Package scrbase Info: activating english \appendixname on input line 28.
-Package scrbase Info: activating english \figurename on input line 28.
-Package scrbase Info: activating english \tablename on input line 28.
-Package scrbase Info: activating english \contentsname on input line 28.
-Package scrbase Info: activating english \listfigurename on input line 28.
-Package scrbase Info: activating english \listtablename on input line 28.
-Package scrbase Info: activating english \bibname on input line 28.
-Package scrbase Info: activating english \indexname on input line 28.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+Package scrbase Info: activating english \abstractname on input line 29.
+Package scrbase Info: activating english \partname on input line 29.
+Package scrbase Info: activating english \chaptername on input line 29.
+Package scrbase Info: activating english \appendixname on input line 29.
+Package scrbase Info: activating english \figurename on input line 29.
+Package scrbase Info: activating english \tablename on input line 29.
+Package scrbase Info: activating english \contentsname on input line 29.
+Package scrbase Info: activating english \listfigurename on input line 29.
+Package scrbase Info: activating english \listtablename on input line 29.
+Package scrbase Info: activating english \bibname on input line 29.
+Package scrbase Info: activating english \indexname on input line 29.
 
 (C:\Users\faruk.SATAN\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-
 pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count471
+\scratchcounter=\count472
 \scratchdimen=\dimen371
-\scratchbox=\box133
-\nofMPsegments=\count472
-\nofMParguments=\count473
-\everyMPshowfont=\toks77
-\MPscratchCnt=\count474
+\scratchbox=\box135
+\nofMPsegments=\count473
+\nofMParguments=\count474
+\everyMPshowfont=\toks79
+\MPscratchCnt=\count475
 \MPscratchDim=\dimen372
-\MPnumerator=\count475
-\makeMPintoPDFobject=\count476
-\everyMPtoPDFconversion=\toks78
+\MPnumerator=\count476
+\makeMPintoPDFobject=\count477
+\everyMPtoPDFconversion=\toks80
 )
 (C:\Users\faruk.SATAN\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epst
 opdf-base.sty
@@ -1779,6 +1785,7 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
 Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
 Package caption Info: listings package is loaded.
 Package caption Info: longtable package is loaded.
@@ -1824,19 +1831,19 @@ Package caption Info: End \AtBeginDocument code.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-Package hyperref Info: Link coloring ON on input line 28.
-\c@lstlisting=\count477
-Package tocbasic Info: setting babel extension for `lol' on input line 28.
+Package hyperref Info: Link coloring ON on input line 29.
+\c@lstlisting=\count478
+Package tocbasic Info: setting babel extension for `lol' on input line 29.
 \scr@dte@lstlisting@maxnumwidth=\skip97
-LaTeX Info: Redefining \microtypecontext on input line 28.
-Package microtype Info: Applying patch `item' on input line 28.
-Package microtype Info: Applying patch `toc' on input line 28.
-Package microtype Info: Applying patch `eqnum' on input line 28.
+LaTeX Info: Redefining \microtypecontext on input line 29.
+Package microtype Info: Applying patch `item' on input line 29.
+Package microtype Info: Applying patch `toc' on input line 29.
+Package microtype Info: Applying patch `eqnum' on input line 29.
 
-Package microtype Warning: Unable to apply patch `footnote' on input line 28.
+Package microtype Warning: Unable to apply patch `footnote' on input line 29.
 
-Package microtype Info: Applying patch `verbatim' on input line 28.
-LaTeX Info: Redefining \microtypesetup on input line 28.
+Package microtype Info: Applying patch `verbatim' on input line 29.
+LaTeX Info: Redefining \microtypesetup on input line 29.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -1852,6 +1859,8 @@ Package microtype Info: No adjustment of character kerning.
 cfg
 File: mt-ptm.cfg 2006/04/20 v1.7 microtype config. file: Times (RS)
 )
+Package newfloat Info: `float' package detected.
+
 (C:\Users\faruk.SATAN\AppData\Local\Programs\MiKTeX\tex/latex/pdflscape\pdflsca
 pe.sty
 Package: pdflscape 2022-10-27 v0.13 Display of landscape pages in PDF
@@ -1865,7 +1874,7 @@ Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
 Package pgfplots notification 'compat/show suggested version=true': you might b
 enefit from \pgfplotsset{compat=1.18} (current compat level: 1.17).
 
-Package scrbase Info: activating english \contentsname on input line 28.
+Package scrbase Info: activating english \contentsname on input line 29.
 (template/titlepage_report.tex
 (C:\Users\faruk.SATAN\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.
 cfg
@@ -1895,7 +1904,7 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 
 {C:/Users/faruk.SATAN/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/User
 s/faruk.SATAN/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
-LaTeX Font Info:    Trying to load font information for T1+phv on input line 46
+LaTeX Font Info:    Trying to load font information for T1+phv on input line 47
 .
 
 (C:\Users\faruk.SATAN\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1phv.fd
@@ -1905,7 +1914,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `phv' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-LaTeX Font Info:    Trying to load font information for T1+ppl on input line 46
+LaTeX Font Info:    Trying to load font information for T1+ppl on input line 47
 .
 
 (C:\Users\faruk.SATAN\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1ppl.fd
@@ -1915,14 +1924,16 @@ File: t1ppl.fd 2001/06/04 font definitions for T1/ppl.
 cfg
 File: mt-ppl.cfg 2005/11/16 v1.6 microtype config. file: Palatino (RS)
 )
-Package tocbasic Info: character protrusion at toc deactivated on input line 46
+Package tocbasic Info: character protrusion at toc deactivated on input line 47
 .
  (main.toc)
 \tf@toc=\write7
 \openout7 = `main.toc'.
 
- (main.lof
-Overfull \hbox (20.86948pt too wide) in paragraph at lines 7--7
+ (main.lof [1
+
+]
+Overfull \hbox (20.86948pt too wide) in paragraph at lines 13--13
  \T1/ptm/m/n/10.95 (-20) max_ray_distance=8 shaded in. Right: cu-mu-la-tive % o
 f the field cov-ered as max_ray_distance 
  []
@@ -1938,12 +1949,7 @@ f the field cov-ered as max_ray_distance
 
 No file main.acr.
 No file main.gls.
-[1
-
-] [2]
-\openout2 = `parts/task1.aux'.
-
- (parts/task1.tex
+[2] (parts/task1.tex
 chapter 1.
 LaTeX Font Info:    Trying to load font information for T1+pcr on input line 7.
 
@@ -1954,63 +1960,75 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `pcr' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
+<parts/images/approach1.png, id=97, 1185.42876pt x 675.52374pt>
+File: parts/images/approach1.png Graphic file (type png)
+<use parts/images/approach1.png>
+Package pdftex.def Info: parts/images/approach1.png  used on input line 17.
+(pdftex.def)             Requested size: 136.57462pt x 77.82274pt.
+<parts/images/approach2.png, id=99, 1185.42876pt x 675.52374pt>
+File: parts/images/approach2.png Graphic file (type png)
+<use parts/images/approach2.png>
+Package pdftex.def Info: parts/images/approach2.png  used on input line 18.
+(pdftex.def)             Requested size: 136.57462pt x 77.82274pt.
+<parts/images/approach3.png, id=100, 1185.42876pt x 675.52374pt>
+File: parts/images/approach3.png Graphic file (type png)
+<use parts/images/approach3.png>
+Package pdftex.def Info: parts/images/approach3.png  used on input line 19.
+(pdftex.def)             Requested size: 136.57462pt x 77.82274pt.
+Package hyperref Info: bookmark level for unknown subfigure defaults to 0 on in
+put line 20.
 
-Underfull \hbox (badness 10000) in paragraph at lines 13--16
-
- []
-
-<parts/images/output_bbox.png, id=80, 1027.84pt x 1027.84pt>
-File: parts/images/output_bbox.png Graphic file (type png)
-<use parts/images/output_bbox.png>
-Package pdftex.def Info: parts/images/output_bbox.png  used on input line 20.
-(pdftex.def)             Requested size: 227.62206pt x 227.61543pt.
-<parts/images/output_naive.png, id=81, 1027.84pt x 1027.84pt>
-File: parts/images/output_naive.png Graphic file (type png)
-<use parts/images/output_naive.png>
-Package pdftex.def Info: parts/images/output_naive.png  used on input line 23.
-(pdftex.def)             Requested size: 227.62206pt x 227.61543pt.
-)
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.54 \include{parts/task1}
-                           [1
+l.29 
+      [1
 
 
 
-
-] [2 <./parts/images/output_bbox.png> <./parts/images/output_naive.png>]
-\openout2 = `parts/task2.aux'.
-
- (parts/task2.tex
+ <./parts/images/approach1.png> <./parts/images/approach2.png> <./parts/images/
+approach3.png>]
+<parts/images/output_bbox.png, id=110, 1027.84pt x 1027.84pt>
+File: parts/images/output_bbox.png Graphic file (type png)
+<use parts/images/output_bbox.png>
+Package pdftex.def Info: parts/images/output_bbox.png  used on input line 31.
+(pdftex.def)             Requested size: 204.85846pt x 204.8586pt.
+<parts/images/output_no_bbox.png, id=111, 1027.84pt x 1027.84pt>
+File: parts/images/output_no_bbox.png Graphic file (type png)
+<use parts/images/output_no_bbox.png>
+Package pdftex.def Info: parts/images/output_no_bbox.png  used on input line 32
+.
+(pdftex.def)             Requested size: 204.85846pt x 204.8586pt.
+<parts/images/output_naive.png, id=112, 1027.84pt x 1027.84pt>
+File: parts/images/output_naive.png Graphic file (type png)
+<use parts/images/output_naive.png>
+Package pdftex.def Info: parts/images/output_naive.png  used on input line 34.
+(pdftex.def)             Requested size: 204.85846pt x 204.8586pt.
+) (parts/task2.tex [2 <./parts/images/output_bbox.png> <./parts/images/output_n
+o_bbox.png> <./parts/images/output_naive.png>]
 chapter 2.
-) [3
-
-
-
+) (parts/task3.tex [3
 
 ]
-\openout2 = `parts/task3.aux'.
-
- (parts/task3.tex
 chapter 3.
-<parts/images/max_ray_distance_coverage.pdf, id=98, 641.9502pt x 236.70683pt>
+<parts/images/max_ray_distance_coverage.pdf, id=124, 641.9502pt x 236.70683pt>
 File: parts/images/max_ray_distance_coverage.pdf Graphic file (type pdf)
 <use parts/images/max_ray_distance_coverage.pdf>
 Package pdftex.def Info: parts/images/max_ray_distance_coverage.pdf  used on in
 put line 9.
 (pdftex.def)             Requested size: 455.24411pt x 167.86436pt.
-(parts/task3_table.tex [4
+(parts/task3_table.tex) [4
 
+ <./parts/images/max_ray_distance_coverage.pdf>]
+<parts/images/task3_sweep_chart.pdf, id=205, 787.25244pt x 239.97629pt>
+File: parts/images/task3_sweep_chart.pdf Graphic file (type pdf)
+<use parts/images/task3_sweep_chart.pdf>
+Package pdftex.def Info: parts/images/task3_sweep_chart.pdf  used on input line
+ 44.
+(pdftex.def)             Requested size: 455.24411pt x 138.76889pt.
 
-
-
- <./parts/images/max_ray_distance_coverage.pdf>]))
-[5]
-\openout2 = `parts/task4.aux'.
-
- (parts/task4.tex
+[5]) (parts/task4.tex [6 <./parts/images/task3_sweep_chart.pdf>]
 chapter 4.
 
 Overfull \hbox (6.11694pt too wide) in paragraph at lines 6--7
@@ -2019,42 +2037,25 @@ raytracer.setup()\T1/ptm/m/n/10.95 (-20) , called once per rank be-fore the \T1
 /pcr/m/n/10.95 while(true)
  []
 
-) [6
-
-
-
+) (parts/task5.tex [7
 
 ]
-\openout2 = `parts/task5.aux'.
-
- (parts/task5.tex
 chapter 5.
-) [7
-
-
-
+) (parts/contributions.tex [8
 
 ]
-\openout2 = `parts/contributions.aux'.
-
- (parts/contributions.tex
 chapter 6.
 LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 6
 .
 (C:\Users\faruk.SATAN\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1ptm.fd
 File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
-)) [8
-
-
-
+)) [9
 
 ] (main.bbl
 
 Package natbib Warning: Empty `thebibliography' environment on input line 8.
 
-) [9
-
-
+) [10
 
 
 ]
@@ -2064,7 +2065,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.I}) has
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.71 \include{parts/appendix.tex}
+l.72 \include{parts/appendix.tex}
                                   [1
 
 
@@ -2073,21 +2074,20 @@ l.71 \include{parts/appendix.tex}
 \openout2 = `parts/appendix.aux'.
 
  (parts/appendix.tex) (main.aux
-(parts/task1.aux) (parts/task2.aux) (parts/task3.aux) (parts/task4.aux)
-(parts/task5.aux) (parts/contributions.aux) (parts/appendix.aux))
+(parts/appendix.aux))
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-03-20>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 56314 strings out of 467691
- 1298316 string characters out of 5412083
- 2060362 words of memory out of 5000000
- 84237 multiletter control sequences out of 15000+600000
- 713973 words of font info for 210 fonts, out of 8000000 for 9000
+ 56370 strings out of 467691
+ 1297399 string characters out of 5412083
+ 2063715 words of memory out of 5000000
+ 84280 multiletter control sequences out of 15000+600000
+ 717844 words of font info for 229 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 118i,19n,122p,11209b,685s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 118i,20n,122p,11209b,761s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/faruk.SATAN/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfon
 ts/cm/cmmi10.pfb><C:/Users/faruk.SATAN/AppData/Local/Programs/MiKTeX/fonts/type
 1/public/amsfonts/cm/cmr10.pfb><C:/Users/faruk.SATAN/AppData/Local/Programs/MiK
@@ -2099,9 +2099,9 @@ ruk.SATAN/AppData/Local/Programs/MiKTeX/fonts/type1/urw/palatino/uplb8a.pfb><C:
 fb><C:/Users/faruk.SATAN/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/ut
 mr8a.pfb><C:/Users/faruk.SATAN/AppData/Local/Programs/MiKTeX/fonts/type1/urw/ti
 mes/utmri8a.pfb>
-Output written on main.pdf (13 pages, 328086 bytes).
+Output written on main.pdf (14 pages, 509214 bytes).
 PDF statistics:
- 337 PDF objects out of 1000 (max. 8388607)
- 41 named destinations out of 1000 (max. 500000)
- 66804 words of extra memory for PDF output out of 74296 (max. 10000000)
+ 430 PDF objects out of 1000 (max. 8388607)
+ 45 named destinations out of 1000 (max. 500000)
+ 70925 words of extra memory for PDF output out of 74296 (max. 10000000)
 

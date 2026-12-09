@@ -10,6 +10,7 @@
 \usepackage{template/custom_commands}    % custom commands
 \usepackage{template/custom_listings}    % custom code languages for listings
 \usepackage{data}               % contains setters for all information required, such as title, names, etc.
+\usepackage{float}                   % [H] placement -- pins figures/tables exactly where declared, no drifting to a half-empty page
 \usepackage[textsize=small]{todonotes}
 \setuptodonotes{inline}
 \usepackage{hyperref} % For customref
@@ -51,12 +52,12 @@
 
 % Content
 \beginContent
-\include{parts/task1}
-\include{parts/task2}
-\include{parts/task3}
-\include{parts/task4}
-\include{parts/task5}
-\include{parts/contributions}
+\input{parts/task1}
+\input{parts/task2}
+\input{parts/task3}
+\input{parts/task4}
+\input{parts/task5}
+\input{parts/contributions}
 % EN: Include your content files here
 % DE: Füge hier weitere Dateien für deinen Inhalt hinzu
 

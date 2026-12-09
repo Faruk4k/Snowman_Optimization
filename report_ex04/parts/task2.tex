@@ -1,10 +1,13 @@
 \chapter{Task 2: Code Metrics Comparison}
 
 \section{Tracked Metrics}
+\label{sec:tracked-metrics}
 
 Notes
 
 Flake Checks - increased when a snowflake is tested against a pixel's ray.
+
+This only counts the per-pixel distance checks in the rendering loop. AABB has an additional cost this does not capture: building each tile's candidate list requires testing all 75{,}000 snowflakes against that tile's bounding box. This cost is tile-size-dependent rather than fixed -- at tile size 16 it is $(1024/16)^2 \times 75{,}000 = 307.2$ million, at tile size 32 it is $(1024/32)^2 \times 75{,}000 = 76.8$ million, and at tile size 64 only $19.2$ million, since fewer, larger tiles need fewer box-membership passes. Even added on top, AABB's total stays well below naive's.
 
 Hit -  increased when a ray actually intersects a snowflake.
 
@@ -20,15 +23,14 @@ Found that naive Flake Checks reported $\approx$706 million, versus the $\approx
 The reason was that we had a 32-bit integer, changed it to a long long which is 64 bit and updated our other measurement variables to 64 bit too to avoid further issues.
 Like \texttt{MPI\_Reduce}.
 
-We noticed this while analyzing table (Refer to table w values)
+We noticed this while analyzing the Task 3 sweep results (Table~\ref{tab:task3-sweep}) -- the naive Flake Checks column did not look right.
 
 
 \section{Results at the Default Configuration}
 
-Talk about the aprox 194 times reduiction in flake checks for default config.
+At the default configuration (tile size 32, max\_ray\_distance 8), AABB's Flake Checks are about $194\times$ lower than naive's ($401{,}956{,}854$ vs. $78{,}015{,}271{,}541$). That is not quite the full picture, though: at tile size 32 AABB also pays $76.8$ million box checks (Section~\ref{sec:tracked-metrics}), which are not counted in Flake Checks. Adding those on top brings AABB's real total check cost to about $478.8$ million -- still roughly $163\times$ lower than naive, just not quite as dramatic as the raw Flake Checks number alone suggests.
 
-
-Then the fact that we have the identical number of hits also confirms we have the correct implementation of AABB \& refer to task 1 for Franzis discussion
+The fact that we have the identical number of hits also confirms we have the correct implementation of AABB \& refer to task 1 for Franzis discussion
 
 
 \begin{center}

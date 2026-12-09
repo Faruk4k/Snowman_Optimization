@@ -4,7 +4,7 @@
 
 Snowflake \texttt{x} and \texttt{z} positions follow a bell curve (Normal distribution, mean 0, standard deviation 6), so most snowflakes sit close to $z=0$ and decrease fast as you get further away. The camera sits at $z=5$, facing down the negative z-axis, so a ray of length 8 reaches $z=5-8=-3$ -- about half a standard deviation past the center of that bell curve. So max distance of 8 already covers almost half the field (see figure below).
 
-\begin{figure}[h]
+\begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{parts/images/max_ray_distance_coverage.pdf}
     \caption{Left: the snowflake z-distribution with the region covered by the default max\_ray\_distance=8 shaded in. Right: cumulative \% of the field covered as max\_ray\_distance grows in steps of 2 -- note the flattening curve past the default.}
@@ -17,7 +17,12 @@ All runs: $1024\times1024$ image, 4 snowmen, 96 MPI ranks.
 
 Data parsed from the sweep's output files and are put below.
 
-\input{parts/task3_table}
+\begin{table}[H]
+    \centering
+    \input{parts/task3_table}
+    \caption{Task 3 parameter sweep: naive baseline and AABB across all max\_ray\_distance $\times$ tile size combinations.}
+    \label{tab:task3-sweep}
+\end{table}
 
 \section{Correctness}
 \texttt{Hits} identical across all tile sizes and the naive baseline for a given \texttt{max\_ray\_distance}
@@ -34,8 +39,28 @@ Max ray distance dominates AABB flake checks -- roughly 200$\times$ growth from 
 
 Tile size shows the opposite tradeoff: smaller tiles do fewer flake checks, but splitting the image into more, smaller tiles also means paying the fixed cost of handling a tile -- building its bounding box, dispatching and collecting it over MPI -- many more times. Tile size 8 produces $(1024/8)^2 = 16{,}384$ tiles versus tile size 64's $(1024/64)^2 = 256$, a $64\times$ difference. At distance 16, tile 64 actually does more flake checks than tile 8 (1.69B vs 1.42B) yet finishes $2.4\times$ faster (0.054s vs 0.132s) -- the only explanation I can think of is that the per-tile overhead, paid 64$\times$ more often at tile size 8, outweighs the extra checks tile 64 performs.
 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{parts/images/task3_sweep_chart.pdf}
+    \caption{Table~\ref{tab:task3-sweep} plotted: naive vs. AABB flake checks vs. AABB flake+box total, one panel per tile size. Naive stays flat near $78.6$ billion regardless of max\_ray\_distance since it always checks every snowflake; AABB's cost grows with max\_ray\_distance in every panel, and the gap between the orange (flake checks only) and green (flake+box total) lines shrinks as tile size grows, since fewer, larger tiles mean fewer box checks.}
+    \label{fig:task3-sweep-chart}
+\end{figure}
+
 One exception at distance 16, tile 64 (0.0540s) is marginally slower than tile 32 (0.0530s) -- the only case where the biggest tile isn't fastest. Likely because thetile 64's box is already wide, so stretching it to \texttt{max\_ray\_distance}=16 pulls in enough extra snowflakes to outweigh its lower per-tile overhead, i.e. the best tile size may shrink as \texttt{max\_ray\_distance} grows. Although the difference is very small.
 
 
-Naive versions flake check count stays flat across distances, since \texttt{max\_ray\_distance} only changes how many tests register as hits, not how many tests happen.
+Naive's flake-check count is close to, but not exactly, the theoretical $1024^2 \times 75{,}000 = 78{,}643{,}200{,}000$ one would expect if every pixel always checked all 75{,}000 snowflakes. The reason is the \texttt{break} on a hit in the per-pixel loop, which exists in naive mode too: once a pixel finds a hit, it stops checking the remaining snowflakes in the list for that pixel. More hits therefore means more early exits and a (slightly) lower total. Dividing the shortfall from the theoretical maximum by the number of hits at each distance gives a remarkably consistent $\sim$38,000 -- close to half of 75{,}000, exactly what is expected if a hit snowflake sits at a roughly random position in the fixed-seed list:
+
+\begin{center}
+\begin{tabular}{r r r r}
+\toprule
+Max Dist. & Hits & Flake Checks & Shortfall $\div$ Hits \\
+\midrule
+2  & 5{,}863  & 78{,}417{,}955{,}115 & 38{,}424 \\
+4  & 10{,}247 & 78{,}247{,}092{,}531 & 38{,}660 \\
+8  & 16{,}483 & 78{,}015{,}271{,}541 & 38{,}096 \\
+16 & 21{,}692 & 77{,}816{,}639{,}972 & 38{,}107 \\
+\bottomrule
+\end{tabular}
+\end{center}
 

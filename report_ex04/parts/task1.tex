@@ -13,7 +13,7 @@ Instead of computing the intersection points with a plane, for each corner ray, 
 \subsection{Attempt 3}
 This is the method we finally used. We calculated the x- and y- boundaries the same way as in the previous attempt. For the z-boundaries we wanted to make sure that all snowflakes that are at most \texttt{max\_ray\_distance} away from the camera are included, so we set the minimum to \texttt{camera\_pos.z - max\_ray\_distance} and the maximum to \texttt{camera\_pos.z}. It is notable here that the camera is pointed in the \textit{negative} z-direction, which is why the boundaries have to by defined this way. We figured this out while implementing the first approach and it took us a while.
 
-\begin{figure}[h!]\centering
+\begin{figure}[H]\centering
 \subfloat[Attempt 1]{\label{box_sketches_a}\includegraphics[width=.3\linewidth]{parts/images/approach1.png}}\hfill
 \subfloat[Attempt 2]{\label{box_sketches_b}\includegraphics[width=.3\linewidth]{parts/images/approach2.png}}\hfill
 \subfloat[Attempt 3]{\label{box_sketches_c}\includegraphics[width=.3\linewidth]{parts/images/approach3.png}}
@@ -27,7 +27,7 @@ Once we have obtained the boundaries of the box, we iterate through all 75.000 s
 
 Figure \ref{output_comparison} shows three images with four snowmen of size 1024 x 1024 rendered by the tile decomposition with and without bounding boxes and the naive implementation. We compared the SHA256-hashes of all three images and they are the same, meaning the images are really bit-by-bit identical. For the images using tile decomposition, we used 16-pixel tiles.
 
-\begin{figure}\centering
+\begin{figure}[H]\centering
 \subfloat[With bounding boxes]{\label{a}\includegraphics[width=.45\linewidth]{parts/images/output_bbox.png}}\hfill
 \subfloat[Without bounding boxes]{\label{b}\includegraphics[width=.45\linewidth]{parts/images/output_no_bbox.png}}\par 
 \vspace{4mm}

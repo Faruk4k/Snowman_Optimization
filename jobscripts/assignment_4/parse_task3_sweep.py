@@ -27,6 +27,9 @@ FIELDS = [
     ("avg_time_s", r"Avg Local Computation Time \(across all ranks\):\s*([\d.]+)", float),
 ]
 
+IMAGE_SIZE = 1024
+SNOWFLAKE_COUNT = 75000
+
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 SNOWMAN_ROOT = os.path.dirname(os.path.dirname(SCRIPT_DIR))  # .../Snowman-clean
 CSV_PATH = os.path.join(SCRIPT_DIR, "task3_sweep_results.csv")
@@ -45,17 +48,30 @@ def parse_file(path):
     return row
 
 
+def box_checks(mode, tile):
+    """Snowflake-vs-bounding-box membership tests to build the per-tile
+    candidate list. Not a 'distance check' (no distance computed, just a
+    coordinate-range comparison), so it is NOT included in Flake Checks --
+    kept as its own column. Zero for naive, which never builds a box."""
+    if mode == "naive":
+        return 0
+    num_tiles = (IMAGE_SIZE // tile) ** 2
+    return num_tiles * SNOWFLAKE_COUNT
+
+
 def load_rows(sweep_dir):
     files = sorted(glob.glob(os.path.join(sweep_dir, "aabb_dist*_tile*.out"))) + \
         sorted(glob.glob(os.path.join(sweep_dir, "naive_dist*.out")))
     rows = [parse_file(f) for f in files]
+    for r in rows:
+        r["box_checks"] = box_checks(r["mode"], r["tile"])
     # naive block first, then AABB grouped by distance then tile -- matches report layout
     rows.sort(key=lambda r: (r["mode"] != "naive", r["max_dist"], r["tile"]))
     return rows
 
 
 def write_csv(rows, path):
-    fieldnames = [name for name, _, _ in FIELDS]
+    fieldnames = [name for name, _, _ in FIELDS] + ["box_checks"]
     with open(path, "w", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
         writer.writeheader()
@@ -69,10 +85,9 @@ def tex_int(n):
 
 def write_tex_table(rows, path):
     lines = []
-    lines.append(r"\begin{center}")
-    lines.append(r"\begin{tabular}{l r r r r r}")
+    lines.append(r"\begin{tabular}{l r r r r r r}")
     lines.append(r"\toprule")
-    lines.append(r"Mode & Tile & Max Dist. & Flake Checks & Hits & Avg. Time (s) \\")
+    lines.append(r"Mode & Tile & Max Dist. & Flake Checks & Box Checks & Hits & Avg. Time (s) \\")
     lines.append(r"\midrule")
 
     prev_key = None
@@ -83,15 +98,15 @@ def write_tex_table(rows, path):
         if prev_key is not None and key != prev_key:
             lines.append(r"\midrule")
         prev_key = key
+        box_str = "--" if r["mode"] == "naive" else tex_int(r["box_checks"])
         lines.append(
             f"{r['mode']} & {r['tile']} & {r['max_dist']:g} & "
-            f"{tex_int(r['flake_checks'])} & {tex_int(r['hits'])} & "
+            f"{tex_int(r['flake_checks'])} & {box_str} & {tex_int(r['hits'])} & "
             f"{r['avg_time_s']:.4f} \\\\"
         )
 
     lines.append(r"\bottomrule")
     lines.append(r"\end{tabular}")
-    lines.append(r"\end{center}")
 
     with open(path, "w") as f:
         f.write("\n".join(lines) + "\n")
@@ -104,10 +119,10 @@ def main():
     write_csv(rows, CSV_PATH)
     write_tex_table(rows, TEX_PATH)
 
-    header = f"{'mode':<8}{'tile':>6}{'max_dist':>10}{'flake_checks':>16}{'hits':>10}{'avg_time_s':>12}"
+    header = f"{'mode':<8}{'tile':>6}{'max_dist':>10}{'flake_checks':>16}{'box_checks':>14}{'hits':>10}{'avg_time_s':>12}"
     print(header)
     for r in rows:
-        print(f"{r['mode']:<8}{r['tile']:>6}{r['max_dist']:>10g}{r['flake_checks']:>16}{r['hits']:>10}{r['avg_time_s']:>12.4f}")
+        print(f"{r['mode']:<8}{r['tile']:>6}{r['max_dist']:>10g}{r['flake_checks']:>16}{r['box_checks']:>14}{r['hits']:>10}{r['avg_time_s']:>12.4f}")
 
     print(f"\nWrote {CSV_PATH}")
     print(f"Wrote {TEX_PATH}")
