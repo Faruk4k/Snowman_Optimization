@@ -11,11 +11,11 @@ LOG_DIR = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__f
 OUT_PATH = sys.argv[2] if len(sys.argv) > 2 else os.path.join(os.path.dirname(__file__), "weak.png")
 
 MAX_RE = re.compile(r"Max Local Computation Time \(across all ranks\):\s*([0-9.]+)")
-FILE_RE = re.compile(r"ntasks_(\d+).*\.out$")
+FILE_RE = re.compile(r"aabb_tile16_n(\d+).*\.out$")
 
 def load_data(log_dir):
     rows = []
-    for path in sorted(glob.glob(os.path.join(log_dir, "ntasks_*.out"))):
+    for path in sorted(glob.glob(os.path.join(log_dir, "aabb_tile16_n*.out"))):
         # get number of processes from file name
         m = FILE_RE.search(path)
         if not m:
@@ -54,7 +54,7 @@ def main():
     ax.set_xlim(-0.6, len(x) - 1 + 1.0)
     ax.set_xlabel("Number of MPI processes", color=secondary, fontsize=10)
     ax.set_ylabel("Computation time (seconds)", color=secondary, fontsize=10)
-    ax.set_title("Snowman max time per worker vs. number of MPI processes", color=ink, fontsize=13, fontweight="bold", pad=14)
+    ax.set_title("Strong scaling with tile_size = 16 and max_ray_distance = 8", color=ink, fontsize=13, fontweight="bold", pad=14)
 
     ax.grid(True, color=grid, linewidth=1, zorder=0)
     ax.set_axisbelow(True)
